@@ -27,6 +27,7 @@
 #include <QDialogButtonBox>
 #include <QVBoxLayout>
 #include <QKeyEvent>
+#include <QSettings>
 
 #include "budget.h"
 #include "editscheduledtransactiondialog.h"
@@ -314,7 +315,8 @@ MultiItemTransaction *EditScheduledMultiItemDialog::createTransaction(Recurrence
 	return split;
 }
 ScheduledTransaction *EditScheduledMultiItemDialog::newScheduledTransaction(Budget *budg, QWidget *parent, AssetsAccount *account, bool extra_parameters, bool allow_account_creation) {
-	if(!account) {
+	QSettings settings;
+	if(!account && !settings.value("GeneralOptions/initializeFieldsToEmpty", false).toBool()) {
 		for(SplitTransactionList<SplitTransaction*>::const_iterator it = budg->splitTransactions.constEnd(); it != budg->splitTransactions.constBegin();) {
 			--it;
 			if((*it)->type() == SPLIT_TRANSACTION_TYPE_MULTIPLE_ITEMS) {

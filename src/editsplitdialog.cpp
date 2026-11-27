@@ -45,6 +45,7 @@
 #include <QFileSystemModel>
 #include <QFileDialog>
 #include <QInputDialog>
+#include <QSettings>
 
 #include "accountcombobox.h"
 #include "budget.h"
@@ -332,7 +333,9 @@ EditMultiItemWidget::EditMultiItemWidget(Budget *budg, QWidget *parent, AssetsAc
 	grid->addWidget(new QLabel(tr("Account:")), 2, 0);
 	accountCombo = new AccountComboBox(ACCOUNT_TYPE_ASSETS, budget, b_create_accounts, false);
 	accountCombo->updateAccounts();
-	accountCombo->setCurrentAccount(default_account);
+	QSettings settings;
+	if(!default_account && settings.value("GeneralOptions/initializeFieldsToEmpty", false).toBool()) accountCombo->setCurrentIndex(-1);
+	else accountCombo->setCurrentAccount(default_account);
 	grid->addWidget(accountCombo, 2, 1);
 
 	if(b_extra) {
@@ -836,6 +839,8 @@ EditMultiAccountWidget::EditMultiAccountWidget(Budget *budg, QWidget *parent, bo
 	grid->addWidget(new QLabel(tr("Category:")), b_extra ? 2 : 1, 0);
 	categoryCombo = new AccountComboBox(b_expense ? ACCOUNT_TYPE_EXPENSES : ACCOUNT_TYPE_INCOMES, budget, b_create_accounts);
 	categoryCombo->updateAccounts();
+	QSettings settings;
+	if(settings.value("GeneralOptions/initializeFieldsToEmpty", false).toBool()) categoryCombo->setCurrentIndex(-1);
 	grid->addWidget(categoryCombo, b_extra ? 2 : 1, 1);
 
 	grid->addWidget(new QLabel(tr("Tags:")), b_extra ? 3 : 2, 0);
