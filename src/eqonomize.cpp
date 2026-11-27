@@ -151,8 +151,10 @@ enum {
 Eqonomize *mainwin;
 
 QString last_document_directory, last_associated_file_directory, last_picture_directory;
+QColor custom_expense_color, custom_income_color, custom_transfer_color;
 
 QColor createExpenseColor(QColor base_color) {
+	if(custom_expense_color.isValid()) return custom_expense_color;
 #if (QT_VERSION >= QT_VERSION_CHECK(6, 0, 0))
 	float r, g, b;
 #else
@@ -171,6 +173,7 @@ QColor createExpenseColor(QColor base_color) {
 	return base_color;
 }
 QColor createIncomeColor(QColor base_color) {
+	if(custom_income_color.isValid()) return custom_income_color;
 #if (QT_VERSION >= QT_VERSION_CHECK(6, 0, 0))
 	float r, g, b;
 #else
@@ -189,6 +192,7 @@ QColor createIncomeColor(QColor base_color) {
 	return base_color;
 }
 QColor createTransferColor(QColor base_color) {
+	if(custom_transfer_color.isValid()) return custom_transfer_color;
 #if (QT_VERSION >= QT_VERSION_CHECK(6, 0, 0))
 	float r, g, b;
 #else
@@ -2531,6 +2535,25 @@ Eqonomize::Eqonomize() : QMainWindow() {
 	QSettings settings;
 	settings.beginGroup("GeneralOptions");
 
+	if(settings.value("expenseColor").isNull()) {
+		settings.setValue("expenseColor", "");
+	} else {
+		QString scolor = settings.value("expenseColor").toString().trimmed();
+		if(!scolor.isEmpty()) custom_expense_color = QColor::fromString(scolor);
+	}
+	if(settings.value("incomeColor").isNull()) {
+		settings.setValue("incomeColor", "");
+	} else {
+		QString scolor = settings.value("incomeColor").toString().trimmed();
+		if(!scolor.isEmpty()) custom_income_color = QColor::fromString(scolor);
+	}
+	if(settings.value("transferColor").isNull()) {
+		settings.setValue("transferColor", "");
+	} else {
+		QString scolor = settings.value("transferColor").toString().trimmed();
+		if(!scolor.isEmpty()) custom_transfer_color = QColor::fromString(scolor);
+	}
+
 	if(!settings.value("darkMode").isNull()) {
 		updatePalette(settings.value("darkMode", false).toBool(), true);
 	}
@@ -3123,6 +3146,10 @@ void Eqonomize::useExtraProperties(bool b) {
 	settings.setValue("useExtraProperties", b_extra);
 	settings.endGroup();
 
+}
+void Eqonomize::initializeFieldsAsEmpty(bool b) {
+	QSettings settings;
+	settings.setValue("GeneralOptions/initializeFieldsToEmpty", b);
 }
 void Eqonomize::showMainCurrency(bool b) {
 
@@ -8160,6 +8187,15 @@ void Eqonomize::setupActions() {
 	ActionExtraProperties->setChecked(b_extra);
 	ActionExtraProperties->setToolTip(tr("Show quantity and payer/payee properties for incomes and expenses."));
 
+	QSettings settings;
+
+	NEW_TOGGLE_ACTION(ActionInitializeEmpty, tr("Initialize account and category as empty"), 0, this, SLOT(initializeFieldsAsEmpty(bool)), "initialize_empty", settingsMenu);
+#ifndef RESOURCES_COMPILED
+	ActionInitializeEmpty->setIcon(LOAD_ICON("edit-clear"));
+#endif
+	ActionInitializeEmpty->setChecked(settings.value("GeneralOptions/initializeFieldsToEmpty", false).toBool());
+	ActionInitializeEmpty->setToolTip(tr("If not activated properties from the most recent transaction will be used."));
+
 	settingsMenu->addSeparator();
 
 	NEW_ACTION(ActionSetScheduleConfirmationTime, tr("Set Schedule Confirmation Time…"), "eqz-schedule", 0, this, SLOT(setScheduleConfirmationTime()), "set_schedule_confirmation_time", settingsMenu);
@@ -8202,7 +8238,6 @@ void Eqonomize::setupActions() {
 
 	NEW_TOGGLE_ACTION(ActionDarkMode, tr("Dark Mode"), 0, this, SLOT(setDarkMode(bool)), "dark_mode", settingsMenu);
 
-	QSettings settings;
 #if !defined _WIN32 || (QT_VERSION < QT_VERSION_CHECK(6, 5, 0))
 	ActionDarkMode->setChecked(settings.value("GeneralOptions/darkMode", false).toBool());
 #else

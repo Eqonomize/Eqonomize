@@ -445,6 +445,10 @@ void AccountComboBox::keyPressEvent(QKeyEvent *e) {
 		}
 		return;
 	}
+	if(e->key() == Qt::Key_Down && currentIndex() == -1 && firstAccountIndex() != 0 && firstAccountIndex() != count() && (e->modifiers() == Qt::NoModifier || e->modifiers() == Qt::KeypadModifier)) {
+		setCurrentAccountIndex(0);
+		return;
+	}
 	QComboBox::keyPressEvent(e);
 	block_account_selected = false;
 	if(!e->isAccepted() && (e->key() == Qt::Key_Enter || e->key() == Qt::Key_Return)) emit returnPressed();

@@ -959,7 +959,7 @@ TransactionEditWidget::TransactionEditWidget(bool auto_edit, bool extra_paramete
 		connect(payeeEdit, SIGNAL(textChanged(const QString&)), this, SLOT(payeeChanged(const QString&)));
 	}
 	if(dateEdit) {
-		if(b_autoedit) connect(dateEdit, SIGNAL(returnPressed()), this, SIGNAL(addmodify()));
+		if(b_autoedit) connect(dateEdit, SIGNAL(returnPressed()), this, SLOT(addmodifyFromDate()));
 		else if(fromCombo && transtype != TRANSACTION_TYPE_EXPENSE) connect(dateEdit, SIGNAL(returnPressed()), fromCombo, SLOT(focusAndSelectAll()));
 		else if(toCombo) connect(dateEdit, SIGNAL(returnPressed()), toCombo, SLOT(focusAndSelectAll()));
 	}
@@ -1026,6 +1026,14 @@ TransactionEditWidget::TransactionEditWidget(bool auto_edit, bool extra_paramete
 	b_multiple_currencies = true;
 	useMultipleCurrencies(budget->usesMultipleCurrencies());
 	if(security) securityChanged();
+}
+void TransactionEditWidget::addmodifyFromDate() {
+	if(checkAccounts(false)) {
+		emit addmodify();
+	} else {
+		if(fromCombo && transtype != TRANSACTION_TYPE_EXPENSE) fromCombo->focusAndSelectAll();
+		else if(toCombo) toCombo->focusAndSelectAll();
+	}
 }
 void TransactionEditWidget::setQuoteToggled(bool b) {
 	QSettings settings;
@@ -1554,65 +1562,91 @@ void TransactionEditWidget::tagsModified() {
 void TransactionEditWidget::transactionModified(Transaction *trans) {
 	transactionAdded(trans);
 }
-bool TransactionEditWidget::checkAccounts() {
+bool TransactionEditWidget::checkAccounts(bool do_error) {
 	switch(transtype) {
 		case TRANSACTION_TYPE_TRANSFER: {
-			if(fromCombo && !fromCombo->hasAccount()) {
-				QMessageBox::critical(this, tr("Error"), tr("No suitable account available."));
+			if((fromCombo && !fromCombo->hasAccount()) || (toCombo && !toCombo->hasAccount())) {
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No suitable account available."));
 				return false;
 			}
-			if(toCombo && !toCombo->hasAccount()) {
-				QMessageBox::critical(this, tr("Error"), tr("No suitable account available."));
+			if((fromCombo && !fromCombo->currentAccount()) || (toCombo && !toCombo->currentAccount())) {
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No account selected."));
 				return false;
 			}
 			break;
 		}
 		case TRANSACTION_TYPE_INCOME: {
 			if(fromCombo && !fromCombo->hasAccount()) {
-				QMessageBox::critical(this, tr("Error"), tr("No income category available."));
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No income category available."));
 				return false;
 			}
 			if(toCombo && !toCombo->hasAccount()) {
-				QMessageBox::critical(this, tr("Error"), tr("No suitable account available."));
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No suitable account available."));
+				return false;
+			}
+			if(fromCombo && !fromCombo->currentAccount()) {
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No income category selected."));
+				return false;
+			}
+			if(toCombo && !toCombo->currentIndex()) {
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No account selected."));
 				return false;
 			}
 			break;
 		}
 		case TRANSACTION_TYPE_SECURITY_BUY: {
 			if(fromCombo && !fromCombo->hasAccount()) {
-				QMessageBox::critical(this, tr("Error"), tr("No suitable account or income category available."));
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No suitable account or income category available."));
+				return false;
+			}
+			if(fromCombo && !fromCombo->currentAccount()) {
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No account or income category selected."));
 				return false;
 			}
 			break;
 		}
 		case TRANSACTION_SUBTYPE_REINVESTED_DIVIDEND: {
 			if(fromCombo && !fromCombo->hasAccount()) {
-				QMessageBox::critical(this, tr("Error"), tr("No income category available."));
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No income category available."));
+				return false;
+			}if(fromCombo && !fromCombo->currentAccount()) {
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No income category selected."));
 				return false;
 			}
 			break;
 		}
 		case TRANSACTION_TYPE_SECURITY_SELL: {
 			if(toCombo && !toCombo->hasAccount()) {
-				QMessageBox::critical(this, tr("Error"), tr("No suitable account available."));
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No suitable account available."));
+				return false;
+			}if(toCombo && !toCombo->currentAccount()) {
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No account selected."));
 				return false;
 			}
 			break;
 		}
 		default: {
 			if(toCombo && !toCombo->hasAccount()) {
-				QMessageBox::critical(this, tr("Error"), tr("No expense category available."));
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No expense category available."));
 				return false;
 			}
 			if(fromCombo && !fromCombo->hasAccount() && (!downPaymentEdit || !is_zero(downPaymentEdit->value()))) {
-				QMessageBox::critical(this, tr("Error"), tr("No suitable account available."));
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No suitable account available."));
+				return false;
+			}
+			if(toCombo && !toCombo->currentAccount()) {
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No expense category selected."));
+				return false;
+			}
+			if(fromCombo && !fromCombo->currentAccount() && (!downPaymentEdit || !is_zero(downPaymentEdit->value()))) {
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No account selected."));
 				return false;
 			}
 			break;
 		}
 	}
 	if(securityCombo && securityCombo->count() <= (b_create_accounts ? 2 : 0)) {
-		QMessageBox::critical(this, tr("Error"), tr("No security available.", "Financial security (e.g. stock, mutual fund)"));
+		if(do_error) QMessageBox::critical(this, tr("Error"), tr("No security available.", "Financial security (e.g. stock, mutual fund)"));
 		return false;
 	}
 	return true;
@@ -2045,7 +2079,10 @@ void TransactionEditWidget::newTag() {
 }
 void TransactionEditWidget::setDefaultFromAccount() {
 	if(!fromCombo) return;
-	if((transtype == TRANSACTION_TYPE_INCOME && security) || transtype == TRANSACTION_SUBTYPE_REINVESTED_DIVIDEND) {
+	QSettings settings;
+	if(settings.value("GeneralOptions/initializeFieldsToEmpty", false).toBool()) {
+		fromCombo->setCurrentIndex(-1);
+	} else if((transtype == TRANSACTION_TYPE_INCOME && security) || transtype == TRANSACTION_SUBTYPE_REINVESTED_DIVIDEND) {
 		for(TransactionList<Income*>::const_iterator it = budget->incomes.constEnd(); it != budget->incomes.constBegin();) {
 			--it;
 			Income *income = *it;
@@ -2075,7 +2112,10 @@ void TransactionEditWidget::setDefaultFromAccount() {
 
 void TransactionEditWidget::setDefaultToAccount() {
 	if(!toCombo) return;
-	if(transtype == TRANSACTION_TYPE_INCOME) {
+	QSettings settings;
+	if(settings.value("GeneralOptions/initializeFieldsToEmpty", false).toBool()) {
+		toCombo->setCurrentIndex(-1);
+	} else if(transtype == TRANSACTION_TYPE_INCOME) {
 		if(budget->incomes.isEmpty()) return;
 		Income *trans = budget->incomes.last();
 		if(trans) toCombo->setCurrentAccount(trans->to());
@@ -2153,6 +2193,11 @@ void TransactionEditWidget::setTransaction(Transaction *trans) {
 		if(depositEdit) depositEdit->setValue(0.0);
 		if(payeeEdit) payeeEdit->clear();
 		if(dateEdit) emit dateChanged(dateEdit->date());
+		QSettings settings;
+		if(settings.value("GeneralOptions/initializeFieldsToEmpty", false).toBool()) {
+			if(toCombo) toCombo->setCurrentIndex(-1);
+			if(fromCombo) fromCombo->setCurrentIndex(-1);
+		}
 	} else {
 		value_set = true; shares_set = true; sharevalue_set = true;
 		if(dateEdit) dateEdit->setDate(trans->date());

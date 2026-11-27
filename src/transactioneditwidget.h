@@ -113,7 +113,7 @@ class TransactionEditWidget : public QWidget {
 
 		void setMaxShares(double max);
 		void setMaxSharesDate(QDate quotation_date);
-		bool checkAccounts();
+		bool checkAccounts(bool = true);
 		void currentDateChanged(const QDate &olddate, const QDate &newdate);
 		bool isCleared();
 
@@ -188,6 +188,7 @@ class TransactionEditWidget : public QWidget {
 		void maxShares();
 		void setQuoteToggled(bool);
 		void newTag();
+		void addmodifyFromDate();
 
 };
 
