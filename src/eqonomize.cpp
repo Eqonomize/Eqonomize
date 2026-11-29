@@ -11183,7 +11183,11 @@ void Eqonomize::updateMonthlyBudget(Account *account) {
 					}
 					after_cur = false;
 				}
+			} else {
+				curmonth = budget->monthToBudgetMonth(curdate);
+				after_cur = false;
 			}
+
 			it_n = it;
 			if(it_n != it_e) ++it_n;
 
