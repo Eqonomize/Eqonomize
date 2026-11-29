@@ -9903,6 +9903,13 @@ void Eqonomize::deleteTag() {
 	}
 	for(TransactionList<ScheduledTransaction*>::const_iterator it = budget->scheduledTransactions.constBegin(); it != budget->scheduledTransactions.constEnd(); ++it) {
 		if((*it)->hasTag(tag, false)) n++;
+		if((*it)->transaction()->generaltype() == GENERAL_TRANSACTION_TYPE_SPLIT) {
+			SplitTransaction *split = (SplitTransaction*) (*it)->transaction();
+			int c = split->count();
+			for(int i = 0; i < c; i++) {
+				if(split->at(i)->hasTag(tag, false)) n++;
+			}
+		}
 	}
 	if(n > 0) {
 		if(QMessageBox::question(this, tr("Remove tag?"), tr("Do you wish to remove the tag \"%1\" from %n transaction(s)?", "", n).arg(tag), QMessageBox::Yes | QMessageBox::Cancel) != QMessageBox::Yes) return;
@@ -9915,6 +9922,12 @@ void Eqonomize::deleteTag() {
 		}
 		for(TransactionList<ScheduledTransaction*>::const_iterator it = budget->scheduledTransactions.constBegin(); it != budget->scheduledTransactions.constEnd(); ++it) {
 			if((*it)->removeTag(tag)) transactionModified(*it, *it);
+			if((*it)->transaction()->generaltype() == GENERAL_TRANSACTION_TYPE_SPLIT) {
+				SplitTransaction *split = (SplitTransaction*) (*it)->transaction();
+				for(int i = 0; i < split->count(); i++) {
+					if(split->at(i)->removeTag(tag)) transactionModified(*it, *it);
+				}
+			}
 		}
 		endBatchEdit();
 	}
@@ -9957,6 +9970,12 @@ void Eqonomize::renameTag() {
 		}
 		for(TransactionList<ScheduledTransaction*>::const_iterator it = budget->scheduledTransactions.constBegin(); it != budget->scheduledTransactions.constEnd(); ++it) {
 			if((*it)->removeTag(tag)) {(*it)->addTag(new_tag); transactionModified(*it, *it); b = true;}
+			if((*it)->transaction()->generaltype() == GENERAL_TRANSACTION_TYPE_SPLIT) {
+				SplitTransaction *split = (SplitTransaction*) (*it)->transaction();
+				for(int i = 0; i < split->count(); i++) {
+					if(split->at(i)->removeTag(tag)) {split->at(i)->addTag(new_tag); transactionModified(*it, *it); b = true;}
+				}
+			}
 		}
 		if(b) endBatchEdit();
 		else in_batch_edit = false;
