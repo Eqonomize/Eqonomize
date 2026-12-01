@@ -286,8 +286,7 @@ Budget::Budget() {
 	if(monetary_group_separator.isEmpty()) monetary_group_separator = QLocale().groupSeparator();
 	show_default_currency = true;
 	QSettings settings;
-	settings.beginGroup("GeneralOptions");
-	slang = settings.value("language", QString()).toString();
+	slang = settings.value("GeneralOptions/language", QString()).toString();
 }
 Budget::~Budget() {}
 

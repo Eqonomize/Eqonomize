@@ -998,6 +998,7 @@ TransactionEditWidget::TransactionEditWidget(bool auto_edit, bool extra_paramete
 		connect(fromCombo, SIGNAL(currentAccountChanged(Account*)), this, SLOT(fromChanged(Account*)));
 		if(toCombo && transtype != TRANSACTION_TYPE_EXPENSE) connect(fromCombo, SIGNAL(returnPressed()), toCombo, SLOT(focusAndSelectAll()));
 		else if(payeeEdit) connect(fromCombo, SIGNAL(returnPressed()), payeeEdit, SLOT(setFocus()));
+		else if(auto_edit && commentsEdit) connect(fromCombo, SIGNAL(returnPressed()), commentsEdit, SLOT(setFocus()));
 		else if(tagButton) connect(fromCombo, SIGNAL(returnPressed()), tagButton, SLOT(setFocus()));
 		else if(fileEdit) connect(fromCombo, SIGNAL(returnPressed()), fileEdit, SLOT(setFocus()));
 		else if(commentsEdit) connect(fromCombo, SIGNAL(returnPressed()), commentsEdit, SLOT(setFocus()));
@@ -1010,6 +1011,7 @@ TransactionEditWidget::TransactionEditWidget(bool auto_edit, bool extra_paramete
 		connect(toCombo, SIGNAL(currentAccountChanged(Account*)), this, SLOT(toChanged(Account*)));
 		if(fromCombo && transtype == TRANSACTION_TYPE_EXPENSE) connect(toCombo, SIGNAL(returnPressed()), fromCombo, SLOT(focusAndSelectAll()));
 		else if(payeeEdit) connect(toCombo, SIGNAL(returnPressed()), payeeEdit, SLOT(setFocus()));
+		else if(auto_edit && commentsEdit) connect(toCombo, SIGNAL(returnPressed()), commentsEdit, SLOT(setFocus()));
 		else if(tagButton) connect(toCombo, SIGNAL(returnPressed()), tagButton, SLOT(setFocus()));
 		else if(fileEdit) connect(toCombo, SIGNAL(returnPressed()), fileEdit, SLOT(setFocus()));
 		else if(commentsEdit) connect(toCombo, SIGNAL(returnPressed()), commentsEdit, SLOT(setFocus()));
@@ -1585,7 +1587,7 @@ bool TransactionEditWidget::checkAccounts(bool do_error) {
 				return false;
 			}
 			if(fromCombo && !fromCombo->currentAccount()) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No income category selected."));
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No category selected."));
 				return false;
 			}
 			if(toCombo && !toCombo->currentIndex()) {
@@ -1600,7 +1602,7 @@ bool TransactionEditWidget::checkAccounts(bool do_error) {
 				return false;
 			}
 			if(fromCombo && !fromCombo->currentAccount()) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No account or income category selected."));
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No account selected."));
 				return false;
 			}
 			break;
@@ -1610,7 +1612,7 @@ bool TransactionEditWidget::checkAccounts(bool do_error) {
 				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No income category available."));
 				return false;
 			}if(fromCombo && !fromCombo->currentAccount()) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No income category selected."));
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No category selected."));
 				return false;
 			}
 			break;
@@ -1635,7 +1637,7 @@ bool TransactionEditWidget::checkAccounts(bool do_error) {
 				return false;
 			}
 			if(toCombo && !toCombo->currentAccount()) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No expense category selected."));
+				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No category selected."));
 				return false;
 			}
 			if(fromCombo && !fromCombo->currentAccount() && (!downPaymentEdit || !is_zero(downPaymentEdit->value()))) {

@@ -575,8 +575,8 @@ RecurrenceEditWidget::RecurrenceEditWidget(const QDate &startdate, Budget *budg,
 		date = date.addYears(1);
 	}
 	for(int i = 1; i <= 7; i++) {
-		yearlyDayOfWeekCombo->addItem(QLocale().standaloneDayName(i));
-		monthlyDayOfWeekCombo->addItem(QLocale().standaloneDayName(i));
+		yearlyDayOfWeekCombo->addItem(budget->dayName(i));
+		monthlyDayOfWeekCombo->addItem(budget->dayName(i));
 	}
 
 	connect(typeCombo, SIGNAL(activated(int)), ruleStack, SLOT(setCurrentIndex(int)));

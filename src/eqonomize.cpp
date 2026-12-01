@@ -2539,19 +2539,31 @@ Eqonomize::Eqonomize() : QMainWindow() {
 		settings.setValue("expenseColor", "");
 	} else {
 		QString scolor = settings.value("expenseColor").toString().trimmed();
+#if (QT_VERSION >= QT_VERSION_CHECK(6, 6, 0))
 		if(!scolor.isEmpty()) custom_expense_color = QColor::fromString(scolor);
+#else
+		if(!scolor.isEmpty()) custom_expense_color.setNamedColor(scolor);
+#endif
 	}
 	if(settings.value("incomeColor").isNull()) {
 		settings.setValue("incomeColor", "");
 	} else {
 		QString scolor = settings.value("incomeColor").toString().trimmed();
+#if (QT_VERSION >= QT_VERSION_CHECK(6, 6, 0))
 		if(!scolor.isEmpty()) custom_income_color = QColor::fromString(scolor);
+#else
+		if(!scolor.isEmpty()) custom_income_color.setNamedColor(scolor);
+#endif
 	}
 	if(settings.value("transferColor").isNull()) {
 		settings.setValue("transferColor", "");
 	} else {
 		QString scolor = settings.value("transferColor").toString().trimmed();
+#if (QT_VERSION >= QT_VERSION_CHECK(6, 6, 0))
 		if(!scolor.isEmpty()) custom_transfer_color = QColor::fromString(scolor);
+#else
+		if(!scolor.isEmpty()) custom_transfer_color.setNamedColor(scolor);
+#endif
 	}
 
 	if(!settings.value("darkMode").isNull()) {
@@ -3298,7 +3310,7 @@ void Eqonomize::setBudgetPeriod() {
 	layout->addWidget(weekCombo, 1, 2);
 	QComboBox *weekdayCombo = new QComboBox(dialog);
 	for(int i = 0; i < 7; ++i ) {
-		weekdayCombo->addItem(QLocale().standaloneDayName(i + 1, QLocale::LongFormat));
+		weekdayCombo->addItem(budget->dayName(i + 1, QLocale::LongFormat));
 	}
 	weekdayCombo->setCurrentIndex(budget->budgetWeek() == 0 ? 0 : budget->budgetDay() - 1);
 	weekdayCombo->setEnabled(budget->budgetWeek() != 0);
@@ -8191,7 +8203,7 @@ void Eqonomize::setupActions() {
 
 	NEW_TOGGLE_ACTION(ActionInitializeEmpty, tr("Initialize account and category as empty"), 0, this, SLOT(initializeFieldsAsEmpty(bool)), "initialize_empty", settingsMenu);
 #ifndef RESOURCES_COMPILED
-	ActionInitializeEmpty->setIcon(LOAD_ICON("edit-clear"));
+	ActionInitializeEmpty->setIcon(LOAD_ICON("eqz-account"));
 #endif
 	ActionInitializeEmpty->setChecked(settings.value("GeneralOptions/initializeFieldsToEmpty", false).toBool());
 	ActionInitializeEmpty->setToolTip(tr("If not activated properties from the most recent transaction will be used."));
