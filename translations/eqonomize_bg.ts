@@ -2576,11 +2576,11 @@ i18n: file ./eqonomizeui.rc line 56
         <translation>Балансиране</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="461"/>
-        <location filename="../src/budget.cpp" line="863"/>
-        <location filename="../src/budget.cpp" line="1604"/>
-        <location filename="../src/budget.cpp" line="1635"/>
-        <location filename="../src/budget.cpp" line="1794"/>
+        <location filename="../src/budget.cpp" line="460"/>
+        <location filename="../src/budget.cpp" line="862"/>
+        <location filename="../src/budget.cpp" line="1603"/>
+        <location filename="../src/budget.cpp" line="1634"/>
+        <location filename="../src/budget.cpp" line="1793"/>
         <source>Couldn&apos;t open %1 for reading</source>
         <translation>Не може да се отвори %1 за четене</translation>
     </message>
@@ -2589,35 +2589,35 @@ i18n: file ./eqonomizeui.rc line 56
         <translation type="vanished">Не са намерени валутни курсове в свалените данни.</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="869"/>
-        <location filename="../src/budget.cpp" line="1612"/>
-        <location filename="../src/budget.cpp" line="1643"/>
-        <location filename="../src/budget.cpp" line="1800"/>
+        <location filename="../src/budget.cpp" line="868"/>
+        <location filename="../src/budget.cpp" line="1611"/>
+        <location filename="../src/budget.cpp" line="1642"/>
+        <location filename="../src/budget.cpp" line="1799"/>
         <source>Not a valid Eqonomize! file (XML parse error: &quot;%1&quot; at line %2, col %3)</source>
         <translation>Невалиден Eqonomize! файл (XML синтактична грешка: &quot;%1&quot; ред %2, колона %3)</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="472"/>
-        <location filename="../src/budget.cpp" line="870"/>
-        <location filename="../src/budget.cpp" line="1616"/>
-        <location filename="../src/budget.cpp" line="1647"/>
-        <location filename="../src/budget.cpp" line="1801"/>
+        <location filename="../src/budget.cpp" line="471"/>
+        <location filename="../src/budget.cpp" line="869"/>
+        <location filename="../src/budget.cpp" line="1615"/>
+        <location filename="../src/budget.cpp" line="1646"/>
+        <location filename="../src/budget.cpp" line="1800"/>
         <source>Invalid root element %1 in XML document</source>
         <translation>Невалиден основен елемент %1 в XML документ</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="505"/>
-        <location filename="../src/budget.cpp" line="1473"/>
-        <location filename="../src/budget.cpp" line="2358"/>
+        <location filename="../src/budget.cpp" line="504"/>
+        <location filename="../src/budget.cpp" line="1472"/>
+        <location filename="../src/budget.cpp" line="2357"/>
         <source>Unknown XML element: &quot;%1&quot; at line %2, col %3</source>
         <translation>Непознат XML елемент: &quot;%1&quot; на ред %2, колона %3</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="468"/>
-        <location filename="../src/budget.cpp" line="517"/>
-        <location filename="../src/budget.cpp" line="534"/>
-        <location filename="../src/budget.cpp" line="1488"/>
-        <location filename="../src/budget.cpp" line="2365"/>
+        <location filename="../src/budget.cpp" line="467"/>
+        <location filename="../src/budget.cpp" line="516"/>
+        <location filename="../src/budget.cpp" line="533"/>
+        <location filename="../src/budget.cpp" line="1487"/>
+        <location filename="../src/budget.cpp" line="2364"/>
         <source>XML parse error: &quot;%1&quot; at line %2, col %3</source>
         <translation>Грешка при четенето на XML: &quot;%1&quot; на ред %2, колона %3</translation>
     </message>
@@ -2627,7 +2627,7 @@ i18n: file ./eqonomizeui.rc line 56
         <translation>Евро</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/budget.cpp" line="511"/>
+        <location filename="../src/budget.cpp" line="510"/>
         <source>Unable to load %n currency/currencies.</source>
         <translation>
             <numerusform>Не мога да заредя %n валута.</numerusform>
@@ -2635,35 +2635,35 @@ i18n: file ./eqonomizeui.rc line 56
         </translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="586"/>
-        <location filename="../src/budget.cpp" line="594"/>
-        <location filename="../src/budget.cpp" line="598"/>
-        <location filename="../src/budget.cpp" line="637"/>
-        <location filename="../src/budget.cpp" line="645"/>
-        <location filename="../src/budget.cpp" line="685"/>
-        <location filename="../src/budget.cpp" line="693"/>
-        <location filename="../src/budget.cpp" line="696"/>
-        <location filename="../src/budget.cpp" line="733"/>
-        <location filename="../src/budget.cpp" line="801"/>
+        <location filename="../src/budget.cpp" line="585"/>
+        <location filename="../src/budget.cpp" line="593"/>
+        <location filename="../src/budget.cpp" line="597"/>
+        <location filename="../src/budget.cpp" line="636"/>
+        <location filename="../src/budget.cpp" line="644"/>
+        <location filename="../src/budget.cpp" line="684"/>
+        <location filename="../src/budget.cpp" line="692"/>
+        <location filename="../src/budget.cpp" line="695"/>
+        <location filename="../src/budget.cpp" line="732"/>
+        <location filename="../src/budget.cpp" line="800"/>
         <source>No exchange rates found.</source>
         <translation>Няма намерени валутни курсове.</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="741"/>
+        <location filename="../src/budget.cpp" line="740"/>
         <source>USD currency missing.</source>
         <translation>Липсва валута USD.</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="1363"/>
-        <location filename="../src/budget.cpp" line="1397"/>
-        <location filename="../src/budget.cpp" line="1433"/>
-        <location filename="../src/budget.cpp" line="1457"/>
+        <location filename="../src/budget.cpp" line="1362"/>
+        <location filename="../src/budget.cpp" line="1396"/>
+        <location filename="../src/budget.cpp" line="1432"/>
+        <location filename="../src/budget.cpp" line="1456"/>
         <source>imported</source>
         <translation>импортирана.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/budget.cpp" line="1581"/>
-        <location filename="../src/budget.cpp" line="2450"/>
+        <location filename="../src/budget.cpp" line="1580"/>
+        <location filename="../src/budget.cpp" line="2449"/>
         <source>Unable to load %n account(s).</source>
         <translation>
             <numerusform>Не може да се зареди 1 сметка.</numerusform>
@@ -2671,8 +2671,8 @@ i18n: file ./eqonomizeui.rc line 56
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/budget.cpp" line="1585"/>
-        <location filename="../src/budget.cpp" line="2454"/>
+        <location filename="../src/budget.cpp" line="1584"/>
+        <location filename="../src/budget.cpp" line="2453"/>
         <source>Unable to load %n category/categories.</source>
         <translation>
             <numerusform>Не може да се зареди %n група.</numerusform>
@@ -2680,8 +2680,8 @@ i18n: file ./eqonomizeui.rc line 56
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/budget.cpp" line="1589"/>
-        <location filename="../src/budget.cpp" line="2458"/>
+        <location filename="../src/budget.cpp" line="1588"/>
+        <location filename="../src/budget.cpp" line="2457"/>
         <source>Unable to load %n security/securities.</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>
@@ -2690,98 +2690,98 @@ i18n: file ./eqonomizeui.rc line 56
         </translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="1672"/>
+        <location filename="../src/budget.cpp" line="1671"/>
         <source>Couldn&apos;t create temporary file.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="1696"/>
+        <location filename="../src/budget.cpp" line="1695"/>
         <source>Download command (%1) failed: %2.</source>
         <translation>командата за сваляне (%1) пропадна: %2</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="1716"/>
+        <location filename="../src/budget.cpp" line="1715"/>
         <source>Failed to download file from %1: %2.</source>
         <translation>Файла не можа да бъде свален от %1: %2.</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="1776"/>
+        <location filename="../src/budget.cpp" line="1775"/>
         <source>Upload command (%1) failed: %2.</source>
         <translation>Командата (%1) за качване на файл пропадна: %2</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="3465"/>
+        <location filename="../src/budget.cpp" line="3464"/>
         <source>yyyy-yy</source>
         <extracomment>Financial year when first month is not January (e.g. 2018-19).</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="3765"/>
-        <location filename="../src/budget.cpp" line="3815"/>
+        <location filename="../src/budget.cpp" line="3764"/>
+        <location filename="../src/budget.cpp" line="3814"/>
         <source>Transaction Accounts</source>
         <translation>Текущи сметки</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="3767"/>
-        <location filename="../src/budget.cpp" line="3816"/>
+        <location filename="../src/budget.cpp" line="3766"/>
+        <location filename="../src/budget.cpp" line="3815"/>
         <source>Savings Accounts</source>
         <translation>Спестовни сметки</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="3769"/>
-        <location filename="../src/budget.cpp" line="3817"/>
+        <location filename="../src/budget.cpp" line="3768"/>
+        <location filename="../src/budget.cpp" line="3816"/>
         <source>Credit Cards</source>
         <translation>Кредитни карти</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="3771"/>
-        <location filename="../src/budget.cpp" line="3818"/>
+        <location filename="../src/budget.cpp" line="3770"/>
+        <location filename="../src/budget.cpp" line="3817"/>
         <source>Debts</source>
         <translation>Дългове</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="3773"/>
-        <location filename="../src/budget.cpp" line="3787"/>
-        <location filename="../src/budget.cpp" line="3819"/>
-        <location filename="../src/budget.cpp" line="3829"/>
+        <location filename="../src/budget.cpp" line="3772"/>
+        <location filename="../src/budget.cpp" line="3786"/>
+        <location filename="../src/budget.cpp" line="3818"/>
+        <location filename="../src/budget.cpp" line="3828"/>
         <source>Securities</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Ценни книжа</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="3775"/>
-        <location filename="../src/budget.cpp" line="3789"/>
-        <location filename="../src/budget.cpp" line="3814"/>
-        <location filename="../src/budget.cpp" line="3824"/>
+        <location filename="../src/budget.cpp" line="3774"/>
+        <location filename="../src/budget.cpp" line="3788"/>
+        <location filename="../src/budget.cpp" line="3813"/>
+        <location filename="../src/budget.cpp" line="3823"/>
         <source>Cash</source>
         <translation>Пари в брой</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="3779"/>
-        <location filename="../src/budget.cpp" line="3825"/>
+        <location filename="../src/budget.cpp" line="3778"/>
+        <location filename="../src/budget.cpp" line="3824"/>
         <source>Transaction Account</source>
         <translation>Текуща сметка</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="3781"/>
-        <location filename="../src/budget.cpp" line="3826"/>
+        <location filename="../src/budget.cpp" line="3780"/>
+        <location filename="../src/budget.cpp" line="3825"/>
         <source>Savings Account</source>
         <translation>Спестовна сметка</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="3783"/>
-        <location filename="../src/budget.cpp" line="3827"/>
+        <location filename="../src/budget.cpp" line="3782"/>
+        <location filename="../src/budget.cpp" line="3826"/>
         <source>Credit Card</source>
         <translation>Кредитна карта</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="3785"/>
-        <location filename="../src/budget.cpp" line="3828"/>
+        <location filename="../src/budget.cpp" line="3784"/>
+        <location filename="../src/budget.cpp" line="3827"/>
         <source>Debt</source>
         <translation>Дълг (заем)</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="3830"/>
+        <location filename="../src/budget.cpp" line="3829"/>
         <source>Other</source>
         <translation>Друго</translation>
     </message>
@@ -2793,8 +2793,8 @@ i18n: file ./eqonomizeui.rc line 56
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/budget.cpp" line="1593"/>
-        <location filename="../src/budget.cpp" line="2462"/>
+        <location filename="../src/budget.cpp" line="1592"/>
+        <location filename="../src/budget.cpp" line="2461"/>
         <source>Unable to load %n transaction(s).</source>
         <translation>
             <numerusform>Не може да се зареди %n транзакция.</numerusform>
@@ -2802,22 +2802,22 @@ i18n: file ./eqonomizeui.rc line 56
         </translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="816"/>
-        <location filename="../src/budget.cpp" line="2473"/>
+        <location filename="../src/budget.cpp" line="815"/>
+        <location filename="../src/budget.cpp" line="2472"/>
         <source>File is a directory</source>
         <translation>Файлът е папка</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="823"/>
-        <location filename="../src/budget.cpp" line="2479"/>
+        <location filename="../src/budget.cpp" line="822"/>
+        <location filename="../src/budget.cpp" line="2478"/>
         <source>Couldn&apos;t open file for writing</source>
         <translation>Не мога да отворя файл за писане</translation>
     </message>
     <message>
-        <location filename="../src/budget.cpp" line="846"/>
-        <location filename="../src/budget.cpp" line="850"/>
-        <location filename="../src/budget.cpp" line="2642"/>
-        <location filename="../src/budget.cpp" line="2646"/>
+        <location filename="../src/budget.cpp" line="845"/>
+        <location filename="../src/budget.cpp" line="849"/>
+        <location filename="../src/budget.cpp" line="2641"/>
+        <location filename="../src/budget.cpp" line="2645"/>
         <source>Error while writing file; file was not saved</source>
         <translation>Грешка при запис на файл; файлът не е бил запазен</translation>
     </message>
@@ -2940,88 +2940,88 @@ i18n: file ./eqonomizeui.rc line 56
     </message>
     <message>
         <location filename="../src/categoriescomparisonchart.cpp" line="190"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1600"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1601"/>
         <source>All Expenses, without subcategories</source>
         <translation>Всички разходи, без подкатегории</translation>
     </message>
     <message>
         <location filename="../src/categoriescomparisonchart.cpp" line="191"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1601"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1602"/>
         <source>All Expenses, with subcategories</source>
         <translation>Всички разходи, с подкатегории</translation>
     </message>
     <message>
         <location filename="../src/categoriescomparisonchart.cpp" line="192"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1602"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1603"/>
         <source>All Incomes, without subcategories</source>
         <translation>Всички проходи, без подкатегории</translation>
     </message>
     <message>
         <location filename="../src/categoriescomparisonchart.cpp" line="193"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1603"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1604"/>
         <source>All Incomes, with subcategories</source>
         <translation>Всички приходи, с подкатегории</translation>
     </message>
     <message>
         <location filename="../src/categoriescomparisonchart.cpp" line="194"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1604"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1605"/>
         <source>All Accounts</source>
         <translation>Всички сметки</translation>
     </message>
     <message>
         <location filename="../src/categoriescomparisonchart.cpp" line="197"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="819"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1608"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="820"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1609"/>
         <source>Expenses: %1</source>
         <translation>Разходи: %1</translation>
     </message>
     <message>
         <location filename="../src/categoriescomparisonchart.cpp" line="201"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="820"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1614"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="821"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1615"/>
         <source>Incomes: %1</source>
         <translation>Приходи: %1</translation>
     </message>
     <message>
         <location filename="../src/categoriescomparisonchart.cpp" line="206"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="322"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="323"/>
         <source>Subcategories</source>
         <translation type="unfinished">Подкатегории</translation>
     </message>
     <message>
         <location filename="../src/categoriescomparisonchart.cpp" line="207"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="323"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="324"/>
         <source>Descriptions</source>
         <translation type="unfinished">Описание</translation>
     </message>
     <message>
         <location filename="../src/categoriescomparisonchart.cpp" line="209"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="325"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="326"/>
         <source>Tags</source>
         <translation type="unfinished">Етикети</translation>
     </message>
     <message>
         <location filename="../src/categoriescomparisonchart.cpp" line="208"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="324"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="325"/>
         <source>Payees</source>
         <translation type="unfinished">Получатели</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="324"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="325"/>
         <source>Payers</source>
         <translation type="unfinished">Платеци</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="349"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="380"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="580"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="613"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="350"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="381"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="581"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="614"/>
         <source>Error</source>
         <translation>Грешка</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="349"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="380"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="350"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="381"/>
         <source>Invalid date.</source>
         <translation>Грешна дата.</translation>
     </message>
@@ -3034,110 +3034,110 @@ i18n: file ./eqonomizeui.rc line 56
         <translation type="vanished">Към настоящия момент е след датата.</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="580"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="581"/>
         <source>Couldn&apos;t open file for writing.</source>
         <translation>Не мога да отворя файла за писане.</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="613"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="614"/>
         <source>Error while writing file; file was not saved.</source>
         <translation>Грешка при запис на файл; файлът не е запазен.</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="735"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="736"/>
         <source>Expenses</source>
         <translation>Разходи</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="759"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="760"/>
         <source>Expenses, %1</source>
         <translation>Разходи, %1</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="768"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="769"/>
         <source>Incomes, %1</source>
         <translation>Приходи, %1</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="769"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="770"/>
         <source>Incomes</source>
         <translation>Приходи</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="779"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="780"/>
         <source>Accounts</source>
         <translation>Сметки</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="816"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="817"/>
         <source>Expenses, %2: %1</source>
         <translation>Разходи, %2: %1</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="817"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="818"/>
         <source>Incomes, %2: %1</source>
         <translation>Приходи, %2: %1</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1161"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1162"/>
         <source>Other payers</source>
         <translation type="unfinished">Дриги платци</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1161"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1162"/>
         <source>Other payees</source>
         <translation type="unfinished">Дриги получатели</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1162"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1163"/>
         <source>Other tags</source>
         <translation type="unfinished">Други етикети</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1163"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1164"/>
         <source>Other descriptions</source>
         <comment>Referring to the transaction description property (transaction title/generic article name)</comment>
         <translation>Други описания</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1319"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1482"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1320"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1483"/>
         <source>No payer</source>
         <translation type="unfinished">Няма платец</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1319"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1482"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1320"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1483"/>
         <source>No payee</source>
         <translation type="unfinished">Няма получател на пари</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1320"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1483"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1321"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1484"/>
         <source>No tag</source>
         <translation type="unfinished">Няма етикети</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1321"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1484"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1322"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1485"/>
         <source>No description</source>
         <comment>Referring to the transaction description property (transaction title/generic article name)</comment>
         <translation>Няма описание</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1329"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1492"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1330"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1493"/>
         <source>Other accounts</source>
         <translation>Други сметки</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1330"/>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1493"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1331"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1494"/>
         <source>Other categories</source>
         <translation>Други категории</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1799"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1800"/>
         <source>%1
 Value: %2</source>
         <translation>%1
@@ -3154,17 +3154,17 @@ Value: %2</source>
         <translation type="obsolete">Няма описание</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1416"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1417"/>
         <source>Value</source>
         <translation>Стойност</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1417"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1418"/>
         <source>Income</source>
         <translation>Приход</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonchart.cpp" line="1418"/>
+        <location filename="../src/categoriescomparisonchart.cpp" line="1419"/>
         <source>Cost</source>
         <translation>Цена</translation>
     </message>
@@ -3188,7 +3188,7 @@ Value: %2</source>
 <context>
     <name>CategoriesComparisonChartDialog</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1780"/>
+        <location filename="../src/eqonomize.cpp" line="1784"/>
         <source>Chart</source>
         <translation>Диаграма</translation>
     </message>
@@ -3212,19 +3212,19 @@ Value: %2</source>
     </message>
     <message>
         <location filename="../src/categoriescomparisonreport.cpp" line="101"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="2174"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="2176"/>
         <source>All Categories, excluding subcategories</source>
         <translation>Всички категории без подкатегориите</translation>
     </message>
     <message>
         <location filename="../src/categoriescomparisonreport.cpp" line="102"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="2175"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="2177"/>
         <source>All Categories, including subcategories</source>
         <translation>Всички категории включително и подкатегориите</translation>
     </message>
     <message>
         <location filename="../src/categoriescomparisonreport.cpp" line="103"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="2176"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="2178"/>
         <source>All Tags</source>
         <translation>Всички Етикети</translation>
     </message>
@@ -3254,19 +3254,19 @@ Value: %2</source>
     </message>
     <message>
         <location filename="../src/categoriescomparisonreport.cpp" line="112"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1648"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1651"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1664"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="2185"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1650"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1653"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1666"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="2187"/>
         <source>Expenses: %1</source>
         <translation>Разходи: %1</translation>
     </message>
     <message>
         <location filename="../src/categoriescomparisonreport.cpp" line="116"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1654"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1657"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1665"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="2190"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1656"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1659"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1667"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="2192"/>
         <source>Incomes: %1</source>
         <translation>Приходи: %1</translation>
     </message>
@@ -3335,40 +3335,40 @@ Value: %2</source>
         <translation type="unfinished">Предходната година</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="193"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="194"/>
         <source>Columns:</source>
         <translation>Колони:</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="215"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1734"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1739"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="216"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1736"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1741"/>
         <source>Value</source>
         <translation>Стойност</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="218"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="219"/>
         <source>Daily</source>
         <translation>ежедневно</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="221"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="222"/>
         <source>Monthly</source>
         <translation>Месечно</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="224"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="225"/>
         <source>Yearly</source>
         <translation>Годишно</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="227"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1744"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="228"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1746"/>
         <source>Quantity</source>
         <translation>Количество</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="230"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="231"/>
         <source>Average value</source>
         <translation>Средна стойност</translation>
     </message>
@@ -3410,13 +3410,13 @@ Value: %2</source>
     </message>
     <message>
         <location filename="../src/categoriescomparisonreport.cpp" line="105"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="2178"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="2180"/>
         <source>All Payees and Payers</source>
         <translation>Всички получатели и платци</translation>
     </message>
     <message>
         <location filename="../src/categoriescomparisonreport.cpp" line="119"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="2194"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="2196"/>
         <source>Tag: %1</source>
         <translation>Етикет: %1</translation>
     </message>
@@ -3437,32 +3437,32 @@ Value: %2</source>
         <translation>Описание</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="196"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="197"/>
         <source>Months</source>
         <translation>Месеци</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="199"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="200"/>
         <source>Years</source>
         <translation>Години</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="202"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1639"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1640"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1664"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1665"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="203"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1641"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1642"/>
         <location filename="../src/categoriescomparisonreport.cpp" line="1666"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1667"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1668"/>
         <source>Tags</source>
         <translation>Етикети</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="205"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="206"/>
         <source>Total:</source>
         <translation>Общо:</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="443"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="445"/>
         <source>All descriptions</source>
         <comment>Referring to the transaction description property (transaction title/generic article name)</comment>
         <translation>Всички описания</translation>
@@ -3472,32 +3472,32 @@ Value: %2</source>
         <translation type="vanished">Всички получатели/платци</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1868"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1870"/>
         <source>No description</source>
         <comment>Referring to the transaction description property (transaction title/generic article name)</comment>
         <translation>Няма описание</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1865"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1867"/>
         <source>No payee</source>
         <translation>Няма получател на пари</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1866"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1868"/>
         <source>No payer</source>
         <translation>Няма платец</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="528"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="559"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="705"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="716"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="530"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="561"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="707"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="718"/>
         <source>Error</source>
         <translation>Грешка</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="528"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="559"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="530"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="561"/>
         <source>Invalid date.</source>
         <translation>Грешна дата.</translation>
     </message>
@@ -3510,77 +3510,77 @@ Value: %2</source>
         <translation type="vanished">Към настоящия момент е след датата.</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="705"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="707"/>
         <source>Couldn&apos;t open file for writing.</source>
         <translation>Не мога да отворя файла за писане.</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="716"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="718"/>
         <source>Error while writing file; file was not saved.</source>
         <translation>Грешка при запис на файл; файлът не е запазен.</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1623"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1626"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1639"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1625"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1628"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1641"/>
         <source>Expenses, %2: %1</source>
         <translation>Разходи, %2: %1</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1624"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1625"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1626"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1627"/>
         <source>Expenses, %3: %2, %1</source>
         <translation>Разходи, %3: %2, %1</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1629"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1632"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1640"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1631"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1634"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1642"/>
         <source>Incomes, %2: %1</source>
         <translation>Приходи, %2: %1</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1630"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1631"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1632"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1633"/>
         <source>Incomes, %3: %2, %1</source>
         <translation>Приходи, %3: %2, %1</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1635"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1636"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1637"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1638"/>
         <source>%3: %2, %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1637"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1639"/>
         <source>%2: %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1641"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1643"/>
         <source>Tags, %1</source>
         <translation>Етикети, %1</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1643"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1645"/>
         <source>Incomes &amp; Expenses, %1</source>
         <translation>Приходи и Разходи, %1</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1649"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1650"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1651"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1652"/>
         <source>Expenses: %2, %1</source>
         <translation>Разходи: %2, %1</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1655"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1656"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1657"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1658"/>
         <source>Incomes: %2, %1</source>
         <translation>Приходи: %2, %1</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1660"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1661"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1662"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1663"/>
         <source>%2, %1</source>
         <translation></translation>
     </message>
@@ -3589,128 +3589,128 @@ Value: %2</source>
         <translation type="obsolete">%1</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1668"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1670"/>
         <source>Incomes &amp; Expenses</source>
         <translation>Приходи &amp; Разходи</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1698"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1700"/>
         <source>%1 (%2&amp;ndash;%3)</source>
         <comment>html format; %1: title; %2: from date; %3: to date</comment>
         <translation>%1 (%2&amp;ndash;%3)</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1699"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1701"/>
         <source>%1 (to %2)</source>
         <comment>html format; %1: title; %2: to date</comment>
         <translation>%1 (до %2)</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1718"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1724"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1738"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1720"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1726"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1740"/>
         <source>Category</source>
         <translation>Категория</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1719"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1730"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1721"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1732"/>
         <source>Payee</source>
         <translation>Получател</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1720"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1726"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1733"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1722"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1728"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1735"/>
         <source>Description</source>
         <comment>Referring to the transaction description property (transaction title/generic article name)</comment>
         <translatorcomment>Отнася се за описанието на транзакцията (име на транзакция)</translatorcomment>
         <translation>Описание</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1721"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1723"/>
         <source>Cost</source>
         <translation>Цена</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1725"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1731"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1727"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1733"/>
         <source>Payer</source>
         <translation>Платец</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1727"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1729"/>
         <source>Income</source>
         <translation>Приход</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1732"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1736"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1734"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1738"/>
         <source>Payee/Payer</source>
         <translation>Получатели/платци</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1717"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1723"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1737"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1719"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1725"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1739"/>
         <source>Tag</source>
         <translation>Етикет</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1741"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1743"/>
         <source>Daily Average</source>
         <translation>Средно Дневно</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1742"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1744"/>
         <source>Monthly Average</source>
         <translation>Средно на месец</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1743"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1745"/>
         <source>Yearly Average</source>
         <translation>Средно годишно</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1746"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1748"/>
         <source>Average Cost</source>
         <translation>Средна цена</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1748"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1750"/>
         <source>Average Income</source>
         <translation>Среден доход</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1750"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1752"/>
         <source>Average Value</source>
         <translation>Средна стойност</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1867"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1869"/>
         <source>No payee/payer</source>
         <translation>Няма получател/платец</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1758"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1899"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1972"/>
-        <location filename="../src/categoriescomparisonreport.cpp" line="2042"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1760"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1901"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1974"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="2044"/>
         <source>Total</source>
         <translation>Общо</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="1972"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="1974"/>
         <source>Total incomes</source>
         <translation>Общо приходи</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="2042"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="2044"/>
         <source>Total expenses</source>
         <translation>Общо разходи</translation>
     </message>
     <message>
-        <location filename="../src/categoriescomparisonreport.cpp" line="2065"/>
+        <location filename="../src/categoriescomparisonreport.cpp" line="2067"/>
         <source>Total (Profits)</source>
         <translation>Общо (печалбите)</translation>
     </message>
@@ -3718,7 +3718,7 @@ Value: %2</source>
 <context>
     <name>CategoriesComparisonReportDialog</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1750"/>
+        <location filename="../src/eqonomize.cpp" line="1754"/>
         <source>Report</source>
         <translation>Отчет</translation>
     </message>
@@ -3726,20 +3726,20 @@ Value: %2</source>
 <context>
     <name>ConfirmScheduleDialog</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1802"/>
+        <location filename="../src/eqonomize.cpp" line="1806"/>
         <source>The following transactions was scheduled to occur today or before today.
 Confirm that they have indeed occurred (or will occur today).</source>
         <translation>Следните транзакции бе насрочено да се състоят днес или вчера.
 Уверете се, че те наистина са се случили (или ще се появят днес).</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1811"/>
-        <location filename="../src/eqonomize.cpp" line="1871"/>
+        <location filename="../src/eqonomize.cpp" line="1815"/>
+        <location filename="../src/eqonomize.cpp" line="1875"/>
         <source>Date</source>
         <translation>Дата</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1812"/>
+        <location filename="../src/eqonomize.cpp" line="1816"/>
         <source>Type</source>
         <translation>Вид</translation>
     </message>
@@ -3757,38 +3757,38 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="obsolete">Описание</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1813"/>
+        <location filename="../src/eqonomize.cpp" line="1817"/>
         <source>Description</source>
         <comment>Transaction description property (transaction title/generic article name)</comment>
         <translation>Описание</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1814"/>
+        <location filename="../src/eqonomize.cpp" line="1818"/>
         <source>Amount</source>
         <translation>Сума</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1827"/>
+        <location filename="../src/eqonomize.cpp" line="1831"/>
         <source>Edit…</source>
         <translation>Редактиране…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1829"/>
+        <location filename="../src/eqonomize.cpp" line="1833"/>
         <source>Postpone…</source>
         <translation>Отлагане…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1831"/>
+        <location filename="../src/eqonomize.cpp" line="1835"/>
         <source>Delete</source>
         <translation>Изтриване</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1890"/>
+        <location filename="../src/eqonomize.cpp" line="1894"/>
         <source>Error</source>
         <translation>Грешка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1890"/>
+        <location filename="../src/eqonomize.cpp" line="1894"/>
         <source>Can only postpone to future dates.</source>
         <translation>Може само да се отложи за бъдещи дати.</translation>
     </message>
@@ -3796,33 +3796,33 @@ Confirm that they have indeed occurred (or will occur today).</source>
 <context>
     <name>ConfirmScheduleListViewItem</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="594"/>
+        <location filename="../src/eqonomize.cpp" line="598"/>
         <source>Transfer</source>
         <translation>Прехвърляне</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="596"/>
+        <location filename="../src/eqonomize.cpp" line="600"/>
         <source>Dividend</source>
         <translation>Дивиденти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="597"/>
+        <location filename="../src/eqonomize.cpp" line="601"/>
         <source>Income</source>
         <translation>Приход</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="600"/>
+        <location filename="../src/eqonomize.cpp" line="604"/>
         <source>Expense</source>
         <translation>Разход</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="601"/>
+        <location filename="../src/eqonomize.cpp" line="605"/>
         <source>Securities Purchase</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Покупка ценни книги</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="602"/>
+        <location filename="../src/eqonomize.cpp" line="606"/>
         <source>Securities Sale</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Продажба ценни книги</translation>
@@ -3836,7 +3836,7 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Продажба с поръчител</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="621"/>
+        <location filename="../src/eqonomize.cpp" line="625"/>
         <source>Debt Payment</source>
         <translation>Плащане дълг</translation>
     </message>
@@ -4255,7 +4255,7 @@ Confirm that they have indeed occurred (or will occur today).</source>
 <context>
     <name>EditDebtPaymentDialog</name>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="201"/>
+        <location filename="../src/editsplitdialog.cpp" line="202"/>
         <source>Debt Payment</source>
         <translation>Погасяване на дълг</translation>
     </message>
@@ -4263,111 +4263,111 @@ Confirm that they have indeed occurred (or will occur today).</source>
 <context>
     <name>EditDebtPaymentWidget</name>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1226"/>
+        <location filename="../src/editsplitdialog.cpp" line="1231"/>
         <source>Debt:</source>
         <translation>Дълг:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1231"/>
+        <location filename="../src/editsplitdialog.cpp" line="1236"/>
         <source>Date:</source>
         <translation>Дата:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1240"/>
+        <location filename="../src/editsplitdialog.cpp" line="1245"/>
         <source>Debt reduction:</source>
         <translation>Намаляване на дълга:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1243"/>
+        <location filename="../src/editsplitdialog.cpp" line="1248"/>
         <source>Reduction payment:</source>
         <translation>Плащане:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1253"/>
+        <location filename="../src/editsplitdialog.cpp" line="1258"/>
         <source>Interest:</source>
         <translation>Лихва:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1266"/>
+        <location filename="../src/editsplitdialog.cpp" line="1271"/>
         <source>Paid</source>
         <translation>Платен</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1268"/>
+        <location filename="../src/editsplitdialog.cpp" line="1273"/>
         <source>Added to debt</source>
         <translation>Добавено към дълга</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1273"/>
+        <location filename="../src/editsplitdialog.cpp" line="1278"/>
         <source>Fee:</source>
         <translation>Такса:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1280"/>
+        <location filename="../src/editsplitdialog.cpp" line="1285"/>
         <source>Account:</source>
         <translation>Сметка:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1286"/>
+        <location filename="../src/editsplitdialog.cpp" line="1291"/>
         <source>Expense category:</source>
         <translation>Категория разход:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1295"/>
+        <location filename="../src/editsplitdialog.cpp" line="1300"/>
         <source>Associated file:</source>
         <translation>Асоцииран файл:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1305"/>
+        <location filename="../src/editsplitdialog.cpp" line="1310"/>
         <source>Select a file</source>
         <translation>Изберете файл</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1309"/>
+        <location filename="../src/editsplitdialog.cpp" line="1314"/>
         <source>Open the file</source>
         <translation>Отвори файлът</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1317"/>
+        <location filename="../src/editsplitdialog.cpp" line="1322"/>
         <source>Comments:</source>
         <translation>Коментари:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1327"/>
+        <location filename="../src/editsplitdialog.cpp" line="1332"/>
         <source>Related to:</source>
         <extracomment>Label for linked transactions</extracomment>
         <translation type="unfinished">Връзки:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1589"/>
+        <location filename="../src/editsplitdialog.cpp" line="1594"/>
         <source>Total value:</source>
         <translation>Обща стойност:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1656"/>
-        <location filename="../src/editsplitdialog.cpp" line="1664"/>
+        <location filename="../src/editsplitdialog.cpp" line="1661"/>
         <location filename="../src/editsplitdialog.cpp" line="1669"/>
-        <location filename="../src/editsplitdialog.cpp" line="1672"/>
+        <location filename="../src/editsplitdialog.cpp" line="1674"/>
+        <location filename="../src/editsplitdialog.cpp" line="1677"/>
         <source>Error</source>
         <translation>Грешка</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1656"/>
+        <location filename="../src/editsplitdialog.cpp" line="1661"/>
         <source>No suitable account available.</source>
         <translation>Няма подходяща сметка на разположение.</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1664"/>
+        <location filename="../src/editsplitdialog.cpp" line="1669"/>
         <source>Invalid date.</source>
         <translation>Грешна дата.</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1669"/>
+        <location filename="../src/editsplitdialog.cpp" line="1674"/>
         <source>Interest must not be zero.</source>
         <translation>Лихвате не може да е нула.</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1672"/>
+        <location filename="../src/editsplitdialog.cpp" line="1677"/>
         <source>At least one value must non-zero.</source>
         <translation>Поне една стойност трябва да е различна от нула.</translation>
     </message>
@@ -4547,12 +4547,12 @@ Confirm that they have indeed occurred (or will occur today).</source>
 <context>
     <name>EditMultiAccountDialog</name>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="231"/>
+        <location filename="../src/editsplitdialog.cpp" line="232"/>
         <source>Expense with Multiple Payments</source>
         <translation>Разход с множество плащания</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="232"/>
+        <location filename="../src/editsplitdialog.cpp" line="233"/>
         <source>Income with Multiple Payments</source>
         <translation>Приход с множество плащания</translation>
     </message>
@@ -4569,89 +4569,89 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="obsolete">Описание:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="823"/>
+        <location filename="../src/editsplitdialog.cpp" line="826"/>
         <source>Description:</source>
         <comment>Transaction description property (transaction title/generic article name)</comment>
         <translation>Описание:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="829"/>
+        <location filename="../src/editsplitdialog.cpp" line="832"/>
         <source>Quantity:</source>
         <translation>Количество:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="836"/>
+        <location filename="../src/editsplitdialog.cpp" line="839"/>
         <source>Category:</source>
         <translation>Категория:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="841"/>
+        <location filename="../src/editsplitdialog.cpp" line="846"/>
         <source>Tags:</source>
         <translation>Етикети:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="847"/>
+        <location filename="../src/editsplitdialog.cpp" line="852"/>
         <source>Associated file:</source>
         <translation>Асоцииран файл:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="857"/>
+        <location filename="../src/editsplitdialog.cpp" line="862"/>
         <source>Select a file</source>
         <translation>Избери файл</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="861"/>
+        <location filename="../src/editsplitdialog.cpp" line="866"/>
         <source>Open the file</source>
         <translation>Отвори файлът</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="867"/>
+        <location filename="../src/editsplitdialog.cpp" line="872"/>
         <source>Comments:</source>
         <translation>Коментари:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="877"/>
+        <location filename="../src/editsplitdialog.cpp" line="882"/>
         <source>Related to:</source>
         <extracomment>Label for linked transactions</extracomment>
         <translation type="unfinished">Връзки:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="882"/>
+        <location filename="../src/editsplitdialog.cpp" line="887"/>
         <source>Transactions:</source>
         <translation>Транзакции:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="891"/>
+        <location filename="../src/editsplitdialog.cpp" line="896"/>
         <source>Date</source>
         <translation>Дата</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="892"/>
+        <location filename="../src/editsplitdialog.cpp" line="897"/>
         <source>Account</source>
         <translation>Сметка</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="894"/>
+        <location filename="../src/editsplitdialog.cpp" line="899"/>
         <source>Payee</source>
         <translation type="unfinished">Получател</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="895"/>
+        <location filename="../src/editsplitdialog.cpp" line="900"/>
         <source>Payer</source>
         <translation type="unfinished">Платец</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="897"/>
+        <location filename="../src/editsplitdialog.cpp" line="902"/>
         <source>Cost</source>
         <translation>Цена</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="898"/>
+        <location filename="../src/editsplitdialog.cpp" line="903"/>
         <source>Income</source>
         <translation>Приход</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="998"/>
+        <location filename="../src/editsplitdialog.cpp" line="1003"/>
         <source>Total cost:</source>
         <translation>Обща цена:</translation>
     </message>
@@ -4668,17 +4668,17 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="obsolete">Стойност</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="908"/>
+        <location filename="../src/editsplitdialog.cpp" line="913"/>
         <source>New</source>
         <translation>Нов</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="910"/>
+        <location filename="../src/editsplitdialog.cpp" line="915"/>
         <source>Edit…</source>
         <translation>Редактиране…</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="913"/>
+        <location filename="../src/editsplitdialog.cpp" line="918"/>
         <source>Delete</source>
         <translation>Изтриване</translation>
     </message>
@@ -4687,18 +4687,18 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Обща стойност:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1199"/>
-        <location filename="../src/editsplitdialog.cpp" line="1207"/>
+        <location filename="../src/editsplitdialog.cpp" line="1204"/>
+        <location filename="../src/editsplitdialog.cpp" line="1212"/>
         <source>Error</source>
         <translation>Грешка</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1199"/>
+        <location filename="../src/editsplitdialog.cpp" line="1204"/>
         <source>No suitable expense categories available.</source>
         <translation>Няма налична подходяща категория за разход.</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="1207"/>
+        <location filename="../src/editsplitdialog.cpp" line="1212"/>
         <source>A split must contain at least two transactions.</source>
         <translation>Разделянето трябва да съдържа най-малко две транзакции.</translation>
     </message>
@@ -4706,7 +4706,7 @@ Confirm that they have indeed occurred (or will occur today).</source>
 <context>
     <name>EditMultiItemDialog</name>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="264"/>
+        <location filename="../src/editsplitdialog.cpp" line="265"/>
         <source>Split Transaction</source>
         <translation>Разделяне на транзакциите</translation>
     </message>
@@ -4723,28 +4723,28 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="obsolete">Описание:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="327"/>
+        <location filename="../src/editsplitdialog.cpp" line="328"/>
         <source>Date:</source>
         <translation>Дата:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="332"/>
+        <location filename="../src/editsplitdialog.cpp" line="333"/>
         <source>Account:</source>
         <translation>Сметка:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="339"/>
+        <location filename="../src/editsplitdialog.cpp" line="342"/>
         <source>Payee/Payer:</source>
         <translation>Получатели/платци:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="419"/>
+        <location filename="../src/editsplitdialog.cpp" line="422"/>
         <source>Transactions:</source>
         <translation>Транзакции:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="428"/>
-        <location filename="../src/editsplitdialog.cpp" line="435"/>
+        <location filename="../src/editsplitdialog.cpp" line="431"/>
+        <location filename="../src/editsplitdialog.cpp" line="438"/>
         <source>Type</source>
         <translation>Вид</translation>
     </message>
@@ -4754,44 +4754,44 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="obsolete">Описание</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="302"/>
+        <location filename="../src/editsplitdialog.cpp" line="303"/>
         <source>Description:</source>
         <comment>Transaction description property (transaction title/generic article name)</comment>
         <translation>Описание:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="378"/>
+        <location filename="../src/editsplitdialog.cpp" line="381"/>
         <source>Tags:</source>
         <translation>Етикети:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="384"/>
+        <location filename="../src/editsplitdialog.cpp" line="387"/>
         <source>Associated file:</source>
         <translation>Асоцииран файл:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="394"/>
+        <location filename="../src/editsplitdialog.cpp" line="397"/>
         <source>Select a file</source>
         <translation>Избери файл</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="398"/>
+        <location filename="../src/editsplitdialog.cpp" line="401"/>
         <source>Open the file</source>
         <translation>Отвори файл</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="404"/>
+        <location filename="../src/editsplitdialog.cpp" line="407"/>
         <source>Comments:</source>
         <translation>Коментари:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="414"/>
+        <location filename="../src/editsplitdialog.cpp" line="417"/>
         <source>Related to:</source>
         <extracomment>Label for linked transactions</extracomment>
         <translation type="unfinished">Връзки:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="429"/>
+        <location filename="../src/editsplitdialog.cpp" line="432"/>
         <source>Description</source>
         <comment>Transaction description property (transaction title/generic article name)</comment>
         <translation>Описание</translation>
@@ -4805,38 +4805,38 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Депозит/внос</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="448"/>
+        <location filename="../src/editsplitdialog.cpp" line="451"/>
         <source>New</source>
         <translation>Нов</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="452"/>
+        <location filename="../src/editsplitdialog.cpp" line="455"/>
         <source>New Expense…</source>
         <translation>Нов разход …</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="453"/>
+        <location filename="../src/editsplitdialog.cpp" line="456"/>
         <source>New Income…</source>
         <translation>Нов приход…</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="454"/>
+        <location filename="../src/editsplitdialog.cpp" line="457"/>
         <source>New Deposit…</source>
         <translation>Нова вноска…</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="455"/>
+        <location filename="../src/editsplitdialog.cpp" line="458"/>
         <source>New Withdrawal…</source>
         <translation>Ново теглене …</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="456"/>
+        <location filename="../src/editsplitdialog.cpp" line="459"/>
         <source>New Securities Purchase…</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Нова покупка на ценни книжа…</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="457"/>
+        <location filename="../src/editsplitdialog.cpp" line="460"/>
         <source>New Securities Sale…</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Нова продажба на ценни книжа…</translation>
@@ -4850,71 +4850,71 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Продадени акции …</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="430"/>
-        <location filename="../src/editsplitdialog.cpp" line="442"/>
+        <location filename="../src/editsplitdialog.cpp" line="433"/>
+        <location filename="../src/editsplitdialog.cpp" line="445"/>
         <source>Account/Category</source>
         <translation>Сметка/Категория</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="431"/>
+        <location filename="../src/editsplitdialog.cpp" line="434"/>
         <source>Value</source>
         <translation>Стойност</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="436"/>
+        <location filename="../src/editsplitdialog.cpp" line="439"/>
         <source>Income</source>
         <translation>Приход</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="437"/>
+        <location filename="../src/editsplitdialog.cpp" line="440"/>
         <source>Expense</source>
         <translation>Разход</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="458"/>
+        <location filename="../src/editsplitdialog.cpp" line="461"/>
         <source>New Dividend…</source>
         <translation>Нов дивидент…</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="459"/>
+        <location filename="../src/editsplitdialog.cpp" line="462"/>
         <source>Edit…</source>
         <translation>Редактиране…</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="462"/>
+        <location filename="../src/editsplitdialog.cpp" line="465"/>
         <source>Delete</source>
         <translation>Изтриване</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="558"/>
+        <location filename="../src/editsplitdialog.cpp" line="561"/>
         <source>Total value:</source>
         <translation>Обща стойност:</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="784"/>
-        <location filename="../src/editsplitdialog.cpp" line="792"/>
-        <location filename="../src/editsplitdialog.cpp" line="796"/>
-        <location filename="../src/editsplitdialog.cpp" line="806"/>
+        <location filename="../src/editsplitdialog.cpp" line="787"/>
+        <location filename="../src/editsplitdialog.cpp" line="795"/>
+        <location filename="../src/editsplitdialog.cpp" line="799"/>
+        <location filename="../src/editsplitdialog.cpp" line="809"/>
         <source>Error</source>
         <translation>Грешка</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="784"/>
+        <location filename="../src/editsplitdialog.cpp" line="787"/>
         <source>No suitable account available.</source>
         <translation>Няма подходяща сметка на разположение.</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="792"/>
+        <location filename="../src/editsplitdialog.cpp" line="795"/>
         <source>Invalid date.</source>
         <translation>Грешна дата.</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="796"/>
+        <location filename="../src/editsplitdialog.cpp" line="799"/>
         <source>A split must contain at least two transactions.</source>
         <translation>Разделянето трябва да съдържа най-малко две транзакции.</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="806"/>
+        <location filename="../src/editsplitdialog.cpp" line="809"/>
         <source>Cannot transfer money to and from the same account.</source>
         <translation>Не можете да прехвърляте пари от една и съща сметка.</translation>
     </message>
@@ -4926,7 +4926,7 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Оферти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1100"/>
+        <location filename="../src/eqonomize.cpp" line="1104"/>
         <source>Date</source>
         <translation>Дата</translation>
     </message>
@@ -4940,45 +4940,45 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="obsolete">Оферти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1071"/>
-        <location filename="../src/eqonomize.cpp" line="1078"/>
+        <location filename="../src/eqonomize.cpp" line="1075"/>
+        <location filename="../src/eqonomize.cpp" line="1082"/>
         <source>Quotes</source>
         <comment>Financial quote</comment>
         <translation>Котировки</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1101"/>
+        <location filename="../src/eqonomize.cpp" line="1105"/>
         <source>Price per Share</source>
         <comment>Financial Shares</comment>
         <translation>Цена на акция</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1121"/>
+        <location filename="../src/eqonomize.cpp" line="1125"/>
         <source>Add</source>
         <translation>Добавяне</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1123"/>
+        <location filename="../src/eqonomize.cpp" line="1127"/>
         <source>Modify</source>
         <translation>Променяне</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1126"/>
+        <location filename="../src/eqonomize.cpp" line="1130"/>
         <source>Delete</source>
         <translation>Изтриване</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1130"/>
+        <location filename="../src/eqonomize.cpp" line="1134"/>
         <source>Import…</source>
         <translation type="unfinished">Внасяне…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1132"/>
+        <location filename="../src/eqonomize.cpp" line="1136"/>
         <source>Export…</source>
         <translation type="unfinished">Експортиране…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1167"/>
+        <location filename="../src/eqonomize.cpp" line="1171"/>
         <source>Quotes for %1</source>
         <comment>Financial quote</comment>
         <translation>Котировки на %1</translation>
@@ -4993,29 +4993,29 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Котировки на %1</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1273"/>
-        <location filename="../src/eqonomize.cpp" line="1276"/>
-        <location filename="../src/eqonomize.cpp" line="1451"/>
-        <location filename="../src/eqonomize.cpp" line="1469"/>
-        <location filename="../src/eqonomize.cpp" line="1599"/>
-        <location filename="../src/eqonomize.cpp" line="1667"/>
-        <location filename="../src/eqonomize.cpp" line="1686"/>
-        <location filename="../src/eqonomize.cpp" line="1708"/>
+        <location filename="../src/eqonomize.cpp" line="1277"/>
+        <location filename="../src/eqonomize.cpp" line="1280"/>
+        <location filename="../src/eqonomize.cpp" line="1455"/>
+        <location filename="../src/eqonomize.cpp" line="1473"/>
+        <location filename="../src/eqonomize.cpp" line="1603"/>
+        <location filename="../src/eqonomize.cpp" line="1671"/>
+        <location filename="../src/eqonomize.cpp" line="1690"/>
+        <location filename="../src/eqonomize.cpp" line="1712"/>
         <source>Error</source>
         <translation>Грешка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1273"/>
+        <location filename="../src/eqonomize.cpp" line="1277"/>
         <source>Couldn&apos;t open %1 for reading.</source>
         <translation type="unfinished">Не мога да отворя %1 за четене.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1276"/>
+        <location filename="../src/eqonomize.cpp" line="1280"/>
         <source>Error reading %1.</source>
         <translation type="unfinished">Грешка при четенето на %1.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/eqonomize.cpp" line="1437"/>
+        <location filename="../src/eqonomize.cpp" line="1441"/>
         <source>Successfully imported %n quote(s).</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -5023,12 +5023,12 @@ Confirm that they have indeed occurred (or will occur today).</source>
         </translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1439"/>
+        <location filename="../src/eqonomize.cpp" line="1443"/>
         <source>Unable to import any quotes.</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/eqonomize.cpp" line="1443"/>
+        <location filename="../src/eqonomize.cpp" line="1447"/>
         <source>Failed to import %n data row(s).</source>
         <translation type="unfinished">
             <numerusform>Неуспешно въвеждане на %n ред с данни.</numerusform>
@@ -5036,70 +5036,70 @@ Confirm that they have indeed occurred (or will occur today).</source>
         </translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1444"/>
+        <location filename="../src/eqonomize.cpp" line="1448"/>
         <source>Required columns missing.</source>
         <translation type="unfinished">Задължителните колони липсват.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1445"/>
+        <location filename="../src/eqonomize.cpp" line="1449"/>
         <source>Invalid value.</source>
         <translation type="unfinished">Невалидна стойност.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1446"/>
-        <location filename="../src/eqonomize.cpp" line="1686"/>
-        <location filename="../src/eqonomize.cpp" line="1708"/>
+        <location filename="../src/eqonomize.cpp" line="1450"/>
+        <location filename="../src/eqonomize.cpp" line="1690"/>
+        <location filename="../src/eqonomize.cpp" line="1712"/>
         <source>Invalid date.</source>
         <translation>Грешна дата.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1448"/>
+        <location filename="../src/eqonomize.cpp" line="1452"/>
         <source>No data found.</source>
         <translation type="unfinished">Няма намерени данни.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1453"/>
+        <location filename="../src/eqonomize.cpp" line="1457"/>
         <source>Information</source>
         <translation type="unfinished">Информация</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1469"/>
+        <location filename="../src/eqonomize.cpp" line="1473"/>
         <source>Unrecognized date format.</source>
         <translation type="unfinished">Неразпознат формат за дата.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1474"/>
+        <location filename="../src/eqonomize.cpp" line="1478"/>
         <source>Specify Format</source>
         <translation type="unfinished">Определете Format</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1479"/>
+        <location filename="../src/eqonomize.cpp" line="1483"/>
         <source>The format of dates and/or numbers in the CSV file is ambiguous. Please select the correct format.</source>
         <translation type="unfinished">Форматът на дати и / или цифри в CSV файла е двусмислен. Моля, изберете правилния формат.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1484"/>
+        <location filename="../src/eqonomize.cpp" line="1488"/>
         <source>Date format:</source>
         <translation type="unfinished">Формат на датата:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1527"/>
+        <location filename="../src/eqonomize.cpp" line="1531"/>
         <source>Value format:</source>
         <translation type="unfinished">Стойност на формата:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1599"/>
+        <location filename="../src/eqonomize.cpp" line="1603"/>
         <source>Couldn&apos;t open file for writing.</source>
         <translation type="unfinished">Не мога да отворя файла за писане.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1613"/>
-        <location filename="../src/eqonomize.cpp" line="1621"/>
+        <location filename="../src/eqonomize.cpp" line="1617"/>
+        <location filename="../src/eqonomize.cpp" line="1625"/>
         <source>Quotes: %1</source>
         <translation type="unfinished">Котировки: %1</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1667"/>
+        <location filename="../src/eqonomize.cpp" line="1671"/>
         <source>Error while writing file; file was not saved.</source>
         <translation type="unfinished">Грешка при запис на файл; файлът не е запазен.</translation>
     </message>
@@ -5194,25 +5194,25 @@ Confirm that they have indeed occurred (or will occur today).</source>
 <context>
     <name>EditScheduledDebtPaymentDialog</name>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="510"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="512"/>
         <source>Transaction</source>
         <translation>Транзакция</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="513"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="515"/>
         <source>Recurrence</source>
         <translation>Повторение</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="579"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="599"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="581"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="601"/>
         <source>Edit Debt Payment</source>
         <translation>Редакция на погасителна вноска</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="570"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="579"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="599"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="572"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="581"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="601"/>
         <source>New Debt Payment</source>
         <translation>Ново плащане по дълг</translation>
     </message>
@@ -5227,40 +5227,40 @@ Confirm that they have indeed occurred (or will occur today).</source>
 <context>
     <name>EditScheduledMultiAccountDialog</name>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="381"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="383"/>
         <source>Transactions</source>
         <translation>Транзакции</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="384"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="386"/>
         <source>Recurrence</source>
         <translation>Повторение</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="444"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="453"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="463"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="483"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="446"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="455"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="465"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="485"/>
         <source>New Expense with Multiple Payments</source>
         <translation>Нов разход с множество плащания</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="444"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="453"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="463"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="483"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="446"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="455"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="465"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="485"/>
         <source>New Income with Multiple Payments</source>
         <translation>Нов приход с множество плащания</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="463"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="483"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="465"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="485"/>
         <source>Edit Expense with Multiple Payments</source>
         <translation>Редакция на разход с множество плащания</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="463"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="483"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="465"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="485"/>
         <source>Edit Income with Multiple Payments</source>
         <translation>Редакция на приход с множество плащания</translation>
     </message>
@@ -5268,25 +5268,25 @@ Confirm that they have indeed occurred (or will occur today).</source>
 <context>
     <name>EditScheduledMultiItemDialog</name>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="258"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="259"/>
         <source>Transactions</source>
         <translation>Транзакции</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="261"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="262"/>
         <source>Recurrence</source>
         <translation>Повторение</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="326"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="335"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="355"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="328"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="337"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="357"/>
         <source>New Split Transaction</source>
         <translation>Нова разделена транзакция</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="335"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="355"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="337"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="357"/>
         <source>Edit Split Transaction</source>
         <translation>Редакция на разделена транзакция</translation>
     </message>
@@ -5294,27 +5294,27 @@ Confirm that they have indeed occurred (or will occur today).</source>
 <context>
     <name>EditScheduledTransactionDialog</name>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="50"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="51"/>
         <source>Expense</source>
         <translation>Разход</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="55"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="56"/>
         <source>Dividend</source>
         <translation>Дивиденти</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="56"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="57"/>
         <source>Income</source>
         <translation>Приход</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="61"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="62"/>
         <source>Reinvested Dividend</source>
         <translation>Реинвестирани дивиденти</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="66"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="67"/>
         <source>Transfer</source>
         <translation>Прехвърляне</translation>
     </message>
@@ -5327,102 +5327,102 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Продажба с поръчител</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="71"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="72"/>
         <source>Securities Purchase</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Покупка на ценни книжа</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="76"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="77"/>
         <source>Securities Sale</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Продажба на ценни книжа</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="84"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="85"/>
         <source>Recurrence</source>
         <translation>Повторение</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="154"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="180"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="205"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="227"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="155"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="181"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="206"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="228"/>
         <source>New Expense</source>
         <translation>Нов разход</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="154"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="180"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="155"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="181"/>
         <source>New Expense Paid with Loan</source>
         <translation>Нов разход платен с дълг</translation>
-    </message>
-    <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="156"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="182"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="208"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="229"/>
-        <source>New Dividend</source>
-        <translation>Нов дивидент</translation>
     </message>
     <message>
         <location filename="../src/editscheduledtransactiondialog.cpp" line="157"/>
         <location filename="../src/editscheduledtransactiondialog.cpp" line="183"/>
         <location filename="../src/editscheduledtransactiondialog.cpp" line="209"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="231"/>
-        <source>New Income</source>
-        <translation>Нов приход</translation>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="230"/>
+        <source>New Dividend</source>
+        <translation>Нов дивидент</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="160"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="186"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="212"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="234"/>
-        <source>New Transfer</source>
-        <translation>Нов трансфер</translation>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="158"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="184"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="210"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="232"/>
+        <source>New Income</source>
+        <translation>Нов приход</translation>
     </message>
     <message>
         <location filename="../src/editscheduledtransactiondialog.cpp" line="161"/>
         <location filename="../src/editscheduledtransactiondialog.cpp" line="187"/>
         <location filename="../src/editscheduledtransactiondialog.cpp" line="213"/>
         <location filename="../src/editscheduledtransactiondialog.cpp" line="235"/>
+        <source>New Transfer</source>
+        <translation>Нов трансфер</translation>
+    </message>
+    <message>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="162"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="188"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="214"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="236"/>
         <source>New Securities Purchase</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Нова покупка на ценни книжа</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="162"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="188"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="207"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="229"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="163"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="189"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="208"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="230"/>
         <source>New Reinvested Dividend</source>
         <translation>Нов реинвестиран дивиден</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="164"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="190"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="214"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="236"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="165"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="191"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="215"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="237"/>
         <source>New Securities Sale</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Нова продажба на ценни книжа</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="207"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="229"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="208"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="230"/>
         <source>Edit Reinvested Dividend</source>
         <translation>Редакция на реинвестиран дивидент</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="213"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="235"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="214"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="236"/>
         <source>Edit Securities Purchase</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Редактиране на покупка на ценни книжа</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="214"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="236"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="215"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="237"/>
         <source>Edit Securities Sale</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Редактиране на продажба на ценни книжа</translation>
@@ -5436,26 +5436,26 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Нова продажба с поръчител</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="205"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="227"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="206"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="228"/>
         <source>Edit Expense</source>
         <translation>Редактиране на разходи</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="208"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="230"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="209"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="231"/>
         <source>Edit Dividend</source>
         <translation>Редактиране на дивиденти</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="209"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="231"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="210"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="232"/>
         <source>Edit Income</source>
         <translation>Редактиране на приходи</translation>
     </message>
     <message>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="212"/>
-        <location filename="../src/editscheduledtransactiondialog.cpp" line="234"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="213"/>
+        <location filename="../src/editscheduledtransactiondialog.cpp" line="235"/>
         <source>Edit Transfer</source>
         <translation>Редактиране на трансфери</translation>
     </message>
@@ -5471,12 +5471,12 @@ Confirm that they have indeed occurred (or will occur today).</source>
 <context>
     <name>EditSecurityDialog</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2294"/>
+        <location filename="../src/eqonomize.cpp" line="2298"/>
         <source>Type:</source>
         <translation>Вид:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2297"/>
+        <location filename="../src/eqonomize.cpp" line="2301"/>
         <source>Mutual Fund</source>
         <translation>Взаимен фонд</translation>
     </message>
@@ -5489,62 +5489,62 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="obsolete">Акция</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2298"/>
+        <location filename="../src/eqonomize.cpp" line="2302"/>
         <source>Stock</source>
         <comment>Financial stock</comment>
         <translation>Акция</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2299"/>
+        <location filename="../src/eqonomize.cpp" line="2303"/>
         <source>Other</source>
         <translation>Друг</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2302"/>
+        <location filename="../src/eqonomize.cpp" line="2306"/>
         <source>Name:</source>
         <translation>Име:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2305"/>
+        <location filename="../src/eqonomize.cpp" line="2309"/>
         <source>Account:</source>
         <translation>Сметка:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2309"/>
+        <location filename="../src/eqonomize.cpp" line="2313"/>
         <source>Decimals in shares:</source>
         <comment>Financial shares</comment>
         <translation>Десетични знаци в акциите:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2315"/>
+        <location filename="../src/eqonomize.cpp" line="2319"/>
         <source>Initial shares:</source>
         <comment>Financial shares</comment>
         <translation>Първоначални акции:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2318"/>
+        <location filename="../src/eqonomize.cpp" line="2322"/>
         <source>Decimals in quotes:</source>
         <comment>Financial quote</comment>
         <translation>Десетични знаци в котировките:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2324"/>
+        <location filename="../src/eqonomize.cpp" line="2328"/>
         <source>Initial quote:</source>
         <comment>Financial quote</comment>
         <translation>Първоначален котировка:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2337"/>
+        <location filename="../src/eqonomize.cpp" line="2341"/>
         <source>Security is closed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2364"/>
+        <location filename="../src/eqonomize.cpp" line="2368"/>
         <source>Empty name.</source>
         <translation>Празно име.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2377"/>
+        <location filename="../src/eqonomize.cpp" line="2381"/>
         <source>No suitable account available.</source>
         <translation>Няма подходяща сметка на разположение.</translation>
     </message>
@@ -5574,18 +5574,18 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Първоначален оферта:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2329"/>
+        <location filename="../src/eqonomize.cpp" line="2333"/>
         <source>Date:</source>
         <translation>Дата:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2334"/>
+        <location filename="../src/eqonomize.cpp" line="2338"/>
         <source>Description:</source>
         <translation>Описание:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2364"/>
-        <location filename="../src/eqonomize.cpp" line="2377"/>
+        <location filename="../src/eqonomize.cpp" line="2368"/>
+        <location filename="../src/eqonomize.cpp" line="2381"/>
         <source>Error</source>
         <translation>Грешка</translation>
     </message>
@@ -5609,7 +5609,7 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Преместни акции:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="932"/>
+        <location filename="../src/eqonomize.cpp" line="936"/>
         <source>All</source>
         <translation>Всички</translation>
     </message>
@@ -5622,31 +5622,31 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Получени акции:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="896"/>
+        <location filename="../src/eqonomize.cpp" line="900"/>
         <source>Securities Exchange</source>
         <comment>Shares of one security directly exchanged for shares of another; Financial security (e.g. stock, mutual fund)</comment>
         <translation>Размяна на ценни книжа</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="903"/>
+        <location filename="../src/eqonomize.cpp" line="907"/>
         <source>From security:</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>От ценна книга:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="927"/>
+        <location filename="../src/eqonomize.cpp" line="931"/>
         <source>Shares moved:</source>
         <comment>Financial shares</comment>
         <translation>Преместни акции:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="938"/>
+        <location filename="../src/eqonomize.cpp" line="942"/>
         <source>To security:</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>На ценна книга:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="943"/>
+        <location filename="../src/eqonomize.cpp" line="947"/>
         <source>Shares received:</source>
         <comment>Financial shares</comment>
         <translation>Получени акции:</translation>
@@ -5656,20 +5656,20 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Стойност:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="947"/>
+        <location filename="../src/eqonomize.cpp" line="951"/>
         <source>Date:</source>
         <translation>Дата:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1043"/>
-        <location filename="../src/eqonomize.cpp" line="1055"/>
+        <location filename="../src/eqonomize.cpp" line="1047"/>
         <location filename="../src/eqonomize.cpp" line="1059"/>
         <location filename="../src/eqonomize.cpp" line="1063"/>
+        <location filename="../src/eqonomize.cpp" line="1067"/>
         <source>Error</source>
         <translation>Грешка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1043"/>
+        <location filename="../src/eqonomize.cpp" line="1047"/>
         <source>No other security available for exchange in the account.</source>
         <comment>Shares of one security directly exchanged for shares of another; Financial security (e.g. stock, mutual fund)</comment>
         <translation>Няма други ценни книжа за размяна по сметката.</translation>
@@ -5679,13 +5679,13 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Няма друга защита за търговия по сметката.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1055"/>
+        <location filename="../src/eqonomize.cpp" line="1059"/>
         <source>Selected to and from securities are the same.</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Избраните и тези ценни книжа са едни и същи.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1063"/>
+        <location filename="../src/eqonomize.cpp" line="1067"/>
         <source>Zero shares not allowed.</source>
         <comment>Financial shares</comment>
         <translation>Нулеви акции не са разрешени.</translation>
@@ -5695,7 +5695,7 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Избраните и тези ценни книжа са едни и същи.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1059"/>
+        <location filename="../src/eqonomize.cpp" line="1063"/>
         <source>Invalid date.</source>
         <translation>Грешна дата.</translation>
     </message>
@@ -5835,26 +5835,26 @@ Confirm that they have indeed occurred (or will occur today).</source>
 <context>
     <name>Eqonomize</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2595"/>
+        <location filename="../src/eqonomize.cpp" line="2630"/>
         <source>Accounts &amp;&amp; Categories</source>
         <translation>Сметки и категории</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2597"/>
-        <location filename="../src/eqonomize.cpp" line="2642"/>
-        <location filename="../src/eqonomize.cpp" line="7625"/>
+        <location filename="../src/eqonomize.cpp" line="2632"/>
+        <location filename="../src/eqonomize.cpp" line="2677"/>
+        <location filename="../src/eqonomize.cpp" line="7664"/>
         <source>Expenses</source>
         <translation>Разходи</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2599"/>
-        <location filename="../src/eqonomize.cpp" line="2640"/>
-        <location filename="../src/eqonomize.cpp" line="7552"/>
+        <location filename="../src/eqonomize.cpp" line="2634"/>
+        <location filename="../src/eqonomize.cpp" line="2675"/>
+        <location filename="../src/eqonomize.cpp" line="7591"/>
         <source>Incomes</source>
         <translation>Приходи</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2601"/>
+        <location filename="../src/eqonomize.cpp" line="2636"/>
         <source>Transfers</source>
         <translation>Трансфери</translation>
     </message>
@@ -5879,12 +5879,12 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Ценни книжа</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2605"/>
+        <location filename="../src/eqonomize.cpp" line="2640"/>
         <source>Schedule</source>
         <translation>График</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2618"/>
+        <location filename="../src/eqonomize.cpp" line="2653"/>
         <source>Account / Category</source>
         <translation>Сметка / Категория</translation>
     </message>
@@ -5906,117 +5906,117 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">%2 от %1</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7961"/>
+        <location filename="../src/eqonomize.cpp" line="8000"/>
         <source>Accounts</source>
         <translation>Сметки</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2663"/>
-        <location filename="../src/eqonomize.cpp" line="7731"/>
+        <location filename="../src/eqonomize.cpp" line="2698"/>
+        <location filename="../src/eqonomize.cpp" line="7770"/>
         <source>Includes budgeted transactions</source>
         <translation>Включва бюджетни транзакции</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2644"/>
-        <location filename="../src/eqonomize.cpp" line="2926"/>
-        <location filename="../src/eqonomize.cpp" line="5736"/>
-        <location filename="../src/eqonomize.cpp" line="5752"/>
-        <location filename="../src/eqonomize.cpp" line="7701"/>
-        <location filename="../src/eqonomize.cpp" line="8089"/>
-        <location filename="../src/eqonomize.cpp" line="9821"/>
+        <location filename="../src/eqonomize.cpp" line="2679"/>
+        <location filename="../src/eqonomize.cpp" line="2961"/>
+        <location filename="../src/eqonomize.cpp" line="5775"/>
+        <location filename="../src/eqonomize.cpp" line="5791"/>
+        <location filename="../src/eqonomize.cpp" line="7740"/>
+        <location filename="../src/eqonomize.cpp" line="8128"/>
+        <location filename="../src/eqonomize.cpp" line="9868"/>
         <source>Tags</source>
         <translation>Етикети</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2671"/>
+        <location filename="../src/eqonomize.cpp" line="2706"/>
         <source>Period</source>
         <translation>Период</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2675"/>
-        <location filename="../src/eqonomize.cpp" line="2847"/>
-        <location filename="../src/eqonomize.cpp" line="2923"/>
+        <location filename="../src/eqonomize.cpp" line="2710"/>
+        <location filename="../src/eqonomize.cpp" line="2882"/>
+        <location filename="../src/eqonomize.cpp" line="2958"/>
         <source>From</source>
         <translation>От</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2686"/>
-        <location filename="../src/eqonomize.cpp" line="2859"/>
-        <location filename="../src/eqonomize.cpp" line="2924"/>
+        <location filename="../src/eqonomize.cpp" line="2721"/>
+        <location filename="../src/eqonomize.cpp" line="2894"/>
+        <location filename="../src/eqonomize.cpp" line="2959"/>
         <source>To</source>
         <translation>До</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2703"/>
+        <location filename="../src/eqonomize.cpp" line="2738"/>
         <source>Select Period</source>
         <translation>Избор на период</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2705"/>
-        <location filename="../src/eqonomize.cpp" line="8172"/>
+        <location filename="../src/eqonomize.cpp" line="2740"/>
+        <location filename="../src/eqonomize.cpp" line="8220"/>
         <source>Current Month</source>
         <translation>Текущ месец</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2706"/>
-        <location filename="../src/eqonomize.cpp" line="8173"/>
+        <location filename="../src/eqonomize.cpp" line="2741"/>
+        <location filename="../src/eqonomize.cpp" line="8221"/>
         <source>Current Year</source>
         <translation>Текуща година</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2707"/>
-        <location filename="../src/eqonomize.cpp" line="8174"/>
+        <location filename="../src/eqonomize.cpp" line="2742"/>
+        <location filename="../src/eqonomize.cpp" line="8222"/>
         <source>Current Whole Month</source>
         <translation>Целият текущ месец</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2708"/>
-        <location filename="../src/eqonomize.cpp" line="8175"/>
+        <location filename="../src/eqonomize.cpp" line="2743"/>
+        <location filename="../src/eqonomize.cpp" line="8223"/>
         <source>Current Whole Year</source>
         <translation>Цялата текуща година</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2709"/>
+        <location filename="../src/eqonomize.cpp" line="2744"/>
         <source>Whole Past Month</source>
         <translation>Целият изминал месец</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2710"/>
+        <location filename="../src/eqonomize.cpp" line="2745"/>
         <source>Whole Past Year</source>
         <translation>Цялата изминала година</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2711"/>
+        <location filename="../src/eqonomize.cpp" line="2746"/>
         <source>Previous Month</source>
         <translation>Предходния месец</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2712"/>
+        <location filename="../src/eqonomize.cpp" line="2747"/>
         <source>Previous Year</source>
         <translation>Предходната година</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2715"/>
+        <location filename="../src/eqonomize.cpp" line="2750"/>
         <source>Show partial budget</source>
         <translation>Покажи частично бюджета</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2720"/>
+        <location filename="../src/eqonomize.cpp" line="2755"/>
         <source>Edit Budget</source>
         <translation>Редактиране на бюджета</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2724"/>
+        <location filename="../src/eqonomize.cpp" line="2759"/>
         <source>Budget:</source>
         <translation>Бюджет:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2734"/>
+        <location filename="../src/eqonomize.cpp" line="2769"/>
         <source>Month:</source>
         <translation>Месец:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2742"/>
+        <location filename="../src/eqonomize.cpp" line="2777"/>
         <source>Result previous month:</source>
         <translation>Резултат за предходния месец:</translation>
     </message>
@@ -6025,7 +6025,7 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Нов поръчител…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2807"/>
+        <location filename="../src/eqonomize.cpp" line="2842"/>
         <source>New Transaction</source>
         <translation>Нова транзакция</translation>
     </message>
@@ -6034,16 +6034,16 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Задаване оферта …</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2822"/>
-        <location filename="../src/eqonomize.cpp" line="7434"/>
-        <location filename="../src/eqonomize.cpp" line="7501"/>
-        <location filename="../src/eqonomize.cpp" line="7704"/>
+        <location filename="../src/eqonomize.cpp" line="2857"/>
+        <location filename="../src/eqonomize.cpp" line="7473"/>
+        <location filename="../src/eqonomize.cpp" line="7540"/>
+        <location filename="../src/eqonomize.cpp" line="7743"/>
         <source>Name</source>
         <translation>Име</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2823"/>
-        <location filename="../src/eqonomize.cpp" line="7741"/>
+        <location filename="../src/eqonomize.cpp" line="2858"/>
+        <location filename="../src/eqonomize.cpp" line="7780"/>
         <source>Value</source>
         <translation>Стойност</translation>
     </message>
@@ -6056,55 +6056,55 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Оферта</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2826"/>
+        <location filename="../src/eqonomize.cpp" line="2861"/>
         <source>Cost</source>
         <translation>Цена</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2827"/>
+        <location filename="../src/eqonomize.cpp" line="2862"/>
         <source>Profit</source>
         <translation>Печалба</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2828"/>
+        <location filename="../src/eqonomize.cpp" line="2863"/>
         <source>Yearly Rate</source>
         <translation>Годишен темп</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2829"/>
-        <location filename="../src/eqonomize.cpp" line="2920"/>
+        <location filename="../src/eqonomize.cpp" line="2864"/>
+        <location filename="../src/eqonomize.cpp" line="2955"/>
         <source>Type</source>
         <translation>Вид</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2830"/>
+        <location filename="../src/eqonomize.cpp" line="2865"/>
         <source>Account</source>
         <translation>Сметка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2843"/>
+        <location filename="../src/eqonomize.cpp" line="2878"/>
         <source>Statistics Period</source>
         <translation>Статистически период</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2902"/>
+        <location filename="../src/eqonomize.cpp" line="2937"/>
         <source>New Schedule</source>
         <translation>Нов график</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2905"/>
+        <location filename="../src/eqonomize.cpp" line="2940"/>
         <source>Edit</source>
         <translation>Редактиране</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2909"/>
-        <location filename="../src/eqonomize.cpp" line="5683"/>
-        <location filename="../src/eqonomize.cpp" line="8044"/>
+        <location filename="../src/eqonomize.cpp" line="2944"/>
+        <location filename="../src/eqonomize.cpp" line="5722"/>
+        <location filename="../src/eqonomize.cpp" line="8083"/>
         <source>Remove</source>
         <translation>Премахване</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2919"/>
+        <location filename="../src/eqonomize.cpp" line="2954"/>
         <source>Next Occurrence</source>
         <translation>Следващо появяване</translation>
     </message>
@@ -6118,246 +6118,246 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="obsolete">Описание</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2922"/>
+        <location filename="../src/eqonomize.cpp" line="2957"/>
         <source>Amount</source>
         <translation>Сума</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2925"/>
+        <location filename="../src/eqonomize.cpp" line="2960"/>
         <source>Payee/Payer</source>
         <translation>Получатели/платци</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2927"/>
+        <location filename="../src/eqonomize.cpp" line="2962"/>
         <source>Comments</source>
         <translation>Коментари</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3184"/>
+        <location filename="../src/eqonomize.cpp" line="3223"/>
         <source>Set Schedule Confirmation Time</source>
         <translation>Нагласяне на време за потвърждение</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3187"/>
+        <location filename="../src/eqonomize.cpp" line="3226"/>
         <source>Schedule confirmation time:</source>
         <translation>Нагласявне на време за потвърждение:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3208"/>
+        <location filename="../src/eqonomize.cpp" line="3247"/>
         <source>Set Budget Period</source>
         <translation>Период за бюджета</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3211"/>
+        <location filename="../src/eqonomize.cpp" line="3250"/>
         <source>First day in budget month:</source>
         <translation>Първи ден на бюджетния месец:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3218"/>
-        <location filename="../src/eqonomize.cpp" line="3260"/>
+        <location filename="../src/eqonomize.cpp" line="3257"/>
+        <location filename="../src/eqonomize.cpp" line="3299"/>
         <source>1st</source>
         <translation>1-ви</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3219"/>
-        <location filename="../src/eqonomize.cpp" line="3261"/>
+        <location filename="../src/eqonomize.cpp" line="3258"/>
+        <location filename="../src/eqonomize.cpp" line="3300"/>
         <source>2nd</source>
         <translation>2-ри</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3220"/>
-        <location filename="../src/eqonomize.cpp" line="3262"/>
+        <location filename="../src/eqonomize.cpp" line="3259"/>
+        <location filename="../src/eqonomize.cpp" line="3301"/>
         <source>3rd</source>
         <translation>3-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3221"/>
-        <location filename="../src/eqonomize.cpp" line="3263"/>
+        <location filename="../src/eqonomize.cpp" line="3260"/>
+        <location filename="../src/eqonomize.cpp" line="3302"/>
         <source>4th</source>
         <translation>4-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3222"/>
+        <location filename="../src/eqonomize.cpp" line="3261"/>
         <source>5th</source>
         <translation>5-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3223"/>
+        <location filename="../src/eqonomize.cpp" line="3262"/>
         <source>6th</source>
         <translation>6-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3224"/>
+        <location filename="../src/eqonomize.cpp" line="3263"/>
         <source>7th</source>
         <translation>7-ми</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3225"/>
+        <location filename="../src/eqonomize.cpp" line="3264"/>
         <source>8th</source>
         <translation>8-ми</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3226"/>
+        <location filename="../src/eqonomize.cpp" line="3265"/>
         <source>9th</source>
         <translation>9-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3227"/>
+        <location filename="../src/eqonomize.cpp" line="3266"/>
         <source>10th</source>
         <translation>10-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3228"/>
+        <location filename="../src/eqonomize.cpp" line="3267"/>
         <source>11th</source>
         <translation>11-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3229"/>
+        <location filename="../src/eqonomize.cpp" line="3268"/>
         <source>12th</source>
         <translation>12-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3230"/>
+        <location filename="../src/eqonomize.cpp" line="3269"/>
         <source>13th</source>
         <translation>13-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3231"/>
+        <location filename="../src/eqonomize.cpp" line="3270"/>
         <source>14th</source>
         <translation>14-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3232"/>
+        <location filename="../src/eqonomize.cpp" line="3271"/>
         <source>15th</source>
         <translation>15-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3233"/>
+        <location filename="../src/eqonomize.cpp" line="3272"/>
         <source>16th</source>
         <translation>16-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3234"/>
+        <location filename="../src/eqonomize.cpp" line="3273"/>
         <source>17th</source>
         <translation>17-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3235"/>
+        <location filename="../src/eqonomize.cpp" line="3274"/>
         <source>18th</source>
         <translation>18-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3236"/>
+        <location filename="../src/eqonomize.cpp" line="3275"/>
         <source>19th</source>
         <translation>19-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3237"/>
+        <location filename="../src/eqonomize.cpp" line="3276"/>
         <source>20th</source>
         <translation>20-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3238"/>
+        <location filename="../src/eqonomize.cpp" line="3277"/>
         <source>21st</source>
         <translation>21-ви</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3239"/>
+        <location filename="../src/eqonomize.cpp" line="3278"/>
         <source>22nd</source>
         <translation>22-ри</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3240"/>
+        <location filename="../src/eqonomize.cpp" line="3279"/>
         <source>23rd</source>
         <translation>23-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3241"/>
+        <location filename="../src/eqonomize.cpp" line="3280"/>
         <source>24th</source>
         <translation>24-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3242"/>
+        <location filename="../src/eqonomize.cpp" line="3281"/>
         <source>25th</source>
         <translation>25-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3243"/>
+        <location filename="../src/eqonomize.cpp" line="3282"/>
         <source>26th</source>
         <translation>26-ти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3244"/>
+        <location filename="../src/eqonomize.cpp" line="3283"/>
         <source>27th</source>
         <translation>27-ми</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3245"/>
+        <location filename="../src/eqonomize.cpp" line="3284"/>
         <source>28th</source>
         <translation>28-ми</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3246"/>
-        <location filename="../src/eqonomize.cpp" line="3264"/>
+        <location filename="../src/eqonomize.cpp" line="3285"/>
+        <location filename="../src/eqonomize.cpp" line="3303"/>
         <source>Last</source>
         <translation>Последен</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3247"/>
-        <location filename="../src/eqonomize.cpp" line="3265"/>
+        <location filename="../src/eqonomize.cpp" line="3286"/>
+        <location filename="../src/eqonomize.cpp" line="3304"/>
         <source>2nd Last</source>
         <translation>2-ия последен</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3248"/>
-        <location filename="../src/eqonomize.cpp" line="3266"/>
+        <location filename="../src/eqonomize.cpp" line="3287"/>
+        <location filename="../src/eqonomize.cpp" line="3305"/>
         <source>3rd Last</source>
         <translation>3-ия последен</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3249"/>
+        <location filename="../src/eqonomize.cpp" line="3288"/>
         <source>4th Last</source>
         <translation>4-ия последен</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3250"/>
+        <location filename="../src/eqonomize.cpp" line="3289"/>
         <source>5th Last</source>
         <translation>5-ия последен</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3884"/>
+        <location filename="../src/eqonomize.cpp" line="3923"/>
         <source>Reopen Security</source>
         <comment>Mark security as not closed</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3887"/>
-        <location filename="../src/eqonomize.cpp" line="8118"/>
+        <location filename="../src/eqonomize.cpp" line="3926"/>
+        <location filename="../src/eqonomize.cpp" line="8157"/>
         <source>Close Security</source>
         <comment>Mark security as closed</comment>
         <translation type="unfinished">Затваряне на ценна книга</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="4484"/>
+        <location filename="../src/eqonomize.cpp" line="4523"/>
         <source>Timestamp</source>
         <translation>Време</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="5398"/>
-        <location filename="../src/eqonomize.cpp" line="5405"/>
-        <location filename="../src/eqonomize.cpp" line="5429"/>
-        <location filename="../src/eqonomize.cpp" line="8093"/>
+        <location filename="../src/eqonomize.cpp" line="5437"/>
+        <location filename="../src/eqonomize.cpp" line="5444"/>
+        <location filename="../src/eqonomize.cpp" line="5468"/>
+        <location filename="../src/eqonomize.cpp" line="8132"/>
         <source>Links</source>
         <translation type="unfinished">Връзки</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="5423"/>
-        <location filename="../src/eqonomize.cpp" line="5660"/>
+        <location filename="../src/eqonomize.cpp" line="5462"/>
+        <location filename="../src/eqonomize.cpp" line="5699"/>
         <source>Remove Link</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="5452"/>
+        <location filename="../src/eqonomize.cpp" line="5491"/>
         <source>Link to &quot;%1&quot;</source>
         <extracomment>create link to transaction (link used as verb)</extracomment>
         <translation type="unfinished"></translation>
@@ -6367,166 +6367,176 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="obsolete">Информация</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="5664"/>
+        <location filename="../src/eqonomize.cpp" line="5703"/>
         <source>All</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="5790"/>
-        <location filename="../src/eqonomize.cpp" line="8046"/>
+        <location filename="../src/eqonomize.cpp" line="5829"/>
+        <location filename="../src/eqonomize.cpp" line="8085"/>
         <source>Group Accounts</source>
         <translation>Групиране на сметките</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6336"/>
+        <location filename="../src/eqonomize.cpp" line="6375"/>
         <source>Import Options</source>
         <translation>Опции за импорт</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6339"/>
+        <location filename="../src/eqonomize.cpp" line="6378"/>
         <source>Ignore duplicate transactions</source>
         <translation>Игнориране на дублиращи се транзакции</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6341"/>
+        <location filename="../src/eqonomize.cpp" line="6380"/>
         <source>Rename duplicate accounts</source>
         <translation>Преименуване на дублиращи се транзакции</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6343"/>
+        <location filename="../src/eqonomize.cpp" line="6382"/>
         <source>Rename duplicate categories</source>
         <translation>Преименуване на дублиращи се категории</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6345"/>
+        <location filename="../src/eqonomize.cpp" line="6384"/>
         <source>Rename duplicate securities</source>
         <translation>Преименуване на дублиращи се ценни книжа</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6421"/>
+        <location filename="../src/eqonomize.cpp" line="6460"/>
         <source>Synchronization Settings</source>
         <translation>Настройки за синхронизация</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6424"/>
+        <location filename="../src/eqonomize.cpp" line="6463"/>
         <source>Web address:</source>
         <translation>WEB адрес:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6428"/>
+        <location filename="../src/eqonomize.cpp" line="6467"/>
         <source>Download command:</source>
         <translation>Команда за сваляне:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6475"/>
+        <location filename="../src/eqonomize.cpp" line="6514"/>
         <source>Couldn&apos;t create temporary file.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8047"/>
+        <location filename="../src/eqonomize.cpp" line="8086"/>
         <source>Group by Type</source>
         <translation type="unfinished">Групиране по вид</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8049"/>
+        <location filename="../src/eqonomize.cpp" line="8088"/>
         <source>Group by Bank</source>
         <translation type="unfinished">Групиране по банка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8051"/>
+        <location filename="../src/eqonomize.cpp" line="8090"/>
         <source>Group by Currency</source>
         <translation type="unfinished">Групиране по валута</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8071"/>
+        <location filename="../src/eqonomize.cpp" line="8110"/>
         <source>Duplicate Transaction…</source>
         <comment>duplicate as verb</comment>
         <translation>Дублирай транзакция...</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8082"/>
+        <location filename="../src/eqonomize.cpp" line="8121"/>
         <source>Convert to Transfer…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8095"/>
+        <location filename="../src/eqonomize.cpp" line="8134"/>
         <source>Create Link</source>
         <extracomment>create link to or between transaction(s)</extracomment>
         <translation type="unfinished">Създаване на връзка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8195"/>
+        <location filename="../src/eqonomize.cpp" line="8204"/>
+        <source>Initialize account and category as empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/eqonomize.cpp" line="8209"/>
+        <source>If not activated properties from the most recent transaction will be used.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/eqonomize.cpp" line="8243"/>
         <source>Reset Column Widths</source>
         <translation type="unfinished">Ширина на колоните по подразбиране</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8280"/>
+        <location filename="../src/eqonomize.cpp" line="8327"/>
         <source>New Tag…</source>
         <translation>Нов Етикет...</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8281"/>
+        <location filename="../src/eqonomize.cpp" line="8328"/>
         <source>Rename Tag…</source>
         <translation>Преименувай Етикет...</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8282"/>
+        <location filename="../src/eqonomize.cpp" line="8329"/>
         <source>Remove Tag</source>
         <translation>Премахване на Етикет</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9247"/>
+        <location filename="../src/eqonomize.cpp" line="9294"/>
         <source>Rename Account Group</source>
         <translation type="unfinished">Преименуване на група</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9247"/>
+        <location filename="../src/eqonomize.cpp" line="9294"/>
         <source>Name:</source>
         <translation type="unfinished">Име:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9304"/>
+        <location filename="../src/eqonomize.cpp" line="9351"/>
         <source>Close securities?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9304"/>
+        <location filename="../src/eqonomize.cpp" line="9351"/>
         <source>Reopen securities?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9304"/>
+        <location filename="../src/eqonomize.cpp" line="9351"/>
         <source>Do you wish to close associated securities?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9304"/>
+        <location filename="../src/eqonomize.cpp" line="9351"/>
         <source>Do you wish to reopen associated securities?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9574"/>
+        <location filename="../src/eqonomize.cpp" line="9621"/>
         <source>The entered name is used by another income category.</source>
         <translation type="unfinished">Въведеното име се използва от друга категория доходи.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9840"/>
+        <location filename="../src/eqonomize.cpp" line="9887"/>
         <source>New Tag</source>
         <translation>Нив Етикет</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9840"/>
-        <location filename="../src/eqonomize.cpp" line="9903"/>
+        <location filename="../src/eqonomize.cpp" line="9887"/>
+        <location filename="../src/eqonomize.cpp" line="9965"/>
         <source>Tag name:</source>
         <translation>Имет на етикета:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9873"/>
+        <location filename="../src/eqonomize.cpp" line="9927"/>
         <source>Remove tag?</source>
         <translation>Премахване на етикета?</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/eqonomize.cpp" line="9873"/>
+        <location filename="../src/eqonomize.cpp" line="9927"/>
         <source>Do you wish to remove the tag &quot;%1&quot; from %n transaction(s)?</source>
         <translation>
             <numerusform>Желаете ли да премахнете етикет &quot;%1&quot; от %n транзакция?</numerusform>
@@ -6534,150 +6544,150 @@ Confirm that they have indeed occurred (or will occur today).</source>
         </translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9903"/>
+        <location filename="../src/eqonomize.cpp" line="9965"/>
         <source>Rename Tag</source>
         <translation>Преименуване на Етикет</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6426"/>
-        <location filename="../src/eqonomize.cpp" line="6430"/>
+        <location filename="../src/eqonomize.cpp" line="6465"/>
+        <location filename="../src/eqonomize.cpp" line="6469"/>
         <source>optional</source>
         <translation>незадължително</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="4974"/>
+        <location filename="../src/eqonomize.cpp" line="5013"/>
         <source>Right align</source>
         <translation type="unfinished">Подравнете вдясно</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6432"/>
+        <location filename="../src/eqonomize.cpp" line="6471"/>
         <source>Upload command:</source>
         <translation>Команда за качване:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6434"/>
+        <location filename="../src/eqonomize.cpp" line="6473"/>
         <source>mandatory</source>
         <translation>задължително</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6437"/>
+        <location filename="../src/eqonomize.cpp" line="6476"/>
         <source>Automatic synchronization</source>
         <translation>Автоматична синхронизация</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6445"/>
+        <location filename="../src/eqonomize.cpp" line="6484"/>
         <source>Upload</source>
         <translation>Качване</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6486"/>
+        <location filename="../src/eqonomize.cpp" line="6525"/>
         <source>Uploading…</source>
         <translation>Качване...</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6475"/>
-        <location filename="../src/eqonomize.cpp" line="6497"/>
+        <location filename="../src/eqonomize.cpp" line="6514"/>
+        <location filename="../src/eqonomize.cpp" line="6536"/>
         <source>Error uploading file</source>
         <translation>Грешка при качване на файла</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6497"/>
+        <location filename="../src/eqonomize.cpp" line="6536"/>
         <source>Error uploading %1: %2.</source>
         <translation>Грешка при кчаване %1: %2.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6529"/>
+        <location filename="../src/eqonomize.cpp" line="6568"/>
         <source>Synchronizing…</source>
         <translation>Синхронизиране...</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6540"/>
-        <location filename="../src/eqonomize.cpp" line="6549"/>
+        <location filename="../src/eqonomize.cpp" line="6579"/>
+        <location filename="../src/eqonomize.cpp" line="6588"/>
         <source>Error synchronizing file</source>
         <translation>Грешка при синхронизиране на файл</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6540"/>
-        <location filename="../src/eqonomize.cpp" line="6549"/>
+        <location filename="../src/eqonomize.cpp" line="6579"/>
+        <location filename="../src/eqonomize.cpp" line="6588"/>
         <source>Error synchronizing %1: %2.</source>
         <translation>Грешка при синхронизиране %1: %2.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6541"/>
+        <location filename="../src/eqonomize.cpp" line="6580"/>
         <source>Synchronization error</source>
         <translation>Грешка при синхронизация</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6570"/>
+        <location filename="../src/eqonomize.cpp" line="6609"/>
         <source>Synchronize file?</source>
         <translation>Синхронизиране на файла?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6570"/>
+        <location filename="../src/eqonomize.cpp" line="6609"/>
         <source>The file has been modified by a different user or program. Do you wish to merge changes?</source>
         <translation>Файлът е бил променен от друг потребител или приложение. Желаете ли да обединя промените?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6769"/>
+        <location filename="../src/eqonomize.cpp" line="6808"/>
         <source>New version available</source>
         <translation>Има нова версия</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6769"/>
+        <location filename="../src/eqonomize.cpp" line="6808"/>
         <source>A new version of %1 is available.&lt;br&gt;&lt;br&gt;You can get version %2 at %3.</source>
         <translation>Нова версия %1 е налична.&lt;br&gt;&lt;br&gt; може да получите версия %2 на %3.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6486"/>
-        <location filename="../src/eqonomize.cpp" line="6529"/>
-        <location filename="../src/eqonomize.cpp" line="6827"/>
+        <location filename="../src/eqonomize.cpp" line="6525"/>
+        <location filename="../src/eqonomize.cpp" line="6568"/>
+        <location filename="../src/eqonomize.cpp" line="6866"/>
         <source>Abort</source>
         <translation>Откажи</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3282"/>
+        <location filename="../src/eqonomize.cpp" line="3321"/>
         <source>First month in budget year:</source>
         <translation>Първи месец на фискалната година:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6436"/>
+        <location filename="../src/eqonomize.cpp" line="6475"/>
         <source>%f = local file (temporary), %u = url</source>
         <translation>%f = локален файл (временен), %u = url</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6845"/>
-        <location filename="../src/eqonomize.cpp" line="6902"/>
+        <location filename="../src/eqonomize.cpp" line="6884"/>
+        <location filename="../src/eqonomize.cpp" line="6941"/>
         <source>Failed to download exchange rates from %1: %2.</source>
         <translation>Не може да се свалят валутните курсове от %1 : %2.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6851"/>
-        <location filename="../src/eqonomize.cpp" line="6903"/>
+        <location filename="../src/eqonomize.cpp" line="6890"/>
+        <location filename="../src/eqonomize.cpp" line="6942"/>
         <source>Error reading data from %1: %2.</source>
         <translation>Грешка при четене на данни от %1: %2.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6970"/>
+        <location filename="../src/eqonomize.cpp" line="7009"/>
         <source>Unrecognized Currency</source>
         <translation>Непозната Валута</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6975"/>
+        <location filename="../src/eqonomize.cpp" line="7014"/>
         <source>No exchange rate is available for the default currency (%1). If you wish to use multiple currencies you should set the exchange rate manually.</source>
         <translation>Няма валутен курс за валутата по подразбиране (%1). Ако иксате да ползвате валутните възможности трябва да въведете валутния курс на ръка.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6999"/>
+        <location filename="../src/eqonomize.cpp" line="7038"/>
         <source>Set Main Currency</source>
         <translation>Настройка на основна валута</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7004"/>
+        <location filename="../src/eqonomize.cpp" line="7043"/>
         <source>Currency:</source>
         <translation>Валута:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7024"/>
+        <location filename="../src/eqonomize.cpp" line="7063"/>
         <source>Replace all occurrences of the former main currency</source>
         <translation>Замени старата основна валута навсякъде където се е използвала</translation>
     </message>
@@ -6686,104 +6696,104 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="obsolete">Текуща сметка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8009"/>
+        <location filename="../src/eqonomize.cpp" line="8048"/>
         <source>Import %1 File…</source>
         <translation>Импортирай %1 файл...</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8017"/>
+        <location filename="../src/eqonomize.cpp" line="8056"/>
         <source>Update Exchange Rates</source>
         <translation>Обнови валутните курсове</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8040"/>
+        <location filename="../src/eqonomize.cpp" line="8079"/>
         <source>Reconcile Account…</source>
         <translation type="unfinished">Равняване на сметка...</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8041"/>
+        <location filename="../src/eqonomize.cpp" line="8080"/>
         <source>Adjust balance…</source>
         <comment>Referring to account balance</comment>
         <translation>Нагласяне на баланс…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8043"/>
-        <location filename="../src/eqonomize.cpp" line="9797"/>
-        <location filename="../src/eqonomize.cpp" line="11461"/>
+        <location filename="../src/eqonomize.cpp" line="8082"/>
+        <location filename="../src/eqonomize.cpp" line="9844"/>
+        <location filename="../src/eqonomize.cpp" line="11538"/>
         <source>Close Account</source>
         <comment>Mark account as closed</comment>
         <translatorcomment>Маркира сметката като закрита</translatorcomment>
         <translation>Закриване на сметка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8145"/>
+        <location filename="../src/eqonomize.cpp" line="8184"/>
         <source>Show symbol for main currency</source>
         <translation type="unfinished">Показване на основната валута</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8156"/>
+        <location filename="../src/eqonomize.cpp" line="8195"/>
         <source>Show payee and quantity</source>
         <translation>Покажи количество и бенефициенти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8161"/>
+        <location filename="../src/eqonomize.cpp" line="8200"/>
         <source>Show quantity and payer/payee properties for incomes and expenses.</source>
         <translation>Покажи количество и бенефициенти за приходи и разходи.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8165"/>
+        <location filename="../src/eqonomize.cpp" line="8213"/>
         <source>Set Schedule Confirmation Time…</source>
         <translation>Нагласяне на време за потвърждение...</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8200"/>
+        <location filename="../src/eqonomize.cpp" line="8248"/>
         <source>Select Font…</source>
         <translation>Изберете шрифт...</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8217"/>
+        <location filename="../src/eqonomize.cpp" line="8264"/>
         <source>Language</source>
         <translation>Език</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8221"/>
+        <location filename="../src/eqonomize.cpp" line="8268"/>
         <source>Default</source>
         <translation>По подразбиране</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8370"/>
+        <location filename="../src/eqonomize.cpp" line="8417"/>
         <source>Restart required</source>
         <translation>Нужен е рестарт</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9183"/>
+        <location filename="../src/eqonomize.cpp" line="9230"/>
         <source>Only use this when unable to find the cause of the incorrect recorded account balance.</source>
         <translation>Използвайте това само когато не може да намерите причина за некоректен баланс в сметката.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9794"/>
-        <location filename="../src/eqonomize.cpp" line="11457"/>
+        <location filename="../src/eqonomize.cpp" line="9841"/>
+        <location filename="../src/eqonomize.cpp" line="11534"/>
         <source>Reopen Account</source>
         <comment>Mark account as not closed</comment>
         <translation>Отваряне на затворена сметка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8143"/>
+        <location filename="../src/eqonomize.cpp" line="8182"/>
         <source>Set Main Currency…</source>
         <translation>Настройка на Основна Валута…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8150"/>
+        <location filename="../src/eqonomize.cpp" line="8189"/>
         <source>Use Exchange Rate for Transaction Date</source>
         <translation>Използвай валутния курс за датата на транзакцията</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8155"/>
+        <location filename="../src/eqonomize.cpp" line="8194"/>
         <source>Use the exchange rate nearest the transaction date, instead of the latest available rate, when converting the value of transactions.</source>
         <translation>Използвай валутния курс за най-бликата дата до датата на транзацията, instead of the latest available rate, when converting the value of transactions.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9162"/>
+        <location filename="../src/eqonomize.cpp" line="9209"/>
         <source>Adjust Account Balance</source>
         <translation>Нагласяне на баланс на сметка</translation>
     </message>
@@ -6796,17 +6806,17 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Редактирай поръчителя</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3677"/>
+        <location filename="../src/eqonomize.cpp" line="3716"/>
         <source>Total value:</source>
         <translation>Обща стойност:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3677"/>
+        <location filename="../src/eqonomize.cpp" line="3716"/>
         <source>Cost:</source>
         <translation>Разходи:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3677"/>
+        <location filename="../src/eqonomize.cpp" line="3716"/>
         <source>Profit:</source>
         <translation>Печалба:</translation>
     </message>
@@ -6819,39 +6829,39 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Сигурен ли сте, че искате да изтриете поръчител &quot;%1&quot; и всички свързани сделки?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3839"/>
-        <location filename="../src/eqonomize.cpp" line="3841"/>
-        <location filename="../src/eqonomize.cpp" line="5937"/>
-        <location filename="../src/eqonomize.cpp" line="5967"/>
-        <location filename="../src/eqonomize.cpp" line="6060"/>
-        <location filename="../src/eqonomize.cpp" line="6091"/>
-        <location filename="../src/eqonomize.cpp" line="6370"/>
-        <location filename="../src/eqonomize.cpp" line="6579"/>
-        <location filename="../src/eqonomize.cpp" line="6845"/>
-        <location filename="../src/eqonomize.cpp" line="6851"/>
-        <location filename="../src/eqonomize.cpp" line="6902"/>
-        <location filename="../src/eqonomize.cpp" line="6903"/>
-        <location filename="../src/eqonomize.cpp" line="6912"/>
-        <location filename="../src/eqonomize.cpp" line="6993"/>
-        <location filename="../src/eqonomize.cpp" line="7777"/>
-        <location filename="../src/eqonomize.cpp" line="7782"/>
-        <location filename="../src/eqonomize.cpp" line="7787"/>
-        <location filename="../src/eqonomize.cpp" line="7792"/>
-        <location filename="../src/eqonomize.cpp" line="7797"/>
-        <location filename="../src/eqonomize.cpp" line="7809"/>
-        <location filename="../src/eqonomize.cpp" line="7814"/>
-        <location filename="../src/eqonomize.cpp" line="7819"/>
-        <location filename="../src/eqonomize.cpp" line="7824"/>
-        <location filename="../src/eqonomize.cpp" line="7829"/>
-        <location filename="../src/eqonomize.cpp" line="7866"/>
-        <location filename="../src/eqonomize.cpp" line="7871"/>
-        <location filename="../src/eqonomize.cpp" line="7876"/>
-        <location filename="../src/eqonomize.cpp" line="7881"/>
-        <location filename="../src/eqonomize.cpp" line="7886"/>
-        <location filename="../src/eqonomize.cpp" line="7913"/>
+        <location filename="../src/eqonomize.cpp" line="3878"/>
+        <location filename="../src/eqonomize.cpp" line="3880"/>
+        <location filename="../src/eqonomize.cpp" line="5976"/>
+        <location filename="../src/eqonomize.cpp" line="6006"/>
+        <location filename="../src/eqonomize.cpp" line="6099"/>
+        <location filename="../src/eqonomize.cpp" line="6130"/>
+        <location filename="../src/eqonomize.cpp" line="6409"/>
+        <location filename="../src/eqonomize.cpp" line="6618"/>
+        <location filename="../src/eqonomize.cpp" line="6884"/>
+        <location filename="../src/eqonomize.cpp" line="6890"/>
+        <location filename="../src/eqonomize.cpp" line="6941"/>
+        <location filename="../src/eqonomize.cpp" line="6942"/>
+        <location filename="../src/eqonomize.cpp" line="6951"/>
+        <location filename="../src/eqonomize.cpp" line="7032"/>
+        <location filename="../src/eqonomize.cpp" line="7816"/>
+        <location filename="../src/eqonomize.cpp" line="7821"/>
+        <location filename="../src/eqonomize.cpp" line="7826"/>
+        <location filename="../src/eqonomize.cpp" line="7831"/>
+        <location filename="../src/eqonomize.cpp" line="7836"/>
+        <location filename="../src/eqonomize.cpp" line="7848"/>
+        <location filename="../src/eqonomize.cpp" line="7853"/>
+        <location filename="../src/eqonomize.cpp" line="7858"/>
+        <location filename="../src/eqonomize.cpp" line="7863"/>
+        <location filename="../src/eqonomize.cpp" line="7868"/>
+        <location filename="../src/eqonomize.cpp" line="7905"/>
+        <location filename="../src/eqonomize.cpp" line="7910"/>
+        <location filename="../src/eqonomize.cpp" line="7915"/>
         <location filename="../src/eqonomize.cpp" line="7920"/>
-        <location filename="../src/eqonomize.cpp" line="8474"/>
-        <location filename="../src/eqonomize.cpp" line="9574"/>
+        <location filename="../src/eqonomize.cpp" line="7925"/>
+        <location filename="../src/eqonomize.cpp" line="7952"/>
+        <location filename="../src/eqonomize.cpp" line="7959"/>
+        <location filename="../src/eqonomize.cpp" line="8521"/>
+        <location filename="../src/eqonomize.cpp" line="9621"/>
         <source>Error</source>
         <translation>Грешка</translation>
     </message>
@@ -6868,21 +6878,21 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Цена за една акция:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3825"/>
+        <location filename="../src/eqonomize.cpp" line="3864"/>
         <source>Date:</source>
         <translation>Дата:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3839"/>
-        <location filename="../src/eqonomize.cpp" line="5937"/>
-        <location filename="../src/eqonomize.cpp" line="5967"/>
-        <location filename="../src/eqonomize.cpp" line="6060"/>
-        <location filename="../src/eqonomize.cpp" line="6091"/>
+        <location filename="../src/eqonomize.cpp" line="3878"/>
+        <location filename="../src/eqonomize.cpp" line="5976"/>
+        <location filename="../src/eqonomize.cpp" line="6006"/>
+        <location filename="../src/eqonomize.cpp" line="6099"/>
+        <location filename="../src/eqonomize.cpp" line="6130"/>
         <source>Invalid date.</source>
         <translation>Грешна дата.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3841"/>
+        <location filename="../src/eqonomize.cpp" line="3880"/>
         <source>Future dates are not allowed.</source>
         <translation>Бъдещи дати не са позволени.</translation>
     </message>
@@ -6891,8 +6901,8 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Сделки с ценни книжа</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3980"/>
-        <location filename="../src/eqonomize.cpp" line="4075"/>
+        <location filename="../src/eqonomize.cpp" line="4019"/>
+        <location filename="../src/eqonomize.cpp" line="4114"/>
         <source>Bond</source>
         <translation>Облигация</translation>
     </message>
@@ -6901,32 +6911,32 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="obsolete">Акция</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3982"/>
-        <location filename="../src/eqonomize.cpp" line="4077"/>
+        <location filename="../src/eqonomize.cpp" line="4021"/>
+        <location filename="../src/eqonomize.cpp" line="4116"/>
         <source>Mutual Fund</source>
         <translation>Взаимен фонд</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3983"/>
-        <location filename="../src/eqonomize.cpp" line="4078"/>
-        <location filename="../src/eqonomize.cpp" line="6221"/>
-        <location filename="../src/eqonomize.cpp" line="6226"/>
+        <location filename="../src/eqonomize.cpp" line="4022"/>
+        <location filename="../src/eqonomize.cpp" line="4117"/>
+        <location filename="../src/eqonomize.cpp" line="6260"/>
+        <location filename="../src/eqonomize.cpp" line="6265"/>
         <source>Other</source>
         <translation>Друг</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="5774"/>
+        <location filename="../src/eqonomize.cpp" line="5813"/>
         <source>Add Loan</source>
         <translation>Добави заем</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="5778"/>
+        <location filename="../src/eqonomize.cpp" line="5817"/>
         <source>Add Category</source>
         <translation>Добави категория</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3318"/>
-        <location filename="../src/eqonomize.cpp" line="5823"/>
+        <location filename="../src/eqonomize.cpp" line="3357"/>
+        <location filename="../src/eqonomize.cpp" line="5862"/>
         <source>Ledger</source>
         <translation>Главна счетоводна книга</translation>
     </message>
@@ -6939,7 +6949,7 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Към настоящия момент е след датата.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6217"/>
+        <location filename="../src/eqonomize.cpp" line="6256"/>
         <source>Cash</source>
         <translation>Пари в брой</translation>
     </message>
@@ -6948,122 +6958,122 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Проверка на сметка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6219"/>
+        <location filename="../src/eqonomize.cpp" line="6258"/>
         <source>Savings Account</source>
         <translation>Спестовна сметка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6220"/>
+        <location filename="../src/eqonomize.cpp" line="6259"/>
         <source>Salary</source>
         <translation>Заплата</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6222"/>
+        <location filename="../src/eqonomize.cpp" line="6261"/>
         <source>Bills</source>
         <translation>Сметки</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6223"/>
+        <location filename="../src/eqonomize.cpp" line="6262"/>
         <source>Clothing</source>
         <translation>Облекло</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6224"/>
+        <location filename="../src/eqonomize.cpp" line="6263"/>
         <source>Groceries</source>
         <translation>Хранителни</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6225"/>
+        <location filename="../src/eqonomize.cpp" line="6264"/>
         <source>Leisure</source>
         <translation>Свободно време</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6366"/>
-        <location filename="../src/eqonomize.cpp" line="6575"/>
-        <location filename="../src/eqonomize.cpp" line="8468"/>
+        <location filename="../src/eqonomize.cpp" line="6405"/>
+        <location filename="../src/eqonomize.cpp" line="6614"/>
+        <location filename="../src/eqonomize.cpp" line="8515"/>
         <source>Couldn&apos;t open file</source>
         <translation>Не мога да отворя файл</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6366"/>
-        <location filename="../src/eqonomize.cpp" line="6575"/>
-        <location filename="../src/eqonomize.cpp" line="8468"/>
+        <location filename="../src/eqonomize.cpp" line="6405"/>
+        <location filename="../src/eqonomize.cpp" line="6614"/>
+        <location filename="../src/eqonomize.cpp" line="8515"/>
         <source>Error loading %1: %2.</source>
         <translation>Грешка при зареждане на %1: %2.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6554"/>
-        <location filename="../src/eqonomize.cpp" line="6591"/>
-        <location filename="../src/eqonomize.cpp" line="6637"/>
+        <location filename="../src/eqonomize.cpp" line="6593"/>
+        <location filename="../src/eqonomize.cpp" line="6630"/>
+        <location filename="../src/eqonomize.cpp" line="6676"/>
         <source>Couldn&apos;t save file</source>
         <translation>Файлът не може да се запази</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6554"/>
-        <location filename="../src/eqonomize.cpp" line="6591"/>
-        <location filename="../src/eqonomize.cpp" line="6637"/>
+        <location filename="../src/eqonomize.cpp" line="6593"/>
+        <location filename="../src/eqonomize.cpp" line="6630"/>
+        <location filename="../src/eqonomize.cpp" line="6676"/>
         <source>Error saving %1: %2.</source>
         <translation>грешка при запазване %1: %2.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6827"/>
+        <location filename="../src/eqonomize.cpp" line="6866"/>
         <source>Updating exchange rates…</source>
         <translation>Обнявяване на валутните курсова…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6912"/>
-        <location filename="../src/eqonomize.cpp" line="6993"/>
+        <location filename="../src/eqonomize.cpp" line="6951"/>
+        <location filename="../src/eqonomize.cpp" line="7032"/>
         <source>Error saving currencies: %1.</source>
         <translation>Грешка при запис на валутуте: %1</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7008"/>
-        <location filename="../src/eqonomize.cpp" line="7063"/>
+        <location filename="../src/eqonomize.cpp" line="7047"/>
+        <location filename="../src/eqonomize.cpp" line="7102"/>
         <source>New currency…</source>
         <translation>Нова валута…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7244"/>
-        <location filename="../src/eqonomize.cpp" line="7250"/>
+        <location filename="../src/eqonomize.cpp" line="7283"/>
+        <location filename="../src/eqonomize.cpp" line="7289"/>
         <source>Transaction Schedule</source>
         <translation>График на транзакциите</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2622"/>
-        <location filename="../src/eqonomize.cpp" line="7376"/>
-        <location filename="../src/eqonomize.cpp" line="7476"/>
-        <location filename="../src/eqonomize.cpp" line="7540"/>
-        <location filename="../src/eqonomize.cpp" line="7612"/>
-        <location filename="../src/eqonomize.cpp" line="7685"/>
+        <location filename="../src/eqonomize.cpp" line="2657"/>
+        <location filename="../src/eqonomize.cpp" line="7415"/>
+        <location filename="../src/eqonomize.cpp" line="7515"/>
+        <location filename="../src/eqonomize.cpp" line="7579"/>
+        <location filename="../src/eqonomize.cpp" line="7651"/>
+        <location filename="../src/eqonomize.cpp" line="7724"/>
         <source>Total</source>
         <translation>Общо</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7423"/>
+        <location filename="../src/eqonomize.cpp" line="7462"/>
         <source>Accounts &amp;amp; Categories</source>
         <comment>html format</comment>
         <translation>Сметки &amp;amp; Категории</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7428"/>
+        <location filename="../src/eqonomize.cpp" line="7467"/>
         <source>Accounts &amp;amp; Categories (%1&amp;ndash;%2)</source>
         <comment>html format</comment>
         <translation>Сметки &amp;amp; Категории (%1&amp;ndash;%2)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7429"/>
+        <location filename="../src/eqonomize.cpp" line="7468"/>
         <source>Accounts &amp;amp; Categories (to %1)</source>
         <comment>html format</comment>
         <translation>Сметки &amp;amp; Категории (to %1)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2621"/>
-        <location filename="../src/eqonomize.cpp" line="7436"/>
-        <location filename="../src/eqonomize.cpp" line="7503"/>
-        <location filename="../src/eqonomize.cpp" line="7561"/>
-        <location filename="../src/eqonomize.cpp" line="7634"/>
-        <location filename="../src/eqonomize.cpp" line="7706"/>
-        <location filename="../src/eqonomize.cpp" line="7741"/>
+        <location filename="../src/eqonomize.cpp" line="2656"/>
+        <location filename="../src/eqonomize.cpp" line="7475"/>
+        <location filename="../src/eqonomize.cpp" line="7542"/>
+        <location filename="../src/eqonomize.cpp" line="7600"/>
+        <location filename="../src/eqonomize.cpp" line="7673"/>
+        <location filename="../src/eqonomize.cpp" line="7745"/>
+        <location filename="../src/eqonomize.cpp" line="7780"/>
         <source>Change</source>
         <extracomment>Noun, how much the account balance has changed</extracomment>
         <translation>Промяна</translation>
@@ -7081,66 +7091,66 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Кредитна карта</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2638"/>
-        <location filename="../src/eqonomize.cpp" line="7498"/>
+        <location filename="../src/eqonomize.cpp" line="2673"/>
+        <location filename="../src/eqonomize.cpp" line="7537"/>
         <source>Liabilities</source>
         <translation>Задължения</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2810"/>
-        <location filename="../src/eqonomize.cpp" line="8130"/>
+        <location filename="../src/eqonomize.cpp" line="2845"/>
+        <location filename="../src/eqonomize.cpp" line="8169"/>
         <source>Set Quote…</source>
         <comment>Financial quote</comment>
         <translation>Задаване котировкa…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2825"/>
+        <location filename="../src/eqonomize.cpp" line="2860"/>
         <source>Quote</source>
         <comment>Financial quote</comment>
         <translation>Котировка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3815"/>
+        <location filename="../src/eqonomize.cpp" line="3854"/>
         <source>Set Quote (%1)</source>
         <comment>Financial quote</comment>
         <translation>Задаване котировка (%1)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3981"/>
-        <location filename="../src/eqonomize.cpp" line="4076"/>
+        <location filename="../src/eqonomize.cpp" line="4020"/>
+        <location filename="../src/eqonomize.cpp" line="4115"/>
         <source>Stock</source>
         <comment>Financial stock</comment>
         <translation>Акция</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7439"/>
-        <location filename="../src/eqonomize.cpp" line="7505"/>
-        <location filename="../src/eqonomize.cpp" line="7708"/>
+        <location filename="../src/eqonomize.cpp" line="7478"/>
+        <location filename="../src/eqonomize.cpp" line="7544"/>
+        <location filename="../src/eqonomize.cpp" line="7747"/>
         <source>Balance</source>
         <comment>Noun. Balance of an account</comment>
         <translation>Cалдо</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7555"/>
-        <location filename="../src/eqonomize.cpp" line="7628"/>
+        <location filename="../src/eqonomize.cpp" line="7594"/>
+        <location filename="../src/eqonomize.cpp" line="7667"/>
         <source>Category</source>
         <translation>Категория</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7557"/>
-        <location filename="../src/eqonomize.cpp" line="7630"/>
+        <location filename="../src/eqonomize.cpp" line="7596"/>
+        <location filename="../src/eqonomize.cpp" line="7669"/>
         <source>Budget</source>
         <translation>Бюджет</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2619"/>
-        <location filename="../src/eqonomize.cpp" line="7558"/>
-        <location filename="../src/eqonomize.cpp" line="7631"/>
+        <location filename="../src/eqonomize.cpp" line="2654"/>
+        <location filename="../src/eqonomize.cpp" line="7597"/>
+        <location filename="../src/eqonomize.cpp" line="7670"/>
         <source>Remaining Budget</source>
         <translation>Оставащ бюджет</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7562"/>
+        <location filename="../src/eqonomize.cpp" line="7601"/>
         <source>Total Incomes</source>
         <translation>Общо приходи</translation>
     </message>
@@ -7149,34 +7159,34 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Разходи</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7635"/>
+        <location filename="../src/eqonomize.cpp" line="7674"/>
         <source>Total Expenses</source>
         <translation>Общо разходи</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7741"/>
+        <location filename="../src/eqonomize.cpp" line="7780"/>
         <source>Account/Category</source>
         <extracomment>Noun, how much the account balance has changed</extracomment>
         <translation>Сметка/Категория</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7777"/>
-        <location filename="../src/eqonomize.cpp" line="7809"/>
-        <location filename="../src/eqonomize.cpp" line="7866"/>
+        <location filename="../src/eqonomize.cpp" line="7816"/>
+        <location filename="../src/eqonomize.cpp" line="7848"/>
+        <location filename="../src/eqonomize.cpp" line="7905"/>
         <source>Empty expenses list.</source>
         <translation>Празен списък с разходи.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7782"/>
-        <location filename="../src/eqonomize.cpp" line="7814"/>
-        <location filename="../src/eqonomize.cpp" line="7871"/>
+        <location filename="../src/eqonomize.cpp" line="7821"/>
+        <location filename="../src/eqonomize.cpp" line="7853"/>
+        <location filename="../src/eqonomize.cpp" line="7910"/>
         <source>Empty incomes list.</source>
         <translation>Празен списък с приходи.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7787"/>
-        <location filename="../src/eqonomize.cpp" line="7819"/>
-        <location filename="../src/eqonomize.cpp" line="7876"/>
+        <location filename="../src/eqonomize.cpp" line="7826"/>
+        <location filename="../src/eqonomize.cpp" line="7858"/>
+        <location filename="../src/eqonomize.cpp" line="7915"/>
         <source>Empty transfers list.</source>
         <translation>Празен списък с трансфери.</translation>
     </message>
@@ -7185,34 +7195,34 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Празен списък с поръчители.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7797"/>
-        <location filename="../src/eqonomize.cpp" line="7829"/>
-        <location filename="../src/eqonomize.cpp" line="7886"/>
+        <location filename="../src/eqonomize.cpp" line="7836"/>
+        <location filename="../src/eqonomize.cpp" line="7868"/>
+        <location filename="../src/eqonomize.cpp" line="7925"/>
         <source>Empty schedule list.</source>
         <translation>Празен списък с графици.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7913"/>
+        <location filename="../src/eqonomize.cpp" line="7952"/>
         <source>Couldn&apos;t open file for writing.</source>
         <translation>Не мога да отворя файла за писане.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7920"/>
+        <location filename="../src/eqonomize.cpp" line="7959"/>
         <source>Error while writing file; file was not saved.</source>
         <translation>Грешка при запис на файл; файлът не е запазен.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7946"/>
+        <location filename="../src/eqonomize.cpp" line="7985"/>
         <source>&amp;File</source>
         <translation>&amp;Файл</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7947"/>
+        <location filename="../src/eqonomize.cpp" line="7986"/>
         <source>&amp;Accounts</source>
         <translation>&amp;Сметки</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7949"/>
+        <location filename="../src/eqonomize.cpp" line="7988"/>
         <source>&amp;Transactions</source>
         <translation>&amp;Транзакции</translation>
     </message>
@@ -7221,67 +7231,67 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">&amp;Обезпечения</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7953"/>
+        <location filename="../src/eqonomize.cpp" line="7992"/>
         <source>Stat&amp;istics</source>
         <translation>Стат&amp;истика</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7954"/>
+        <location filename="../src/eqonomize.cpp" line="7993"/>
         <source>S&amp;ettings</source>
         <translation>&amp;Настройки</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7955"/>
+        <location filename="../src/eqonomize.cpp" line="7994"/>
         <source>&amp;Help</source>
         <translation>&amp;Помощ</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7957"/>
+        <location filename="../src/eqonomize.cpp" line="7996"/>
         <source>File</source>
         <translation>Файл</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7965"/>
+        <location filename="../src/eqonomize.cpp" line="8004"/>
         <source>Transactions</source>
         <translation>Транзакции</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7969"/>
+        <location filename="../src/eqonomize.cpp" line="8008"/>
         <source>Statistics</source>
         <translation>Статистика</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7982"/>
+        <location filename="../src/eqonomize.cpp" line="8021"/>
         <source>&amp;New</source>
         <translation>&amp;Нов</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7984"/>
+        <location filename="../src/eqonomize.cpp" line="8023"/>
         <source>&amp;Open…</source>
         <translation>&amp;Отваряне…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7986"/>
+        <location filename="../src/eqonomize.cpp" line="8025"/>
         <source>Open Recent</source>
         <translation>Последно използвани</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7996"/>
+        <location filename="../src/eqonomize.cpp" line="8035"/>
         <source>Clear List</source>
         <translation>Изчистване на списъка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7998"/>
+        <location filename="../src/eqonomize.cpp" line="8037"/>
         <source>&amp;Save</source>
         <translation>&amp;Запис</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8000"/>
+        <location filename="../src/eqonomize.cpp" line="8039"/>
         <source>Save As…</source>
         <translation>Запис като…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8001"/>
+        <location filename="../src/eqonomize.cpp" line="8040"/>
         <source>&amp;Revert</source>
         <translation>&amp;Връщане</translation>
     </message>
@@ -7290,85 +7300,85 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">&amp;Покажи страницата за печат…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8004"/>
+        <location filename="../src/eqonomize.cpp" line="8043"/>
         <source>&amp;Print…</source>
         <translation>&amp;Отпечатай…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8005"/>
+        <location filename="../src/eqonomize.cpp" line="8044"/>
         <source>Print Preview…</source>
         <translation>Предпечат преглед…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8008"/>
+        <location filename="../src/eqonomize.cpp" line="8047"/>
         <source>Import</source>
         <translation>Импорт</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8010"/>
+        <location filename="../src/eqonomize.cpp" line="8049"/>
         <source>Import CSV File…</source>
         <translation>Импортиране CSV файла …</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8011"/>
+        <location filename="../src/eqonomize.cpp" line="8050"/>
         <source>Import QIF File…</source>
         <translation>Импортиране QIF файла …</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8012"/>
+        <location filename="../src/eqonomize.cpp" line="8051"/>
         <source>Export View…</source>
         <translation>Преглед на износа …</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8014"/>
+        <location filename="../src/eqonomize.cpp" line="8053"/>
         <source>Export As QIF File…</source>
         <translation>Експорт като файл QIF …</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8016"/>
+        <location filename="../src/eqonomize.cpp" line="8055"/>
         <source>Currency Converter</source>
         <translation>Валутен калкулатор</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8022"/>
+        <location filename="../src/eqonomize.cpp" line="8061"/>
         <source>&amp;Quit</source>
         <translation>&amp;Изход</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8024"/>
-        <location filename="../src/eqonomize.cpp" line="8029"/>
+        <location filename="../src/eqonomize.cpp" line="8063"/>
+        <location filename="../src/eqonomize.cpp" line="8068"/>
         <source>Add Account…</source>
         <translation>Добави сметка…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8025"/>
+        <location filename="../src/eqonomize.cpp" line="8064"/>
         <source>New Account…</source>
         <translation>Нова сметка…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8027"/>
+        <location filename="../src/eqonomize.cpp" line="8066"/>
         <source>New Income Category…</source>
         <translation>Нова категория доходи …</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8028"/>
+        <location filename="../src/eqonomize.cpp" line="8067"/>
         <source>New Expense Category…</source>
         <translation>Нова категория разходи…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="5776"/>
-        <location filename="../src/eqonomize.cpp" line="8030"/>
+        <location filename="../src/eqonomize.cpp" line="5815"/>
+        <location filename="../src/eqonomize.cpp" line="8069"/>
         <source>Add Account</source>
         <translation>Добави сметка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2636"/>
-        <location filename="../src/eqonomize.cpp" line="7431"/>
+        <location filename="../src/eqonomize.cpp" line="2671"/>
+        <location filename="../src/eqonomize.cpp" line="7470"/>
         <source>Assets</source>
         <translation>Активи</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2921"/>
+        <location filename="../src/eqonomize.cpp" line="2956"/>
         <source>Description</source>
         <comment>Transaction description property (transaction title/generic article name)</comment>
         <translation>Описание</translation>
@@ -7379,17 +7389,17 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="obsolete">Сделки с ценни книжа</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7951"/>
+        <location filename="../src/eqonomize.cpp" line="7990"/>
         <source>&amp;Loans</source>
         <translation>&amp;Заеми</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8026"/>
+        <location filename="../src/eqonomize.cpp" line="8065"/>
         <source>New Loan…</source>
         <translation>Нов Заем…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8039"/>
+        <location filename="../src/eqonomize.cpp" line="8078"/>
         <source>Edit…</source>
         <translation>Редактиране…</translation>
     </message>
@@ -7398,144 +7408,144 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Баланс…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8054"/>
+        <location filename="../src/eqonomize.cpp" line="8093"/>
         <source>Show Transactions</source>
         <translation>Покажи транзакцията</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8055"/>
+        <location filename="../src/eqonomize.cpp" line="8094"/>
         <source>Show Ledger</source>
         <translation>Покажи главната счетоводна книга</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8058"/>
+        <location filename="../src/eqonomize.cpp" line="8097"/>
         <source>New Expense…</source>
         <translation>Нов разход …</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8060"/>
+        <location filename="../src/eqonomize.cpp" line="8099"/>
         <source>New Income…</source>
         <translation>Нов приход…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8062"/>
+        <location filename="../src/eqonomize.cpp" line="8101"/>
         <source>New Transfer…</source>
         <translation>Нов трансфер…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8064"/>
+        <location filename="../src/eqonomize.cpp" line="8103"/>
         <source>New Split Transaction…</source>
         <translation>Ново разделяне на на транзакция …</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8066"/>
+        <location filename="../src/eqonomize.cpp" line="8105"/>
         <source>New Expense with Multiple Payments…</source>
         <translation>Нов разгод с множество плащания…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8067"/>
+        <location filename="../src/eqonomize.cpp" line="8106"/>
         <source>Refund…</source>
         <translation>Възстановяване…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8068"/>
+        <location filename="../src/eqonomize.cpp" line="8107"/>
         <source>Repayment…</source>
         <translation>Изплащане…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8069"/>
+        <location filename="../src/eqonomize.cpp" line="8108"/>
         <source>New Refund/Repayment…</source>
         <translation>Ново Възстановяване/Изплащане…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8073"/>
+        <location filename="../src/eqonomize.cpp" line="8112"/>
         <source>Edit Transaction(s) (Occurrence)…</source>
         <translation>Редактиране на транзакцията(ите) (в действителност) …</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8074"/>
+        <location filename="../src/eqonomize.cpp" line="8113"/>
         <source>Edit Occurrence…</source>
         <translation>Редактирай събитието…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8075"/>
+        <location filename="../src/eqonomize.cpp" line="8114"/>
         <source>Edit Schedule (Recurrence)…</source>
         <translation>Редактирай графика (повторяемост) …</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8076"/>
+        <location filename="../src/eqonomize.cpp" line="8115"/>
         <source>Edit Schedule…</source>
         <translation>Редактирай графика…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8077"/>
+        <location filename="../src/eqonomize.cpp" line="8116"/>
         <source>Edit Split Transaction…</source>
         <translation>Редактиране на разделянето на транзакциите…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8079"/>
+        <location filename="../src/eqonomize.cpp" line="8118"/>
         <source>Join Transactions…</source>
         <extracomment>join transactions together</extracomment>
         <translation>Събери транзакциите…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8081"/>
+        <location filename="../src/eqonomize.cpp" line="8120"/>
         <source>Split Up Transaction</source>
         <extracomment>split up joined transactions</extracomment>
         <translation>Разделяне на транзакциите</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8102"/>
+        <location filename="../src/eqonomize.cpp" line="8141"/>
         <source>Edit Timestamp…</source>
         <translation>Редакция на време...</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8100"/>
+        <location filename="../src/eqonomize.cpp" line="8139"/>
         <source>Select Associated File</source>
         <translation>Избор на асоцииран файл</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8101"/>
+        <location filename="../src/eqonomize.cpp" line="8140"/>
         <source>Open Associated File</source>
         <translation>Отвори асоцииран файл</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8104"/>
+        <location filename="../src/eqonomize.cpp" line="8143"/>
         <source>Remove Transaction(s) (Occurrence)</source>
         <translation>Премахване на транзакцията (е) (събитие)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8105"/>
+        <location filename="../src/eqonomize.cpp" line="8144"/>
         <source>Remove Occurrence</source>
         <translation>Премахни събитието</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8106"/>
+        <location filename="../src/eqonomize.cpp" line="8145"/>
         <source>Delete Schedule (Recurrence)</source>
         <translation>Изтриване на график (Повторение)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8107"/>
+        <location filename="../src/eqonomize.cpp" line="8146"/>
         <source>Delete Schedule</source>
         <translation>Изтриване на график</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8108"/>
+        <location filename="../src/eqonomize.cpp" line="8147"/>
         <source>Remove Split Transaction</source>
         <translation>Премахни разделянето на транзакциите</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8111"/>
+        <location filename="../src/eqonomize.cpp" line="8150"/>
         <source>New Debt Payment…</source>
         <translation>Нова вноска по кредит…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8112"/>
+        <location filename="../src/eqonomize.cpp" line="8151"/>
         <source>New Unpaid Interest…</source>
         <translation>Нова неплатена лихва…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8113"/>
+        <location filename="../src/eqonomize.cpp" line="8152"/>
         <source>New Expense Paid with Loan…</source>
         <translation>Нов разход платен с кредит…</translation>
     </message>
@@ -7560,17 +7570,17 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Преместени акции…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8125"/>
+        <location filename="../src/eqonomize.cpp" line="8164"/>
         <source>Dividend…</source>
         <translation>Дивиденти…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8126"/>
+        <location filename="../src/eqonomize.cpp" line="8165"/>
         <source>Reinvested Dividend…</source>
         <translation>Реинвестирани дивиденти…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8128"/>
+        <location filename="../src/eqonomize.cpp" line="8167"/>
         <source>Transactions…</source>
         <translation>Транзакции…</translation>
     </message>
@@ -7579,22 +7589,22 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Редактиране на офертите…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8133"/>
+        <location filename="../src/eqonomize.cpp" line="8172"/>
         <source>Development Over Time Report…</source>
         <translation>Разработка през време на доклада…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8135"/>
+        <location filename="../src/eqonomize.cpp" line="8174"/>
         <source>Categories Comparison Report…</source>
         <translation>Доклад за сравнение на категориите…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8138"/>
+        <location filename="../src/eqonomize.cpp" line="8177"/>
         <source>Development Over Time Chart…</source>
         <translation>Развитие на графиката с времето…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8140"/>
+        <location filename="../src/eqonomize.cpp" line="8179"/>
         <source>Categories Comparison Chart…</source>
         <translation>Диаграма за сравнение на категориите…</translation>
     </message>
@@ -7607,89 +7617,89 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Покажи количество и бенефициенти за приходи и разходи.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8167"/>
+        <location filename="../src/eqonomize.cpp" line="8215"/>
         <source>Set Budget Period…</source>
         <translation>Настройка на бюджетен период…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8169"/>
+        <location filename="../src/eqonomize.cpp" line="8217"/>
         <source>Initial Period</source>
         <translation>Първоначален период</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8176"/>
+        <location filename="../src/eqonomize.cpp" line="8224"/>
         <source>Remember Last Dates</source>
         <translation>Запомни последните дати</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8181"/>
+        <location filename="../src/eqonomize.cpp" line="8229"/>
         <source>Backup Frequency</source>
         <translation>Честота на архивирането</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8184"/>
+        <location filename="../src/eqonomize.cpp" line="8232"/>
         <source>Daily</source>
         <translation>Ежедневно</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8185"/>
+        <location filename="../src/eqonomize.cpp" line="8233"/>
         <source>Weekly</source>
         <translation>Седмично</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8186"/>
+        <location filename="../src/eqonomize.cpp" line="8234"/>
         <source>Fortnightly</source>
         <translation>На две сеедмици</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8187"/>
+        <location filename="../src/eqonomize.cpp" line="8235"/>
         <source>Monthly</source>
         <translation>Месечно</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8188"/>
+        <location filename="../src/eqonomize.cpp" line="8236"/>
         <source>Never</source>
         <translation>Никога</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8191"/>
+        <location filename="../src/eqonomize.cpp" line="8239"/>
         <source>Cloud Synchronization (experimental)…</source>
         <translation>Синхронизация в облака (експериментално)...</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8203"/>
+        <location filename="../src/eqonomize.cpp" line="8251"/>
         <source>Dark Mode</source>
         <translation>Тъмен режим</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8271"/>
-        <location filename="../src/eqonomize.cpp" line="8404"/>
+        <location filename="../src/eqonomize.cpp" line="8318"/>
+        <location filename="../src/eqonomize.cpp" line="8451"/>
         <source>Help</source>
         <translation>Помощ</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8274"/>
+        <location filename="../src/eqonomize.cpp" line="8321"/>
         <source>Report Bug</source>
         <translation>Съобщаване за грешка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8276"/>
-        <location filename="../src/eqonomize.cpp" line="8442"/>
+        <location filename="../src/eqonomize.cpp" line="8323"/>
+        <location filename="../src/eqonomize.cpp" line="8489"/>
         <source>About %1</source>
         <translation>Относно %1</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8278"/>
+        <location filename="../src/eqonomize.cpp" line="8325"/>
         <source>About Qt</source>
         <translation>Относно Qt</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8370"/>
+        <location filename="../src/eqonomize.cpp" line="8417"/>
         <source>Please restart the application for the language change to take effect.</source>
         <translation>Моля рестартирайте приложението за да влязат в сила промените на езика.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8442"/>
+        <location filename="../src/eqonomize.cpp" line="8489"/>
         <source>A personal accounting program</source>
         <translation>Лична счетоводна програма</translation>
     </message>
@@ -7698,35 +7708,35 @@ Confirm that they have indeed occurred (or will occur today).</source>
         <translation type="vanished">Лиценз: GNU General Public License 2</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8463"/>
+        <location filename="../src/eqonomize.cpp" line="8510"/>
         <source>Crash Recovery</source>
         <translation>Възстановяване след срив</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8463"/>
+        <location filename="../src/eqonomize.cpp" line="8510"/>
         <source>%1 exited unexpectedly before the file was saved and data was lost.
 Do you want to load the last auto-saved version of the file?</source>
         <translation>%1 завърши неочаквано преди файлът е бъде запазен и данните бяха изгубени.
 Искате ли да заредите последната автоматично записана версия на файла?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2529"/>
-        <location filename="../src/eqonomize.cpp" line="6204"/>
-        <location filename="../src/eqonomize.cpp" line="8710"/>
+        <location filename="../src/eqonomize.cpp" line="2533"/>
+        <location filename="../src/eqonomize.cpp" line="6243"/>
+        <location filename="../src/eqonomize.cpp" line="8757"/>
         <source>Untitled</source>
         <translation>Неозаглавен</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2603"/>
-        <location filename="../src/eqonomize.cpp" line="7330"/>
-        <location filename="../src/eqonomize.cpp" line="7336"/>
+        <location filename="../src/eqonomize.cpp" line="2638"/>
+        <location filename="../src/eqonomize.cpp" line="7369"/>
+        <location filename="../src/eqonomize.cpp" line="7375"/>
         <source>Securities</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Ценни книжа</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2805"/>
-        <location filename="../src/eqonomize.cpp" line="8116"/>
+        <location filename="../src/eqonomize.cpp" line="2840"/>
+        <location filename="../src/eqonomize.cpp" line="8155"/>
         <source>New Security…</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Нови ценни книги…</translation>
@@ -7737,7 +7747,7 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="obsolete">Задаване оферта …</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2824"/>
+        <location filename="../src/eqonomize.cpp" line="2859"/>
         <source>Shares</source>
         <comment>Financial shares</comment>
         <translation>Акции</translation>
@@ -7748,25 +7758,25 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="obsolete">Оферта</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3606"/>
+        <location filename="../src/eqonomize.cpp" line="3645"/>
         <source>New Security</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Нови ценни книги</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3642"/>
+        <location filename="../src/eqonomize.cpp" line="3681"/>
         <source>Edit Security</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Редактирай ценни книги</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3684"/>
+        <location filename="../src/eqonomize.cpp" line="3723"/>
         <source>Delete security?</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Изтриване на ценни книжа?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3684"/>
+        <location filename="../src/eqonomize.cpp" line="3723"/>
         <source>Are you sure you want to delete the security &quot;%1&quot; and all associated transactions?</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Сигурен ли сте, че искате да изтриете ценна книга &quot;%1&quot; и всички свързани сделки?</translation>
@@ -7782,20 +7792,20 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="obsolete">Направи оферта (%1)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3820"/>
+        <location filename="../src/eqonomize.cpp" line="3859"/>
         <source>Price per share:</source>
         <comment>Financial shares</comment>
         <translation>Цена за една акция:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3327"/>
-        <location filename="../src/eqonomize.cpp" line="3868"/>
+        <location filename="../src/eqonomize.cpp" line="3366"/>
+        <location filename="../src/eqonomize.cpp" line="3907"/>
         <source>Security Transactions</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Сделки с ценни книжа</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6218"/>
+        <location filename="../src/eqonomize.cpp" line="6257"/>
         <source>Checking Account</source>
         <comment>Transactional account</comment>
         <translation>Текуща сметка</translation>
@@ -7806,15 +7816,15 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="obsolete">Cалдо</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7792"/>
-        <location filename="../src/eqonomize.cpp" line="7824"/>
-        <location filename="../src/eqonomize.cpp" line="7881"/>
+        <location filename="../src/eqonomize.cpp" line="7831"/>
+        <location filename="../src/eqonomize.cpp" line="7863"/>
+        <location filename="../src/eqonomize.cpp" line="7920"/>
         <source>Empty securities list.</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Празен списък с ценни книжа.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7952"/>
+        <location filename="../src/eqonomize.cpp" line="7991"/>
         <source>&amp;Securities</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>&amp;Ценни книжа</translation>
@@ -7825,25 +7835,25 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="obsolete">Баланс…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8117"/>
+        <location filename="../src/eqonomize.cpp" line="8156"/>
         <source>Edit Security…</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Редактиране на ценни книжа…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8119"/>
+        <location filename="../src/eqonomize.cpp" line="8158"/>
         <source>Remove Security</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Премахни ценна книга</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8121"/>
+        <location filename="../src/eqonomize.cpp" line="8160"/>
         <source>Shares Bought…</source>
         <comment>Financial shares</comment>
         <translation>Купени акции…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8122"/>
+        <location filename="../src/eqonomize.cpp" line="8161"/>
         <source>Shares Sold…</source>
         <comment>Financial shares</comment>
         <translation>Продадени акции…</translation>
@@ -7854,53 +7864,53 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="obsolete">Редактиране на офертите…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8442"/>
+        <location filename="../src/eqonomize.cpp" line="8489"/>
         <source>License: GNU General Public License Version 3</source>
         <translation>Лиценз: GNU General Public License 3</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6692"/>
-        <location filename="../src/eqonomize.cpp" line="8741"/>
+        <location filename="../src/eqonomize.cpp" line="6731"/>
+        <location filename="../src/eqonomize.cpp" line="8788"/>
         <source>Eqonomize! Accounting File</source>
         <translation>Eqonomize! Счетоводен Файл</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8002"/>
+        <location filename="../src/eqonomize.cpp" line="8041"/>
         <source>S&amp;ynchronize</source>
         <translation>С&amp;инхронизация</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8804"/>
+        <location filename="../src/eqonomize.cpp" line="8851"/>
         <source>Save file?</source>
         <translation>Запис на файл?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8804"/>
+        <location filename="../src/eqonomize.cpp" line="8851"/>
         <source>The current file has been modified. Do you want to save it?</source>
         <translation>Текущия файл е бил променен. Искате ли да го запазите?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8847"/>
+        <location filename="../src/eqonomize.cpp" line="8894"/>
         <source>Confirm Schedule</source>
         <translation>Потвърдете списъка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8972"/>
+        <location filename="../src/eqonomize.cpp" line="9019"/>
         <source>New Account</source>
         <translation>Нова сметка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8999"/>
+        <location filename="../src/eqonomize.cpp" line="9046"/>
         <source>New Loan</source>
         <translation>Нов заем</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9036"/>
+        <location filename="../src/eqonomize.cpp" line="9083"/>
         <source>New Income Category</source>
         <translation>Нова категория доходи</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9054"/>
+        <location filename="../src/eqonomize.cpp" line="9101"/>
         <source>New Expense Category</source>
         <translation>Нова категория разходи</translation>
     </message>
@@ -7909,121 +7919,121 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="vanished">Баланс на сметката</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9169"/>
+        <location filename="../src/eqonomize.cpp" line="9216"/>
         <source>Book value:</source>
         <translation>Счетоводна стойност:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9173"/>
+        <location filename="../src/eqonomize.cpp" line="9220"/>
         <source>of which %1 is balance adjustment</source>
         <comment>Referring to account balance</comment>
         <translation>от които %1 е нагласен баланс</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9176"/>
+        <location filename="../src/eqonomize.cpp" line="9223"/>
         <source>Real value:</source>
         <translation>Реална стойност:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9351"/>
+        <location filename="../src/eqonomize.cpp" line="9398"/>
         <source>Edit Account</source>
         <translation>Редактиране на сметка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9454"/>
+        <location filename="../src/eqonomize.cpp" line="9501"/>
         <source>Edit Income Category</source>
         <translation>Редактиране на категория доходи</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9493"/>
+        <location filename="../src/eqonomize.cpp" line="9540"/>
         <source>Edit Expense Category</source>
         <translation>Редактиране на категория разходи</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9574"/>
+        <location filename="../src/eqonomize.cpp" line="9621"/>
         <source>The entered name is used by another expense category.</source>
         <translation type="unfinished">Въведеното име се използва от друга категория сметки.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9610"/>
+        <location filename="../src/eqonomize.cpp" line="9657"/>
         <source>Remove subcategories?</source>
         <translation>Премахване на подкатегория?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9610"/>
+        <location filename="../src/eqonomize.cpp" line="9657"/>
         <source>Do you wish to remove the category including all subcategories?</source>
         <translation>Искате ли да премахнете категорията включително всички нейни подкатегории?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9659"/>
+        <location filename="../src/eqonomize.cpp" line="9706"/>
         <source>Move transactions?</source>
         <translation>Преместване на транзакцията?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9667"/>
+        <location filename="../src/eqonomize.cpp" line="9714"/>
         <source>Move to:</source>
         <translation>Преместване в:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9669"/>
+        <location filename="../src/eqonomize.cpp" line="9716"/>
         <source>Remove irreversibly from all accounts
 (do not do this if account has been closed!)</source>
         <translation>Премахване от всички акаунти (тази операция не може да се отмени)
 (не правете това ако акаунта е затворен!)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9676"/>
+        <location filename="../src/eqonomize.cpp" line="9723"/>
         <source>The category contains some expenses.
 What do you want to do with them?</source>
         <translation>Категорията съдържа някои разходи.
 Какво желаете да правя с тях?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9687"/>
+        <location filename="../src/eqonomize.cpp" line="9734"/>
         <source>The category contains some incomes.
 What do you want to do with them?</source>
         <translation>Категорията съдържа някои доходи.
 Какво желаете да правя с тях?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9698"/>
+        <location filename="../src/eqonomize.cpp" line="9745"/>
         <source>The account contains some transactions.
 What do you want to do with them?</source>
         <translation>Сметката съдържа някои транзакции.
 Какво желаете да правя с тях?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9728"/>
-        <location filename="../src/eqonomize.cpp" line="9729"/>
+        <location filename="../src/eqonomize.cpp" line="9775"/>
+        <location filename="../src/eqonomize.cpp" line="9776"/>
         <source>Remove Category?</source>
         <translation>Премахване на категорията?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9728"/>
+        <location filename="../src/eqonomize.cpp" line="9775"/>
         <source>The category contains some expenses that will be removed. Do you still want to remove the category?</source>
         <translation>Категорията съдържа някои разходи, които ще бъдат премахнати. Все още ли искате да премахнете категорията?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9729"/>
+        <location filename="../src/eqonomize.cpp" line="9776"/>
         <source>The category contains some incomes that will be removed. Do you still want to remove the category?</source>
         <translation>Категория съдържа някои доходи, които ще бъдат премахнати. Все още ли искате да премахнете категорията?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9730"/>
+        <location filename="../src/eqonomize.cpp" line="9777"/>
         <source>Remove Account?</source>
         <translation>Премахване на сметката?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9730"/>
+        <location filename="../src/eqonomize.cpp" line="9777"/>
         <source>The account contains some transactions that will be removed. Do you still want to remove the account?</source>
         <translation>Сметката съдържа някои транзакции, които ще бъдат премахнати. Все още ли искате да премахнете сметката?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8621"/>
-        <location filename="../src/eqonomize.cpp" line="10957"/>
-        <location filename="../src/eqonomize.cpp" line="10982"/>
-        <location filename="../src/eqonomize.cpp" line="11312"/>
-        <location filename="../src/eqonomize.cpp" line="11313"/>
+        <location filename="../src/eqonomize.cpp" line="8668"/>
+        <location filename="../src/eqonomize.cpp" line="11030"/>
+        <location filename="../src/eqonomize.cpp" line="11055"/>
+        <location filename="../src/eqonomize.cpp" line="11389"/>
+        <location filename="../src/eqonomize.cpp" line="11390"/>
         <source>%2 of %1</source>
         <comment>%1: budget; %2: remaining budget</comment>
         <translation>%2 от %1</translation>
@@ -8034,19 +8044,19 @@ What do you want to do with them?</source>
         <translation type="obsolete">Баланс…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8123"/>
+        <location filename="../src/eqonomize.cpp" line="8162"/>
         <source>Shares Exchanged…</source>
         <comment>Shares of one security directly exchanged for shares of another; Financial shares</comment>
         <translation>Разменени акции…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8124"/>
+        <location filename="../src/eqonomize.cpp" line="8163"/>
         <source>Shares of one security directly exchanged for shares of another</source>
         <comment>Financial shares</comment>
         <translation>Дял от една акция дирекнто разменен за дял от друга</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8131"/>
+        <location filename="../src/eqonomize.cpp" line="8170"/>
         <source>Edit Quotes…</source>
         <comment>Financial quote</comment>
         <translation>Редактиране на котировки…</translation>
@@ -8057,14 +8067,14 @@ What do you want to do with them?</source>
         <translation type="obsolete">Баланс на сметката</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11418"/>
-        <location filename="../src/eqonomize.cpp" line="11442"/>
+        <location filename="../src/eqonomize.cpp" line="11495"/>
+        <location filename="../src/eqonomize.cpp" line="11519"/>
         <source>%1 (with no budget)</source>
         <translation>%1 (извън бюджета)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11419"/>
-        <location filename="../src/eqonomize.cpp" line="11443"/>
+        <location filename="../src/eqonomize.cpp" line="11496"/>
+        <location filename="../src/eqonomize.cpp" line="11520"/>
         <source>%1 (with budget %2)</source>
         <translation>%1 (с никакъв бюджет %2)</translation>
     </message>
@@ -8088,67 +8098,67 @@ What do you want to do with them?</source>
 <context>
     <name>EqonomizeTranslator</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11804"/>
+        <location filename="../src/eqonomize.cpp" line="11881"/>
         <source>OK</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11806"/>
+        <location filename="../src/eqonomize.cpp" line="11883"/>
         <source>Cancel</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11808"/>
+        <location filename="../src/eqonomize.cpp" line="11885"/>
         <source>Close</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11810"/>
+        <location filename="../src/eqonomize.cpp" line="11887"/>
         <source>&amp;Yes</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11812"/>
+        <location filename="../src/eqonomize.cpp" line="11889"/>
         <source>&amp;No</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11814"/>
+        <location filename="../src/eqonomize.cpp" line="11891"/>
         <source>&amp;Open</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11816"/>
+        <location filename="../src/eqonomize.cpp" line="11893"/>
         <source>&amp;Save</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11818"/>
+        <location filename="../src/eqonomize.cpp" line="11895"/>
         <source>&amp;Select All</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11820"/>
+        <location filename="../src/eqonomize.cpp" line="11897"/>
         <source>Look in:</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11822"/>
+        <location filename="../src/eqonomize.cpp" line="11899"/>
         <source>File &amp;name:</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11824"/>
+        <location filename="../src/eqonomize.cpp" line="11901"/>
         <source>Files of type:</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
@@ -9669,44 +9679,44 @@ What do you want to do with them?</source>
 <context>
     <name>MultiItemListViewItem</name>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="142"/>
+        <location filename="../src/editsplitdialog.cpp" line="143"/>
         <source>Dividend</source>
         <translation>Дивиденти</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="143"/>
+        <location filename="../src/editsplitdialog.cpp" line="144"/>
         <source>Income</source>
         <translation>Приход</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="144"/>
+        <location filename="../src/editsplitdialog.cpp" line="145"/>
         <source>Repayment</source>
         <translation>Върната сума</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="146"/>
+        <location filename="../src/editsplitdialog.cpp" line="147"/>
         <source>Expense</source>
         <translation>Разход</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="147"/>
+        <location filename="../src/editsplitdialog.cpp" line="148"/>
         <source>Refund</source>
         <translation>Обезщетение</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="149"/>
+        <location filename="../src/editsplitdialog.cpp" line="150"/>
         <source>Securities Purchase</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Покупка ценни книжа</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="151"/>
+        <location filename="../src/editsplitdialog.cpp" line="152"/>
         <source>Securities Sale</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Продажба ценни книжа</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="153"/>
+        <location filename="../src/editsplitdialog.cpp" line="154"/>
         <source>Account Balance Adjustment</source>
         <translation>Нагласяне на салдо</translation>
     </message>
@@ -9733,7 +9743,7 @@ What do you want to do with them?</source>
         <translation type="vanished">балансиране</translation>
     </message>
     <message>
-        <location filename="../src/editsplitdialog.cpp" line="155"/>
+        <location filename="../src/editsplitdialog.cpp" line="156"/>
         <source>Transfer</source>
         <translation>Прехвърляне</translation>
     </message>
@@ -9741,7 +9751,7 @@ What do you want to do with them?</source>
 <context>
     <name>MultipleTransactionsEditDialog</name>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2346"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2340"/>
         <source>Modify Transactions</source>
         <translation>Промяна на транзакции</translation>
     </message>
@@ -9754,48 +9764,48 @@ What do you want to do with them?</source>
         <translation type="obsolete">Име:</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2355"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2349"/>
         <source>Description:</source>
         <comment>Transaction description property (transaction title/generic article name)</comment>
         <translation>Описание:</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2365"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2359"/>
         <source>Amount:</source>
         <translation>Сума:</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2366"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2360"/>
         <source>Income:</source>
         <translation>Приход:</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2367"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2361"/>
         <source>Cost:</source>
         <translation>Разходи:</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2375"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2369"/>
         <source>Date:</source>
         <translation>Дата:</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2388"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2382"/>
         <source>Category:</source>
         <translation>Категория:</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2395"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2389"/>
         <source>Account:</source>
         <translation type="unfinished">Сметка:</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2408"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2402"/>
         <source>Payer:</source>
         <translation>Платец:</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2409"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2403"/>
         <source>Payee:</source>
         <translation>Получател:</translation>
     </message>
@@ -9816,11 +9826,11 @@ What do you want to do with them?</source>
         <translation type="obsolete">Нова категория разходи…</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2581"/>
-        <location filename="../src/transactioneditwidget.cpp" line="2585"/>
-        <location filename="../src/transactioneditwidget.cpp" line="2592"/>
-        <location filename="../src/transactioneditwidget.cpp" line="2596"/>
-        <location filename="../src/transactioneditwidget.cpp" line="2607"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2575"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2579"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2586"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2590"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2601"/>
         <source>Error</source>
         <translation>Грешка</translation>
     </message>
@@ -9829,19 +9839,19 @@ What do you want to do with them?</source>
         <translation type="vanished">Няма свободна категория доходи.</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2581"/>
-        <location filename="../src/transactioneditwidget.cpp" line="2592"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2575"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2586"/>
         <source>No expense category available.</source>
         <translation>Няма свободна категория разходи.</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2585"/>
-        <location filename="../src/transactioneditwidget.cpp" line="2596"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2579"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2590"/>
         <source>No suitable account available.</source>
         <translation type="unfinished">Няма подходяща сметка на разположение.</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2607"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2601"/>
         <source>Invalid date.</source>
         <translation>Грешна дата.</translation>
     </message>
@@ -10644,7 +10654,7 @@ Date: %3</source>
 <context>
     <name>OverTimeChartDialog</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1765"/>
+        <location filename="../src/eqonomize.cpp" line="1769"/>
         <source>Chart</source>
         <translation>Диаграма</translation>
     </message>
@@ -11016,7 +11026,7 @@ Date: %3</source>
 <context>
     <name>OverTimeReportDialog</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1735"/>
+        <location filename="../src/eqonomize.cpp" line="1739"/>
         <source>Report</source>
         <translation>Отчет</translation>
     </message>
@@ -11057,41 +11067,41 @@ Date: %3</source>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="495"/>
+        <location filename="../src/eqonomize.cpp" line="499"/>
         <source>Transfer</source>
         <translation>Прехвърляне</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="497"/>
+        <location filename="../src/eqonomize.cpp" line="501"/>
         <source>Dividend</source>
         <translation>Дивиденти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="498"/>
-        <location filename="../src/eqonomize.cpp" line="538"/>
-        <location filename="../src/eqonomize.cpp" line="544"/>
-        <location filename="../src/eqonomize.cpp" line="639"/>
+        <location filename="../src/eqonomize.cpp" line="502"/>
+        <location filename="../src/eqonomize.cpp" line="542"/>
+        <location filename="../src/eqonomize.cpp" line="548"/>
         <location filename="../src/eqonomize.cpp" line="643"/>
+        <location filename="../src/eqonomize.cpp" line="647"/>
         <source>Income</source>
         <translation>Приход</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="502"/>
-        <location filename="../src/eqonomize.cpp" line="539"/>
-        <location filename="../src/eqonomize.cpp" line="545"/>
-        <location filename="../src/eqonomize.cpp" line="640"/>
+        <location filename="../src/eqonomize.cpp" line="506"/>
+        <location filename="../src/eqonomize.cpp" line="543"/>
+        <location filename="../src/eqonomize.cpp" line="549"/>
         <location filename="../src/eqonomize.cpp" line="644"/>
+        <location filename="../src/eqonomize.cpp" line="648"/>
         <source>Expense</source>
         <translation>Разход</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="505"/>
+        <location filename="../src/eqonomize.cpp" line="509"/>
         <source>Securities Purchase</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Покупка на ценни книжа</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="506"/>
+        <location filename="../src/eqonomize.cpp" line="510"/>
         <source>Securities Sale</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Продажба на ценни книжа</translation>
@@ -11105,13 +11115,13 @@ Date: %3</source>
         <translation type="vanished">Продажба с поръчител</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="511"/>
+        <location filename="../src/eqonomize.cpp" line="515"/>
         <source>Debt Payment</source>
         <translation>Плащане по дълг</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="540"/>
-        <location filename="../src/eqonomize.cpp" line="641"/>
+        <location filename="../src/eqonomize.cpp" line="544"/>
+        <location filename="../src/eqonomize.cpp" line="645"/>
         <source>Split Transaction</source>
         <translation>Разделяне на транзакция</translation>
     </message>
@@ -11497,39 +11507,39 @@ Date: %3</source>
 <context>
     <name>RefundDialog</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="742"/>
-        <location filename="../src/eqonomize.cpp" line="774"/>
+        <location filename="../src/eqonomize.cpp" line="746"/>
+        <location filename="../src/eqonomize.cpp" line="778"/>
         <source>Repayment</source>
         <translation>Върната сума</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="743"/>
-        <location filename="../src/eqonomize.cpp" line="775"/>
+        <location filename="../src/eqonomize.cpp" line="747"/>
+        <location filename="../src/eqonomize.cpp" line="779"/>
         <source>Refund</source>
         <translation>Обезщетение</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="726"/>
+        <location filename="../src/eqonomize.cpp" line="730"/>
         <source>Date:</source>
         <translation>Дата:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="745"/>
+        <location filename="../src/eqonomize.cpp" line="749"/>
         <source>Cost:</source>
         <translation>Разходи:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="746"/>
+        <location filename="../src/eqonomize.cpp" line="750"/>
         <source>Income:</source>
         <translation>Приход:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="752"/>
+        <location filename="../src/eqonomize.cpp" line="756"/>
         <source>Quantity returned:</source>
         <translation type="unfinished">Върнато количество:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="757"/>
+        <location filename="../src/eqonomize.cpp" line="761"/>
         <source>Account:</source>
         <translation>Сметка:</translation>
     </message>
@@ -11538,45 +11548,45 @@ Date: %3</source>
         <translation type="vanished">Количество:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="765"/>
+        <location filename="../src/eqonomize.cpp" line="769"/>
         <source>Payee:</source>
         <translation type="unfinished">Получател:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="765"/>
+        <location filename="../src/eqonomize.cpp" line="769"/>
         <source>Payer:</source>
         <translation type="unfinished">Платец:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="772"/>
+        <location filename="../src/eqonomize.cpp" line="776"/>
         <source>Comments:</source>
         <translation>Коментари:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="793"/>
+        <location filename="../src/eqonomize.cpp" line="797"/>
         <source>Link</source>
         <extracomment>Link the transactions together</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="798"/>
+        <location filename="../src/eqonomize.cpp" line="802"/>
         <source>Join</source>
         <extracomment>Join the transactions together</extracomment>
         <translation type="unfinished">Събери</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="883"/>
         <location filename="../src/eqonomize.cpp" line="887"/>
+        <location filename="../src/eqonomize.cpp" line="891"/>
         <source>Error</source>
         <translation>Грешка</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="883"/>
+        <location filename="../src/eqonomize.cpp" line="887"/>
         <source>Zero value not allowed.</source>
         <translation type="unfinished">Нулева стойност, не се допуска.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="887"/>
+        <location filename="../src/eqonomize.cpp" line="891"/>
         <source>Invalid date.</source>
         <translation>Грешна дата.</translation>
     </message>
@@ -11610,65 +11620,65 @@ Date: %3</source>
 <context>
     <name>SecurityTransactionsDialog</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2025"/>
+        <location filename="../src/eqonomize.cpp" line="2029"/>
         <source>Transactions for %1</source>
         <translation>Транзакции за %1</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2033"/>
+        <location filename="../src/eqonomize.cpp" line="2037"/>
         <source>Date</source>
         <translation>Дата</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2034"/>
+        <location filename="../src/eqonomize.cpp" line="2038"/>
         <source>Type</source>
         <translation>Вид</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2035"/>
+        <location filename="../src/eqonomize.cpp" line="2039"/>
         <source>Value</source>
         <translation>Стойност</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2036"/>
+        <location filename="../src/eqonomize.cpp" line="2040"/>
         <source>Shares</source>
         <comment>Financial shares</comment>
         <translation>Акции</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2037"/>
+        <location filename="../src/eqonomize.cpp" line="2041"/>
         <source>Comments</source>
         <translation type="unfinished">Коментари</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2184"/>
+        <location filename="../src/eqonomize.cpp" line="2188"/>
         <source>Shares Bought</source>
         <comment>Financial shares</comment>
         <translation>Купени акции</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2230"/>
+        <location filename="../src/eqonomize.cpp" line="2234"/>
         <source>Shares Bought (Recurring)</source>
         <comment>Financial shares</comment>
         <translation>Купени акции (повтарящи се)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2245"/>
+        <location filename="../src/eqonomize.cpp" line="2249"/>
         <source>Dividend (Recurring)</source>
         <translation>Дивиденти (повтарящи се)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2247"/>
+        <location filename="../src/eqonomize.cpp" line="2251"/>
         <source>Dividend (Scheduled)</source>
         <translation>Дивиденти (по график)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2259"/>
+        <location filename="../src/eqonomize.cpp" line="2263"/>
         <source>Reinvested Dividend (Recurring)</source>
         <translation>Реинвестирани дивиденти (повтарящи се)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2261"/>
+        <location filename="../src/eqonomize.cpp" line="2265"/>
         <source>Reinvested Dividend (Scheduled)</source>
         <translation>Реинвестирани дивиденти (по график)</translation>
     </message>
@@ -11678,19 +11688,19 @@ Date: %3</source>
         <translation type="obsolete">Изкупени акции</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2185"/>
+        <location filename="../src/eqonomize.cpp" line="2189"/>
         <source>Shares Sold</source>
         <comment>Financial shares</comment>
         <translation>Продадени акции</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2215"/>
+        <location filename="../src/eqonomize.cpp" line="2219"/>
         <source>Shares Sold (Exchanged)</source>
         <comment>Shares of one security directly exchanged for shares of another; Financial shares</comment>
         <translation>Акции Продадени (търгувани)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2215"/>
+        <location filename="../src/eqonomize.cpp" line="2219"/>
         <source>Shares Bought (Exchanged)</source>
         <comment>Shares of one security directly exchanged for shares of another; Financial shares</comment>
         <translation>Купени акции (търгувани)</translation>
@@ -11701,19 +11711,19 @@ Date: %3</source>
         <translation type="obsolete">Изкупени акции (повтарящи се)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2231"/>
+        <location filename="../src/eqonomize.cpp" line="2235"/>
         <source>Shares Sold (Recurring)</source>
         <comment>Financial shares</comment>
         <translation>Акции Продадени (повтарящи се)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2233"/>
+        <location filename="../src/eqonomize.cpp" line="2237"/>
         <source>Shares Bought (Scheduled)</source>
         <comment>Financial shares</comment>
         <translation>Изкупени акции (по график)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2234"/>
+        <location filename="../src/eqonomize.cpp" line="2238"/>
         <source>Shares Sold (Scheduled)</source>
         <comment>Financial shares</comment>
         <translation>Акции Продадени (по график)</translation>
@@ -11723,12 +11733,12 @@ Date: %3</source>
         <translation type="vanished">Акции</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2047"/>
+        <location filename="../src/eqonomize.cpp" line="2051"/>
         <source>Edit…</source>
         <translation>Редактиране…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2049"/>
+        <location filename="../src/eqonomize.cpp" line="2053"/>
         <source>Delete</source>
         <translation>Изтриване</translation>
     </message>
@@ -11741,12 +11751,12 @@ Date: %3</source>
         <translation type="vanished">Изкупени акции</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2190"/>
+        <location filename="../src/eqonomize.cpp" line="2194"/>
         <source>Dividend</source>
         <translation>Дивиденти</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2198"/>
+        <location filename="../src/eqonomize.cpp" line="2202"/>
         <source>Reinvested Dividend</source>
         <translation>Реинвестирани дивиденти</translation>
     </message>
@@ -11853,39 +11863,39 @@ Date: %3</source>
 <context>
     <name>TransactionEditDialog</name>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2311"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2305"/>
         <source>Edit Expense</source>
         <translation>Редактиране на разходи</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2313"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2307"/>
         <source>Edit Dividend</source>
         <translation>Редактиране на дивиденти</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2314"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2308"/>
         <source>Edit Income</source>
         <translation>Редактиране на приходи</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2317"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2311"/>
         <source>Edit Transfer</source>
         <translation>Редактиране на трансфери</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2318"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2312"/>
         <source>Edit Securities Purchase</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Редактиране на покупка на ценни книжа</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2319"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2313"/>
         <source>Edit Securities Sale</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Редактиране на продажба на ценни книжа</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="2320"/>
+        <location filename="../src/transactioneditwidget.cpp" line="2314"/>
         <source>Edit Reinvested Dividend</source>
         <translation>Редакция Реинвестиран Дивидент</translation>
     </message>
@@ -11948,13 +11958,13 @@ Date: %3</source>
         <translation type="obsolete">Име:</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="1083"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1093"/>
         <source>Amount:</source>
         <translation>Сума:</translation>
     </message>
     <message>
         <location filename="../src/transactioneditwidget.cpp" line="625"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1081"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1091"/>
         <source>Withdrawal:</source>
         <comment>Money taken out from account</comment>
         <translation>Теглене:</translation>
@@ -11962,7 +11972,7 @@ Date: %3</source>
     <message>
         <location filename="../src/transactioneditwidget.cpp" line="514"/>
         <location filename="../src/transactioneditwidget.cpp" line="598"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1233"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1243"/>
         <source>New Security…</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translatorcomment>Ценни книжа (бонове, акции)</translatorcomment>
@@ -12091,13 +12101,19 @@ Date: %3</source>
         <translation type="unfinished">Връзки:</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="1226"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1236"/>
         <source>New Security</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Нови ценни книги</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="1615"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1577"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1591"/>
+        <source>No account selected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/transactioneditwidget.cpp" line="1598"/>
         <source>No security available.</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation>Няма налична ценна книга.</translation>
@@ -12172,51 +12188,46 @@ Date: %3</source>
         <translation>Брой артикули включени в транзакцията. Въведената стойност е цялата стойност на всичко.</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="1561"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1565"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1572"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1576"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1583"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1590"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1597"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1604"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1608"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1615"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1626"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1636"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1640"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1647"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1654"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1661"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1669"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1673"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1677"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1689"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1579"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1593"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1598"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1609"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1619"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1623"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1630"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1637"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1644"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1652"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1656"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1660"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1672"/>
         <source>Error</source>
         <translation>Грешка</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="1561"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1565"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1576"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1597"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1608"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1574"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1588"/>
         <source>No suitable account available.</source>
         <translation>Няма подходяща сметка на разположение.</translation>
     </message>
     <message>
         <location filename="../src/transactioneditwidget.cpp" line="1572"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1590"/>
         <source>No income category available.</source>
         <translation>Няма свободна категория доходи.</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="1583"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1576"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1590"/>
+        <source>No category selected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/transactioneditwidget.cpp" line="1573"/>
         <source>No suitable account or income category available.</source>
         <translation>Няма свободна подходяща сметка или категория доходи.</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="1604"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1587"/>
         <source>No expense category available.</source>
         <translation>Няма свободна категория разходи.</translation>
     </message>
@@ -12225,53 +12236,53 @@ Date: %3</source>
         <translation type="vanished">Няма свободен поръчител.</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="1626"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1609"/>
         <source>Invalid date.</source>
         <translation>Грешна дата.</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="1636"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1619"/>
         <source>Cannot transfer money to and from the same account.</source>
         <translation>Не можете да прехвърляте пари от една и съща сметка.</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="1640"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1623"/>
         <source>Downpayment must be less than total cost.</source>
         <translation>Първоначалната вноска трябва да е по-малка от цялата сума.</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="1647"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1630"/>
         <source>Cannot create a regular transfer to/from a securities account.</source>
         <translation>Не може да се създаде редовен трансфер до / от сметката за ценни книжа.</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="1654"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1637"/>
         <source>Cannot create a regular income to a securities account.</source>
         <translation>Не може да се създаде редовен трансфер до сметка за ценни книжа.</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="1661"/>
-        <location filename="../src/transactioneditwidget.cpp" line="1669"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1644"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1652"/>
         <source>Zero shares not allowed.</source>
         <translation>Нулеви акции не са разрешени.</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="1673"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1656"/>
         <source>Zero value not allowed.</source>
         <translation>Нулева стойност, не се допуска.</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="1677"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1660"/>
         <source>Zero price per share not allowed.</source>
         <translation>Нулева цена на акция не е разрешена.</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="1689"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1672"/>
         <source>Cannot create a regular expense from a securities account.</source>
         <translation>Не може да се създаде редовен разход от сметката за ценни книжа.</translation>
     </message>
     <message>
-        <location filename="../src/transactioneditwidget.cpp" line="1777"/>
+        <location filename="../src/transactioneditwidget.cpp" line="1760"/>
         <source>Loan for %1</source>
         <translation>Заем за %1</translation>
     </message>

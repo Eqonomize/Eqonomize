@@ -9933,13 +9933,15 @@ void Eqonomize::deleteTag() {
 			if((*it)->removeTag(tag)) transactionModified(*it, *it);
 		}
 		for(TransactionList<ScheduledTransaction*>::const_iterator it = budget->scheduledTransactions.constBegin(); it != budget->scheduledTransactions.constEnd(); ++it) {
-			if((*it)->removeTag(tag)) transactionModified(*it, *it);
+			bool b = false;
+			if((*it)->removeTag(tag)) b = true;
 			if((*it)->transaction()->generaltype() == GENERAL_TRANSACTION_TYPE_SPLIT) {
 				SplitTransaction *split = (SplitTransaction*) (*it)->transaction();
 				for(int i = 0; i < split->count(); i++) {
-					if(split->at(i)->removeTag(tag)) transactionModified(*it, *it);
+					if(split->at(i)->removeTag(tag)) b = true;
 				}
 			}
+			if(b) transactionModified(*it, *it);
 		}
 		endBatchEdit();
 	}
@@ -9981,12 +9983,17 @@ void Eqonomize::renameTag() {
 			if((*it)->removeTag(tag)) {(*it)->addTag(new_tag); transactionModified(*it, *it); b = true;}
 		}
 		for(TransactionList<ScheduledTransaction*>::const_iterator it = budget->scheduledTransactions.constBegin(); it != budget->scheduledTransactions.constEnd(); ++it) {
-			if((*it)->removeTag(tag)) {(*it)->addTag(new_tag); transactionModified(*it, *it); b = true;}
+			bool b2 = false;
+			if((*it)->removeTag(tag)) {(*it)->addTag(new_tag); b2 = true;}
 			if((*it)->transaction()->generaltype() == GENERAL_TRANSACTION_TYPE_SPLIT) {
 				SplitTransaction *split = (SplitTransaction*) (*it)->transaction();
 				for(int i = 0; i < split->count(); i++) {
-					if(split->at(i)->removeTag(tag)) {split->at(i)->addTag(new_tag); transactionModified(*it, *it); b = true;}
+					if(split->at(i)->removeTag(tag)) {split->at(i)->addTag(new_tag); b2 = true;}
 				}
+			}
+			if(b2) {
+				transactionModified(*it, *it);
+				b = true;
 			}
 		}
 		if(b) endBatchEdit();

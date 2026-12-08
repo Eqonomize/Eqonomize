@@ -1,16 +1,41 @@
+2026-11-29  Hanna Knutsson <hanna.knutsson@protonmail.com>
+
+	* Fix renaming and removal (from all transactions) of tag for
+	  transaction part of scheduled split transaction
+	* Fix segfault if the budget for a future month is set for a
+	  subcategory, with no budget set for any previous month, no budget set
+	  for the parent category, and the parent category contains more than
+	  one subcategory
+
+2026-11-27  Hanna Knutsson <hanna.knutsson@protonmail.com>
+
+	* Add option to initialize category and account fields as empty
+	* Add option to custmize text colors for expenses, incomes, and
+	  transfers by editing the configuration file
+	* Do not add transaction on enter press in date field if category or
+	  account is empty
+
+2026-11-21  Hanna Knutsson <hanna.knutsson@protonmail.com>
+
+	* Add period selection menu (with last choice remembered) to
+	  categories comparison report and chart
+
 2026-11-16  Hanna Knutsson <hanna.knutsson@protonmail.com>
 
 	* Add tag selection to edit and filter tabs below transfer list
-	* Change label "Description" to "Text", and add tooltip, in filter widget
-	* Do not add tags to completion for description/text filter if tags selection is shown separately
+	* Change label "Description" to "Text", and add tooltip, in filter
+	  widget
+	* Do not add tags to completion for description/text filter if tags
+	  selection is shown separately
 
 2026-11-11  Hanna Knutsson <hanna.knutsson@protonmail.com>
 
-	* Fix moanth and day names with languages other than default
+	* Fix month and day names with languages other than default
 
 2026-09-22  Hanna Knutsson <hanna.knutsson@protonmail.com>
 
-	* Fix initial balance not converted to default currency in accounts pie/bar chart
+	* Fix initial balance not converted to default currency in accounts
+	  pie/bar chart
 
 2026-09-05  Hanna Knutsson <hanna.knutsson@protonmail.com>
 
@@ -56,7 +81,8 @@
 
 2026-01-18  Hanna Knutsson <hanna.knutsson@protonmail.com>
 
-	* Allow multiple categories with the same name, if in different parent categories
+	* Allow multiple categories with the same name, if in different
+	  parent categories
 
 2026-01-09  Hanna Knutsson <hanna.knutsson@protonmail.com>
 
@@ -65,7 +91,8 @@
 
 2026-01-07  Hanna Knutsson <hanna.knutsson@protonmail.com>
 
-	* Add category division selection (subcategories, descriptions, payees/payers, or tags) to categories comparison chart
+	* Add category division selection (subcategories, descriptions,
+	  payees/payers, or tags) to categories comparison chart
 
 2026-01-06  Hanna Knutsson <hanna.knutsson@protonmail.com>
 
@@ -73,16 +100,20 @@
 
 2026-01-05  Hanna Knutsson <hanna.knutsson@protonmail.com>
 
-	* Add option to convert one or multiple expenses or incomes to transfers (opens a dialog to select an account)
+	* Add option to convert one or multiple expenses or incomes to
+	  transfers (opens a dialog to select an account)
 
 2026-01-02  Hanna Knutsson <hanna.knutsson@protonmail.com>
 
-	* Do not update properties with default values if description or payee/payer has not been modified (and amount is zero), when editing existing transaction
+	* Do not update properties with default values if description or
+	  payee/payer has not been modified (and amount is zero), when editing
+	  existing transaction
 	* Fix new tag on Wayland
 
 2025-11-04  Hanna Knutsson <hanna.knutsson@protonmail.com>
 
-	* Automatically increase number of decimals for currencies with exchange rate > €10
+	* Automatically increase number of decimals for currencies with
+	  exchange rate > €10
 
 2025-10-19  Victor Nikiforov <victor.nike@gmail.com>
 
@@ -102,7 +133,8 @@
 
 2025-09-08  Hanna Knutsson <hanna.knutsson@protonmail.com>
 
-	* Fix segfault when updating exchange rates while currency conversion dialog is open
+	* Fix segfault when updating exchange rates while currency conversion
+	  dialog is open
 
 2025-09-06  Hanna Knutsson <hanna.knutsson@protonmail.com>
 

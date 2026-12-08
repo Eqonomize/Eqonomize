@@ -1,6 +1,6 @@
 name: eqonomize-hk
 title: Eqonomize!
-version: '1.5.13'
+version: '1.5.14'
 license: GPL-2.0+
 summary: Efficient and easy accounting for small households 
 description: |
@@ -31,9 +31,9 @@ apps:
 
 parts:
   eqonomize:
-    source: https://github.com/Eqonomize/eqonomize/releases/download/v1.5.13/eqonomize-1.5.13.tar.gz
+    source: https://github.com/Eqonomize/eqonomize/releases/download/v1.5.14/eqonomize-1.5.14.tar.gz
     source-type: tar
-    source-checksum: sha512/7df53c390bf93fcb2779a93142608244f0135e2a280f0d5713fed5f06c34ee58ae54b1f1f727e10045bb6ab10742c134c8eb15e47cafd317cb5f865d90036fb0
+    source-checksum: sha512/f872bf891a2ae34dc12217435300241256cf32a82ac35163b25a73c169b918b190d0d0574493773c9a20cf2780ae157835b38c9bd4fe2a79b42a5b2fb813650e
     plugin: qmake
     qmake-parameters:
       - COMPILE_RESOURCES="yes"

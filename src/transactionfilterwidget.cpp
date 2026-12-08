@@ -644,6 +644,27 @@ QDate TransactionFilterWidget::startDate() {
 QDate TransactionFilterWidget::endDate() {
 	return to_date;
 }
+
+#define ADD_DESCRIPTION_COMPLETION(t) \
+	if(!t->description().isEmpty() && !descr_list.contains(t->description(), Qt::CaseInsensitive)) {\
+		QList<QStandardItem*> row;\
+		row << new QStandardItem(t->description());\
+		row << new QStandardItem(t->description().toLower());\
+		((QStandardItemModel*) descriptionEdit->completer()->model())->appendRow(row);\
+		descr_list << t->description().toLower();\
+	}
+#define ADD_TAGS_COMPLETION(t) \
+	for(int i = 0; !tagCombo && i < t->tagsCount(true); i++) {\
+		const QString &s = t->getTag(i, true);\
+		if(!s.isEmpty() && !descr_list.contains(s, Qt::CaseInsensitive)) {\
+			QList<QStandardItem*> row;\
+			row << new QStandardItem(s);\
+			row << new QStandardItem(s.toLower());\
+			((QStandardItemModel*) descriptionEdit->completer()->model())->appendRow(row);\
+			descr_list << s.toLower();\
+		}\
+	}
+
 void TransactionFilterWidget::transactionsReset() {
 	((QStandardItemModel*) descriptionEdit->completer()->model())->clear();
 	QStringList descr_list;
@@ -652,13 +673,7 @@ void TransactionFilterWidget::transactionsReset() {
 			for(TransactionList<Expense*>::const_iterator it = budget->expenses.constEnd(); it != budget->expenses.constBegin();) {
 				--it;
 				Expense *expense = *it;
-				if(!expense->description().isEmpty() && !descr_list.contains(expense->description(), Qt::CaseInsensitive)) {
-					QList<QStandardItem*> row;
-					row << new QStandardItem(expense->description());
-					row << new QStandardItem(expense->description().toLower());
-					((QStandardItemModel*) descriptionEdit->completer()->model())->appendRow(row);
-					descr_list << expense->description().toLower();
-				}
+				ADD_DESCRIPTION_COMPLETION(expense)
 				if(b_extra && !expense->payee().isEmpty() && !descr_list.contains(expense->payee(), Qt::CaseInsensitive)) {
 					QList<QStandardItem*> row;
 					row << new QStandardItem(expense->payee());
@@ -666,6 +681,7 @@ void TransactionFilterWidget::transactionsReset() {
 					((QStandardItemModel*) descriptionEdit->completer()->model())->appendRow(row);
 					descr_list << expense->payee().toLower();
 				}
+				ADD_TAGS_COMPLETION(expense)
 			}
 			break;
 		}
@@ -673,12 +689,8 @@ void TransactionFilterWidget::transactionsReset() {
 			for(TransactionList<Income*>::const_iterator it = budget->incomes.constEnd(); it != budget->incomes.constBegin();) {
 				--it;
 				Income *income = *it;
-				if(!income->security() && !income->description().isEmpty() && !descr_list.contains(income->description(), Qt::CaseInsensitive)) {
-					QList<QStandardItem*> row;
-					row << new QStandardItem(income->description());
-					row << new QStandardItem(income->description().toLower());
-					((QStandardItemModel*) descriptionEdit->completer()->model())->appendRow(row);
-					descr_list << income->description().toLower();
+				if(!income->security()) {
+					ADD_DESCRIPTION_COMPLETION(income)
 				}
 				if(b_extra && !income->security() && !income->payer().isEmpty() && !descr_list.contains(income->payer(), Qt::CaseInsensitive)) {
 					QList<QStandardItem*> row;
@@ -687,6 +699,7 @@ void TransactionFilterWidget::transactionsReset() {
 					((QStandardItemModel*) descriptionEdit->completer()->model())->appendRow(row);
 					descr_list << income->payer().toLower();
 				}
+				ADD_TAGS_COMPLETION(income)
 			}
 			break;
 		}
@@ -694,25 +707,12 @@ void TransactionFilterWidget::transactionsReset() {
 			for(TransactionList<Transfer*>::const_iterator it = budget->transfers.constEnd(); it != budget->transfers.constBegin();) {
 				--it;
 				Transfer *transfer = *it;
-				if(!transfer->description().isEmpty() && !descr_list.contains(transfer->description(), Qt::CaseInsensitive)) {
-					QList<QStandardItem*> row;
-					row << new QStandardItem(transfer->description());
-					row << new QStandardItem(transfer->description().toLower());
-					((QStandardItemModel*) descriptionEdit->completer()->model())->appendRow(row);
-					descr_list << transfer->description().toLower();
-				}
+				ADD_DESCRIPTION_COMPLETION(transfer)
+				ADD_TAGS_COMPLETION(transfer)
 			}
 			break;
 		}
 		default: {}
-	}
-	if(transtype != TRANSACTION_TYPE_TRANSFER && !tagCombo) {
-		for(int i = 0; i < budget->tags.count(); i++) {
-			QList<QStandardItem*> row;
-			row << new QStandardItem(budget->tags[i]);
-			row << new QStandardItem(budget->tags[i].toLower());
-			((QStandardItemModel*) descriptionEdit->completer()->model())->appendRow(row);
-		}
 	}
 	((QStandardItemModel*) descriptionEdit->completer()->model())->sort(1);
 }

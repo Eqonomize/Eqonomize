@@ -3533,6 +3533,14 @@ What do you want to do with them?</source>
         <source>Couldn&apos;t create temporary file.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Initialize account and category as empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>If not activated properties from the most recent transaction will be used.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>EqonomizeCalendarWidget</name>
@@ -6136,6 +6144,14 @@ Date: %3</source>
     </message>
     <message>
         <source>Loan for %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No account selected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No category selected.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

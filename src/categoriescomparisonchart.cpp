@@ -277,7 +277,7 @@ void CategoriesComparisonChart::resetOptions() {
 	percentButton->blockSignals(false);
 	int period = settings.value("initialPeriod", -1).toInt();
 	bool from_enabled = settings.value("fromEnabled", true).toBool();
-	if(!from_enabled) periodSelected(ActionP_y);
+	if(!from_enabled) periodSelected(period % 2 == 0 ? ActionP_m : ActionP_y);
 	else if(period == 0 || (period == 4 && budget->isLastBudgetDay(QDate::currentDate()))) periodSelected(ActionP_cbm);
 	else if(period == 1 || (period == 5 && QDate::currentDate() == budget->lastBudgetDayOfYear(QDate::currentDate()))) periodSelected(ActionP_cby);
 	else if(period == 2) periodSelected(ActionP_m);

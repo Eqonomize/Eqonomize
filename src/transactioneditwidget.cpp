@@ -1565,87 +1565,34 @@ void TransactionEditWidget::transactionModified(Transaction *trans) {
 	transactionAdded(trans);
 }
 bool TransactionEditWidget::checkAccounts(bool do_error) {
-	switch(transtype) {
-		case TRANSACTION_TYPE_TRANSFER: {
-			if((fromCombo && !fromCombo->hasAccount()) || (toCombo && !toCombo->hasAccount())) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No suitable account available."));
-				return false;
+	if(fromCombo && !fromCombo->currentAccount() && (!downPaymentEdit || !is_zero(downPaymentEdit->value()))) {
+		if(do_error) {
+			QString error;
+			if(!fromCombo->hasAccount()) {
+				if(transtype == TRANSACTION_TYPE_INCOME || transtype == TRANSACTION_SUBTYPE_REINVESTED_DIVIDEND) error = tr("No income category available.");
+				else if(transtype == TRANSACTION_TYPE_SECURITY_BUY) error = tr("No suitable account or income category available.");
+				else error = tr("No suitable account available.");
+			} else {
+				if(transtype == TRANSACTION_TYPE_INCOME || transtype == TRANSACTION_SUBTYPE_REINVESTED_DIVIDEND) error = tr("No category selected.");
+				else error = tr("No account selected.");
 			}
-			if((fromCombo && !fromCombo->currentAccount()) || (toCombo && !toCombo->currentAccount())) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No account selected."));
-				return false;
-			}
-			break;
+			QMessageBox::critical(this, tr("Error"), error);
 		}
-		case TRANSACTION_TYPE_INCOME: {
-			if(fromCombo && !fromCombo->hasAccount()) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No income category available."));
-				return false;
+		return false;
+	}
+	if(toCombo && !toCombo->currentAccount()) {
+		if(do_error) {
+			QString error;
+			if(!toCombo->hasAccount()) {
+				if(transtype == TRANSACTION_TYPE_EXPENSE) error = tr("No expense category available.");
+				else error = tr("No suitable account available.");
+			} else {
+				if(transtype == TRANSACTION_TYPE_EXPENSE) error = tr("No category selected.");
+				else error = tr("No account selected.");
 			}
-			if(toCombo && !toCombo->hasAccount()) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No suitable account available."));
-				return false;
-			}
-			if(fromCombo && !fromCombo->currentAccount()) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No category selected."));
-				return false;
-			}
-			if(toCombo && !toCombo->currentIndex()) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No account selected."));
-				return false;
-			}
-			break;
+			QMessageBox::critical(this, tr("Error"), error);
 		}
-		case TRANSACTION_TYPE_SECURITY_BUY: {
-			if(fromCombo && !fromCombo->hasAccount()) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No suitable account or income category available."));
-				return false;
-			}
-			if(fromCombo && !fromCombo->currentAccount()) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No account selected."));
-				return false;
-			}
-			break;
-		}
-		case TRANSACTION_SUBTYPE_REINVESTED_DIVIDEND: {
-			if(fromCombo && !fromCombo->hasAccount()) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No income category available."));
-				return false;
-			}if(fromCombo && !fromCombo->currentAccount()) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No category selected."));
-				return false;
-			}
-			break;
-		}
-		case TRANSACTION_TYPE_SECURITY_SELL: {
-			if(toCombo && !toCombo->hasAccount()) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No suitable account available."));
-				return false;
-			}if(toCombo && !toCombo->currentAccount()) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No account selected."));
-				return false;
-			}
-			break;
-		}
-		default: {
-			if(toCombo && !toCombo->hasAccount()) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No expense category available."));
-				return false;
-			}
-			if(fromCombo && !fromCombo->hasAccount() && (!downPaymentEdit || !is_zero(downPaymentEdit->value()))) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No suitable account available."));
-				return false;
-			}
-			if(toCombo && !toCombo->currentAccount()) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No category selected."));
-				return false;
-			}
-			if(fromCombo && !fromCombo->currentAccount() && (!downPaymentEdit || !is_zero(downPaymentEdit->value()))) {
-				if(do_error) QMessageBox::critical(this, tr("Error"), tr("No account selected."));
-				return false;
-			}
-			break;
-		}
+		return false;
 	}
 	if(securityCombo && securityCombo->count() <= (b_create_accounts ? 2 : 0)) {
 		if(do_error) QMessageBox::critical(this, tr("Error"), tr("No security available.", "Financial security (e.g. stock, mutual fund)"));
