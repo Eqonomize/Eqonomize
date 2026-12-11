@@ -971,6 +971,7 @@ void OverTimeChart::saveConfig() {
 	QSettings settings;
 	settings.beginGroup("OverTimeChart");
 	settings.setValue("size", ((QDialog*) parent())->size());
+	settings.setValue("geometry", ((QDialog*) parent())->saveGeometry());
 	settings.setValue("yearlyEnabled", yearlyButton->isChecked());
 	settings.setValue("valueEnabled", valueButton->isChecked());
 	settings.setValue("dailyAverageEnabled", dailyButton->isChecked());

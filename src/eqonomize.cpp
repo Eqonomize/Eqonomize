@@ -2068,19 +2068,26 @@ SecurityTransactionsDialog::SecurityTransactionsDialog(Security *sec, Eqonomize 
 	connect(transactionsView->header(), SIGNAL(customContextMenuRequested(const QPoint&)), this, SLOT(popupHeaderMenu(const QPoint&)));
 
 	QSettings settings;
-	QSize dialog_size = settings.value("SecurityTransactionsList/size", QSize()).toSize();
+	if(settings.value("SecurityTransactionsList/geometry").isValid()) {
+		restoreGeometry(settings.value("SecurityTransactionsList/geometry").toByteArray());
+	} else {
+		QSize dialog_size = settings.value("SecurityTransactionsList/size", QSize()).toSize();
+		if(dialog_size.isValid()) {
+			resize(dialog_size);
+		}
+	}
 	transactionsView->header()->restoreState(settings.value("SecurityTransactionsList/listState", QByteArray()).toByteArray());
 	transactionsView->header()->setSectionsMovable(true);
-	if(dialog_size.isValid()) {
-		resize(dialog_size);
-	}
 
 	if(security) updateTransactions();
 
 }
 void SecurityTransactionsDialog::saveConfig(bool only_state) {
 	QSettings settings;
-	if(!only_state) settings.setValue("SecurityTransactionsList/size", size());
+	if(!only_state) {
+		settings.setValue("SecurityTransactionsList/size", size());
+		settings.setValue("SecurityTransactionsList/geometry", saveGeometry());
+	}
 	settings.setValue("SecurityTransactionsList/listState", transactionsView->header()->saveState());
 }
 void SecurityTransactionsDialog::updateColumnWidths(Budget *budg) {
@@ -7136,22 +7143,26 @@ void Eqonomize::showOverTimeReport() {
 	if(!otrDialog) {
 		otrDialog = new OverTimeReportDialog(budget, NULL);
 		QSettings settings;
-		QSize dialog_size = settings.value("OverTimeReport/size", QSize()).toSize();
-		if(!dialog_size.isValid()) {
+		if(settings.value("OverTimeReport/geometry").isValid()) {
+			otrDialog->restoreGeometry(settings.value("OverTimeReport/geometry").toByteArray());
+		} else {
+			QSize dialog_size = settings.value("OverTimeReport/size", QSize()).toSize();
+			if(!dialog_size.isValid()) {
 #if (QT_VERSION >= QT_VERSION_CHECK(5, 10, 0))
 #	if (QT_VERSION >= QT_VERSION_CHECK(5, 14, 0))
-			QScreen *scr = screen();
+				QScreen *scr = screen();
 #	else
-			QScreen *scr = QGuiApplication::screenAt(pos());
+				QScreen *scr = QGuiApplication::screenAt(pos());
 #	endif
-			if(!scr) scr = QGuiApplication::primaryScreen();
-			QRect rect = scr->availableGeometry();
+				if(!scr) scr = QGuiApplication::primaryScreen();
+				QRect rect = scr->availableGeometry();
 #else
-			QRect rect = QApplication::desktop()->availableGeometry(this);
+				QRect rect = QApplication::desktop()->availableGeometry(this);
 #endif
-			dialog_size = QSize(750, 650).boundedTo(rect.size());
+				dialog_size = QSize(750, 650).boundedTo(rect.size());
+			}
+			otrDialog->resize(dialog_size);
 		}
-		otrDialog->resize(dialog_size);
 		connect(this, SIGNAL(tagsModified()), ((OverTimeReportDialog*) otrDialog)->report, SLOT(updateTags()));
 		connect(this, SIGNAL(accountsModified()), ((OverTimeReportDialog*) otrDialog)->report, SLOT(updateAccounts()));
 		connect(this, SIGNAL(transactionsModified()), ((OverTimeReportDialog*) otrDialog)->report, SLOT(updateTransactions()));
@@ -7169,22 +7180,26 @@ void Eqonomize::showCategoriesComparisonReport() {
 	if(!ccrDialog) {
 		ccrDialog = new CategoriesComparisonReportDialog(b_extra, budget, NULL);
 		QSettings settings;
-		QSize dialog_size = settings.value("CategoriesComparisonReport/size", QSize()).toSize();
-		if(!dialog_size.isValid()) {
+		if(settings.value("CategoriesComparisonReport/geometry").isValid()) {
+			ccrDialog->restoreGeometry(settings.value("CategoriesComparisonReport/geometry").toByteArray());
+		} else {
+			QSize dialog_size = settings.value("CategoriesComparisonReport/size", QSize()).toSize();
+			if(!dialog_size.isValid()) {
 #if (QT_VERSION >= QT_VERSION_CHECK(5, 10, 0))
 #	if (QT_VERSION >= QT_VERSION_CHECK(5, 14, 0))
-			QScreen *scr = screen();
+				QScreen *scr = screen();
 #	else
-			QScreen *scr = QGuiApplication::screenAt(pos());
+				QScreen *scr = QGuiApplication::screenAt(pos());
 #	endif
-			if(!scr) scr = QGuiApplication::primaryScreen();
-			QRect rect = scr->availableGeometry();
+				if(!scr) scr = QGuiApplication::primaryScreen();
+				QRect rect = scr->availableGeometry();
 #else
-			QRect rect = QApplication::desktop()->availableGeometry(this);
+				QRect rect = QApplication::desktop()->availableGeometry(this);
 #endif
-			dialog_size = QSize(750, 670).boundedTo(rect.size());
+				dialog_size = QSize(750, 670).boundedTo(rect.size());
+			}
+			ccrDialog->resize(dialog_size);
 		}
-		ccrDialog->resize(dialog_size);
 		connect(this, SIGNAL(tagsModified()), ((CategoriesComparisonReportDialog*) ccrDialog)->report, SLOT(updateTags()));
 		connect(this, SIGNAL(accountsModified()), ((CategoriesComparisonReportDialog*) ccrDialog)->report, SLOT(updateAccounts()));
 		connect(this, SIGNAL(transactionsModified()), ((CategoriesComparisonReportDialog*) ccrDialog)->report, SLOT(updateTransactions()));
@@ -7202,22 +7217,26 @@ void Eqonomize::showOverTimeChart() {
 	if(!otcDialog) {
 		otcDialog = new OverTimeChartDialog(b_extra, budget, NULL);
 		QSettings settings;
-		QSize dialog_size = settings.value("OverTimeChart/size", QSize()).toSize();
-		if(!dialog_size.isValid()) {
+		if(settings.value("OverTimeChart/geometry").isValid()) {
+			otcDialog->restoreGeometry(settings.value("OverTimeChart/geometry").toByteArray());
+		} else {
+			QSize dialog_size = settings.value("OverTimeChart/size", QSize()).toSize();
+			if(!dialog_size.isValid()) {
 #if (QT_VERSION >= QT_VERSION_CHECK(5, 10, 0))
 #	if (QT_VERSION >= QT_VERSION_CHECK(5, 14, 0))
-			QScreen *scr = screen();
+				QScreen *scr = screen();
 #	else
-			QScreen *scr = QGuiApplication::screenAt(pos());
+				QScreen *scr = QGuiApplication::screenAt(pos());
 #	endif
-			if(!scr) scr = QGuiApplication::primaryScreen();
-			QRect rect = scr->availableGeometry();
+				if(!scr) scr = QGuiApplication::primaryScreen();
+				QRect rect = scr->availableGeometry();
 #else
-			QRect rect = QApplication::desktop()->availableGeometry(this);
+				QRect rect = QApplication::desktop()->availableGeometry(this);
 #endif
-			dialog_size = QSize(850, b_extra ? 750 : 730).boundedTo(rect.size());
+				dialog_size = QSize(850, b_extra ? 750 : 730).boundedTo(rect.size());
+			}
+			otcDialog->resize(dialog_size);
 		}
-		otcDialog->resize(dialog_size);
 		connect(this, SIGNAL(tagsModified()), ((OverTimeChartDialog*) otcDialog)->chart, SLOT(updateTags()));
 		connect(this, SIGNAL(accountsModified()), ((OverTimeChartDialog*) otcDialog)->chart, SLOT(updateAccounts()));
 		connect(this, SIGNAL(transactionsModified()), ((OverTimeChartDialog*) otcDialog)->chart, SLOT(updateTransactions()));
@@ -7236,22 +7255,26 @@ void Eqonomize::showCategoriesComparisonChart() {
 	if(!cccDialog) {
 		cccDialog = new CategoriesComparisonChartDialog(b_extra, budget, NULL);
 		QSettings settings;
-		QSize dialog_size = settings.value("CategoriesComparisonChart/size", QSize()).toSize();
-		if(!dialog_size.isValid()) {
+		if(settings.value("CategoriesComparisonChart/geometry").isValid()) {
+			cccDialog->restoreGeometry(settings.value("CategoriesComparisonChart/geometry").toByteArray());
+		} else {
+			QSize dialog_size = settings.value("CategoriesComparisonChart/size", QSize()).toSize();
+			if(!dialog_size.isValid()) {
 #if (QT_VERSION >= QT_VERSION_CHECK(5, 10, 0))
 #	if (QT_VERSION >= QT_VERSION_CHECK(5, 14, 0))
-			QScreen *scr = screen();
+				QScreen *scr = screen();
 #	else
-			QScreen *scr = QGuiApplication::screenAt(pos());
+				QScreen *scr = QGuiApplication::screenAt(pos());
 #	endif
-			if(!scr) scr = QGuiApplication::primaryScreen();
-			QRect rect = scr->availableGeometry();
+				if(!scr) scr = QGuiApplication::primaryScreen();
+				QRect rect = scr->availableGeometry();
 #else
-			QRect rect = QApplication::desktop()->availableGeometry(this);
+				QRect rect = QApplication::desktop()->availableGeometry(this);
 #endif
-			dialog_size = QSize(750, 720).boundedTo(rect.size());
+				dialog_size = QSize(750, 720).boundedTo(rect.size());
+			}
+			cccDialog->resize(dialog_size);
 		}
-		cccDialog->resize(dialog_size);
 		connect(this, SIGNAL(accountsModified()), ((CategoriesComparisonChartDialog*) cccDialog)->chart, SLOT(updateAccounts()));
 		connect(this, SIGNAL(transactionsModified()), ((CategoriesComparisonChartDialog*) cccDialog)->chart, SLOT(updateTransactions()));
 		connect(this, SIGNAL(timeToSaveConfig()), ((CategoriesComparisonChartDialog*) cccDialog)->chart, SLOT(saveConfig()));
@@ -8652,7 +8675,7 @@ void Eqonomize::onActivateRequested(const QStringList &arguments, const QString 
 void Eqonomize::saveOptions() {
 	QSettings settings;
 	settings.beginGroup("GeneralOptions");
-	settings.setValue("version", 155);
+	settings.setValue("version", 156);
 	settings.setValue("lastURL", current_url.url());
 	if(ActionSelectBackupFrequency->checkedAction() == ABFNever) {settings.setValue("backupFrequency", BACKUP_NEVER);}
 	else if(ActionSelectBackupFrequency->checkedAction() == ABFDaily) {settings.setValue("backupFrequency", BACKUP_DAILY);}
@@ -8662,6 +8685,7 @@ void Eqonomize::saveOptions() {
 	settings.setValue("useExchangeRateForTransactionDate", budget->defaultTransactionConversionRateDate() == TRANSACTION_CONVERSION_RATE_AT_DATE);
 	settings.setValue("firstRun", false);
 	settings.setValue("size", size());
+	settings.setValue("geometry", saveGeometry());
 	settings.setValue("windowState", saveState());
 	settings.setValue("expensesListState", expensesWidget->saveState());
 	settings.setValue("incomesListState", incomesWidget->saveState());
@@ -8725,8 +8749,12 @@ void Eqonomize::readOptions() {
 	settings.beginGroup("GeneralOptions");
 	first_run = settings.value("firstRun", true).toBool();
 	settings.setValue("firstRun", false);
-	QSize window_size = settings.value("size", QSize()).toSize();
-	if(window_size.isValid()) resize(window_size);
+	if(settings.value("geometry").isValid()) {
+		restoreGeometry(settings.value("geometry").toByteArray());
+	} else {
+		QSize window_size = settings.value("size", QSize()).toSize();
+		if(window_size.isValid()) resize(window_size);
+	}
 	restoreState(settings.value("windowState").toByteArray());
 	expensesWidget->restoreState(settings.value("expensesListState").toByteArray());
 	incomesWidget->restoreState(settings.value("incomesListState").toByteArray());

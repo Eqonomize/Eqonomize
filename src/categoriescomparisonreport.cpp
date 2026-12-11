@@ -515,6 +515,7 @@ void CategoriesComparisonReport::saveConfig() {
 	QSettings settings;
 	settings.beginGroup("CategoriesComparisonReport");
 	settings.setValue("size", ((QDialog*) parent())->size());
+	settings.setValue("geometry", ((QDialog*) parent())->saveGeometry());
 	settings.setValue("columns", tagsButton->isChecked() ? 3 : (yearsButton->isChecked() ? 2 : (monthsButton->isChecked() ? 1 : 0)));
 	settings.setValue("valueEnabled", valueButton->isChecked());
 	settings.setValue("dailyAverageEnabled", dailyButton->isChecked());

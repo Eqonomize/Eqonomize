@@ -1,6 +1,7 @@
 2026-12-11  Hanna Knutsson <hanna.knutsson@protonmail.com>
 
 	* Add application theme (Qt style) selection menu
+	* Save geometry instead of size of windows
 
 2026-11-29  Hanna Knutsson <hanna.knutsson@protonmail.com>
 

@@ -413,14 +413,18 @@ LedgerDialog::LedgerDialog(AssetsAccount *acc, Budget *budg, Eqonomize *parent, 
 	connect(searchPreviousButton, SIGNAL(clicked()), this, SLOT(searchPrevious()));
 
 	QSettings settings;
-	QSize dialog_size = settings.value("Ledger/size", QSize()).toSize();
 	if(settings.value("GeneralOptions/version", 0).toInt() >= 140) {
 		transactionsView->header()->restoreState(settings.value("Ledger/listState", QByteArray()).toByteArray());
 	}
 	transactionsView->header()->setSectionsMovable(true);
 	b_ascending = settings.value("Ledger/ascending", false).toBool();
-	if(dialog_size.isValid()) {
-		resize(dialog_size);
+	if(settings.value("Ledger/geometry").isValid()) {
+		restoreGeometry(settings.value("Ledger/geometry").toByteArray());
+	} else {
+		QSize dialog_size = settings.value("Ledger/size", QSize()).toSize();
+		if(dialog_size.isValid()) {
+			resize(dialog_size);
+		}
 	}
 
 	accountChanged();
@@ -842,9 +846,12 @@ void LedgerDialog::hideColumn(bool do_show) {
 
 void LedgerDialog::saveConfig(bool only_state) {
 	QSettings settings;
-	if(!only_state) settings.setValue("Ledger/size", size());
+	if(!only_state) {
+		settings.setValue("Ledger/size", size());
+		settings.setValue("Ledger/geometry", saveGeometry());
+		settings.setValue("Ledger/ascending", b_ascending);
+	}
 	settings.setValue("Ledger/listState", transactionsView->header()->saveState());
-	if(!only_state) settings.setValue("Ledger/ascending", b_ascending);
 }
 void LedgerDialog::updateColumnWidths() {
 	setColumnDateWidth(transactionsView, 1);

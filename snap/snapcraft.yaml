@@ -33,7 +33,7 @@ parts:
   eqonomize:
     source: https://github.com/Eqonomize/eqonomize/releases/download/v1.5.14/eqonomize-1.5.14.tar.gz
     source-type: tar
-    source-checksum: sha512/e3d7bf312523d695a09e84f36c4e78ab29a6c88bd01106a9054641a35881d18e6faf4e3167305c84389bfe36b1d6af98607bb4b80f3b5ca29de5b6b2633251ce
+    source-checksum: sha512/ce4f4247ae033d175b911335a2a3205d8bac3e8f43c55e8a7ced9c0c8b15b5093143c23a6805b099d3dbcca8ef6fcff29176b7dfdbe68e44e16a1346761fd7c9
     plugin: qmake
     qmake-parameters:
       - COMPILE_RESOURCES="yes"

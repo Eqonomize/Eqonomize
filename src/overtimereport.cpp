@@ -939,6 +939,7 @@ void OverTimeReport::saveConfig() {
 	QSettings settings;
 	settings.beginGroup("OverTimeReport");
 	settings.setValue("size", ((QDialog*) parent())->size());
+	settings.setValue("geometry", ((QDialog*) parent())->saveGeometry());
 	settings.setValue("columns", tagsButton->isChecked() ? 2 : (catsButton->isChecked() ? 1 : 0));
 	settings.setValue("valueEnabled", valueButton->isChecked());
 	settings.setValue("dailyAverageEnabled", dailyButton->isChecked());

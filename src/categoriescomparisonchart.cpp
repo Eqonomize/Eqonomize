@@ -342,6 +342,7 @@ void CategoriesComparisonChart::saveConfig() {
 	QSettings settings;
 	settings.beginGroup("CategoriesComparisonChart");
 	settings.setValue("size", ((QDialog*) parent())->size());
+	settings.setValue("geometry", ((QDialog*) parent())->saveGeometry());
 	settings.endGroup();
 }
 void CategoriesComparisonChart::toChanged(const QDate &date) {
