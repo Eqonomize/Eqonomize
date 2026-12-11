@@ -44,18 +44,16 @@
 #include "eqonomize.h"
 
 QTranslator translator, translator_qt, translator_qtbase;
+QString default_style;
 
 int main(int argc, char **argv) {
 
 	QApplication app(argc, argv);
-#if defined _WIN32 && (QT_VERSION >= QT_VERSION_CHECK(6, 5, 0))
-	app.setStyle("Fusion");
-#endif
+
 	app.setApplicationName("eqonomize");
 	app.setApplicationDisplayName("Eqonomize!");
 	app.setOrganizationName("Eqonomize");
 	app.setApplicationVersion(VERSION);
-	app.setStyleSheet("QComboBox {combobox-popup: 0}");
 
 #ifdef PACKAGE_PORTABLE
 	QSettings::setDefaultFormat(QSettings::IniFormat);
@@ -64,6 +62,24 @@ int main(int argc, char **argv) {
 
 	QSettings settings;
 	settings.beginGroup("GeneralOptions");
+
+#if	(QT_VERSION >= QT_VERSION_CHECK(6, 1, 0))
+#	if defined _WIN32 && (QT_VERSION >= QT_VERSION_CHECK(6, 5, 0))
+	default_style = "Fusion";
+#	else
+	default_style = app.style()->name();
+#	endif
+	QString sstyle = settings.value("style", QString()).toString();
+	if(!sstyle.isEmpty()) {
+		app.setStyle(sstyle);
+	}
+#	if defined _WIN32 && (QT_VERSION >= QT_VERSION_CHECK(6, 5, 0))
+	else {
+		app.setStyle("Fusion");
+	}
+#	endif
+#endif
+	app.setStyleSheet("QComboBox {combobox-popup: 0}");
 
 	QString sfont = settings.value("font").toString();
 	QFont font;

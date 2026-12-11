@@ -152,6 +152,7 @@ Eqonomize *mainwin;
 
 QString last_document_directory, last_associated_file_directory, last_picture_directory;
 QColor custom_expense_color, custom_income_color, custom_transfer_color;
+extern QString default_style;
 
 QColor createExpenseColor(QColor base_color) {
 	if(custom_expense_color.isValid()) return custom_expense_color;
@@ -3382,7 +3383,6 @@ void Eqonomize::selectFont() {
 	}
 }
 
-#if defined _WIN32 && (QT_VERSION >= QT_VERSION_CHECK(6, 5, 0))
 void Eqonomize::updateColors() {
 	expensesWidget->filterTransactions();
 	incomesWidget->filterTransactions();
@@ -3392,6 +3392,7 @@ void Eqonomize::updateColors() {
 	updateSecurities();
 	emit transactionsModified();
 }
+#if defined _WIN32 && (QT_VERSION >= QT_VERSION_CHECK(6, 5, 0))
 void Eqonomize::changeEvent(QEvent *e) {
 	if(e->type() == QEvent::PaletteChange || e->type() == QEvent::ApplicationPaletteChange) {
 		QTimer::singleShot(100, this, SLOT(updateColors()));
@@ -3401,13 +3402,7 @@ void Eqonomize::changeEvent(QEvent *e) {
 
 void Eqonomize::setDarkMode(bool b) {
 	updatePalette(b);
-	expensesWidget->filterTransactions();
-	incomesWidget->filterTransactions();
-	transfersWidget->filterTransactions();
-	filterAccounts();
-	updateScheduledTransactions();
-	updateSecurities();
-	emit transactionsModified();
+	updateColors();
 	QSettings settings;
 	settings.beginGroup("GeneralOptions");
 	settings.setValue("darkMode", b);
@@ -8240,15 +8235,37 @@ void Eqonomize::setupActions() {
 
 	settingsMenu->addSeparator();
 
-	NEW_ACTION_2(ActionSelectFont, tr("Reset Column Widths"), 0, this, SLOT(resetColumnWidths()), "reset_column_widths", settingsMenu);
-	ActionSelectFont->setIcon(LOAD_ICON_APP("view-refresh"));
+	NEW_ACTION_2(ActionResetColumnWidths, tr("Reset Column Widths"), 0, this, SLOT(resetColumnWidths()), "reset_column_widths", settingsMenu);
+	ActionResetColumnWidths->setIcon(LOAD_ICON_APP("view-refresh"));
 
 	settingsMenu->addSeparator();
 
 	NEW_ACTION_2(ActionSelectFont, tr("Select Font…"), 0, this, SLOT(selectFont()), "select_font", settingsMenu);
 	ActionSelectFont->setIcon(LOAD_ICON_APP("preferences-desktop-font"));
 
+#if	(QT_VERSION >= QT_VERSION_CHECK(6, 1, 0))
+	QMenu *styleMenu = settingsMenu->addMenu(LOAD_ICON_APP("preferences-desktop-theme"), tr("Theme"));
+	ActionSelectStyle = new QActionGroup(this);
+	ActionSelectStyle->setObjectName("select_style");
+	QString sstyle = settings.value("GeneralOptions/style", QString()).toString();
+	QAction *action_style;
+	NEW_RADIO_ACTION(action_style, tr("Default"), ActionSelectStyle);
+	action_style->setData(QString());
+	if(sstyle.isEmpty()) action_style->setChecked(true);
+	connect(action_style, SIGNAL(triggered()), this, SLOT(styleSelected()));
+	QStringList style_list = QStyleFactory::keys();
+	for(int i = 0; i < style_list.size(); i++) {
+		NEW_RADIO_ACTION(action_style, style_list.at(i), ActionSelectStyle);
+		action_style->setData(style_list.at(i));
+		if(sstyle == style_list.at(i)) action_style->setChecked(true);
+		connect(action_style, SIGNAL(triggered()), this, SLOT(styleSelected()));
+	}
+	styleMenu->addActions(ActionSelectStyle->actions());
+	styleMenu->addSeparator();
+	NEW_TOGGLE_ACTION(ActionDarkMode, tr("Dark Mode"), 0, this, SLOT(setDarkMode(bool)), "dark_mode", styleMenu);
+#else
 	NEW_TOGGLE_ACTION(ActionDarkMode, tr("Dark Mode"), 0, this, SLOT(setDarkMode(bool)), "dark_mode", settingsMenu);
+#endif
 
 #if !defined _WIN32 || (QT_VERSION < QT_VERSION_CHECK(6, 5, 0))
 	ActionDarkMode->setChecked(settings.value("GeneralOptions/darkMode", false).toBool());
@@ -8415,6 +8432,18 @@ void Eqonomize::languageSelected() {
 	settings.beginGroup("GeneralOptions");
 	settings.setValue("language", slang);
 	QMessageBox::information(this, tr("Restart required"), tr("Please restart the application for the language change to take effect."));
+}
+
+void Eqonomize::styleSelected() {
+	QAction *style_action = qobject_cast<QAction*>(sender());
+	QString sstyle = style_action->data().toString();
+	QSettings settings;
+	settings.beginGroup("GeneralOptions");
+	settings.setValue("style", sstyle);
+	if(sstyle.isEmpty()) sstyle = default_style;
+	qApp->setStyle(sstyle);
+	updatePalette(settings.value("darkMode", false).toBool());
+	updateColors();
 }
 
 void Eqonomize::showFilter() {

@@ -3757,7 +3757,7 @@ Value: %2</source>
 <context>
     <name>CategoriesComparisonChartDialog</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1784"/>
+        <location filename="../src/eqonomize.cpp" line="1785"/>
         <source>Chart</source>
         <translation>Grafikon</translation>
     </message>
@@ -4286,7 +4286,7 @@ Value: %2</source>
 <context>
     <name>CategoriesComparisonReportDialog</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1754"/>
+        <location filename="../src/eqonomize.cpp" line="1755"/>
         <source>Report</source>
         <translation>Jelentés</translation>
     </message>
@@ -4294,20 +4294,20 @@ Value: %2</source>
 <context>
     <name>ConfirmScheduleDialog</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1806"/>
+        <location filename="../src/eqonomize.cpp" line="1807"/>
         <source>The following transactions was scheduled to occur today or before today.
 Confirm that they have indeed occurred (or will occur today).</source>
         <translation>A következő tranzakciók teljesítése volt tervezve a mai napra vagy korábbra.
 Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1815"/>
-        <location filename="../src/eqonomize.cpp" line="1875"/>
+        <location filename="../src/eqonomize.cpp" line="1816"/>
+        <location filename="../src/eqonomize.cpp" line="1876"/>
         <source>Date</source>
         <translation>Dátum</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1816"/>
+        <location filename="../src/eqonomize.cpp" line="1817"/>
         <source>Type</source>
         <translation>Típus</translation>
     </message>
@@ -4325,38 +4325,38 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="obsolete">Leírás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1817"/>
+        <location filename="../src/eqonomize.cpp" line="1818"/>
         <source>Description</source>
         <comment>Transaction description property (transaction title/generic article name)</comment>
         <translation type="unfinished">Leírás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1818"/>
+        <location filename="../src/eqonomize.cpp" line="1819"/>
         <source>Amount</source>
         <translation>Mennyiség</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1831"/>
+        <location filename="../src/eqonomize.cpp" line="1832"/>
         <source>Edit…</source>
         <translation>Szerkesztés…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1833"/>
+        <location filename="../src/eqonomize.cpp" line="1834"/>
         <source>Postpone…</source>
         <translation>Halasztás…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1835"/>
+        <location filename="../src/eqonomize.cpp" line="1836"/>
         <source>Delete</source>
         <translation type="unfinished">Törlés</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1894"/>
+        <location filename="../src/eqonomize.cpp" line="1895"/>
         <source>Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1894"/>
+        <location filename="../src/eqonomize.cpp" line="1895"/>
         <source>Can only postpone to future dates.</source>
         <translation>Csak jövőbeli dátumra halasztható.</translation>
     </message>
@@ -4364,33 +4364,33 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
 <context>
     <name>ConfirmScheduleListViewItem</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="598"/>
+        <location filename="../src/eqonomize.cpp" line="599"/>
         <source>Transfer</source>
         <translation>Átutalás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="600"/>
+        <location filename="../src/eqonomize.cpp" line="601"/>
         <source>Dividend</source>
         <translation>Osztalék</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="601"/>
+        <location filename="../src/eqonomize.cpp" line="602"/>
         <source>Income</source>
         <translation>Bevétel</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="604"/>
+        <location filename="../src/eqonomize.cpp" line="605"/>
         <source>Expense</source>
         <translation>Kiadás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="605"/>
+        <location filename="../src/eqonomize.cpp" line="606"/>
         <source>Securities Purchase</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">Értékpapír vétel</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="606"/>
+        <location filename="../src/eqonomize.cpp" line="607"/>
         <source>Securities Sale</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">Értékpapír eladás</translation>
@@ -4404,7 +4404,7 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="vanished">Értékpapír eladás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="625"/>
+        <location filename="../src/eqonomize.cpp" line="626"/>
         <source>Debt Payment</source>
         <translation type="unfinished"></translation>
     </message>
@@ -5461,7 +5461,7 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="vanished">Árfolyamok</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1104"/>
+        <location filename="../src/eqonomize.cpp" line="1105"/>
         <source>Date</source>
         <translation>Dátum</translation>
     </message>
@@ -5475,45 +5475,45 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="obsolete">Árfolyamok</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1075"/>
-        <location filename="../src/eqonomize.cpp" line="1082"/>
+        <location filename="../src/eqonomize.cpp" line="1076"/>
+        <location filename="../src/eqonomize.cpp" line="1083"/>
         <source>Quotes</source>
         <comment>Financial quote</comment>
         <translation type="unfinished">Árfolyamok</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1105"/>
+        <location filename="../src/eqonomize.cpp" line="1106"/>
         <source>Price per Share</source>
         <comment>Financial Shares</comment>
         <translation type="unfinished">Részvényenkénti ár</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1125"/>
+        <location filename="../src/eqonomize.cpp" line="1126"/>
         <source>Add</source>
         <translation type="unfinished">Hozzáadás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1127"/>
+        <location filename="../src/eqonomize.cpp" line="1128"/>
         <source>Modify</source>
         <translation type="unfinished">Módosítás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1130"/>
+        <location filename="../src/eqonomize.cpp" line="1131"/>
         <source>Delete</source>
         <translation type="unfinished">Törlés</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1134"/>
+        <location filename="../src/eqonomize.cpp" line="1135"/>
         <source>Import…</source>
         <translation type="unfinished">Importálás…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1136"/>
+        <location filename="../src/eqonomize.cpp" line="1137"/>
         <source>Export…</source>
         <translation type="unfinished">Exportálás…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1171"/>
+        <location filename="../src/eqonomize.cpp" line="1172"/>
         <source>Quotes for %1</source>
         <comment>Financial quote</comment>
         <translation type="unfinished">%1 árfolyamai</translation>
@@ -5528,111 +5528,111 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="vanished">%1 árfolyamai</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1277"/>
-        <location filename="../src/eqonomize.cpp" line="1280"/>
-        <location filename="../src/eqonomize.cpp" line="1455"/>
-        <location filename="../src/eqonomize.cpp" line="1473"/>
-        <location filename="../src/eqonomize.cpp" line="1603"/>
-        <location filename="../src/eqonomize.cpp" line="1671"/>
-        <location filename="../src/eqonomize.cpp" line="1690"/>
-        <location filename="../src/eqonomize.cpp" line="1712"/>
+        <location filename="../src/eqonomize.cpp" line="1278"/>
+        <location filename="../src/eqonomize.cpp" line="1281"/>
+        <location filename="../src/eqonomize.cpp" line="1456"/>
+        <location filename="../src/eqonomize.cpp" line="1474"/>
+        <location filename="../src/eqonomize.cpp" line="1604"/>
+        <location filename="../src/eqonomize.cpp" line="1672"/>
+        <location filename="../src/eqonomize.cpp" line="1691"/>
+        <location filename="../src/eqonomize.cpp" line="1713"/>
         <source>Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1277"/>
+        <location filename="../src/eqonomize.cpp" line="1278"/>
         <source>Couldn&apos;t open %1 for reading.</source>
         <translation type="unfinished">%1 nem nyitható meg olvasásra.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1280"/>
+        <location filename="../src/eqonomize.cpp" line="1281"/>
         <source>Error reading %1.</source>
         <translation type="unfinished">Hiba %1 olvasása közben.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/eqonomize.cpp" line="1441"/>
+        <location filename="../src/eqonomize.cpp" line="1442"/>
         <source>Successfully imported %n quote(s).</source>
         <translation type="unfinished">
             <numerusform>%n árfolyamok sikeresen importálva.</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1443"/>
+        <location filename="../src/eqonomize.cpp" line="1444"/>
         <source>Unable to import any quotes.</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/eqonomize.cpp" line="1447"/>
+        <location filename="../src/eqonomize.cpp" line="1448"/>
         <source>Failed to import %n data row(s).</source>
         <translation type="unfinished">
             <numerusform>Nem lehetett importálni %n adatsort.</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1448"/>
+        <location filename="../src/eqonomize.cpp" line="1449"/>
         <source>Required columns missing.</source>
         <translation type="unfinished">A szükséges oszlopok hiányoznak.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1449"/>
+        <location filename="../src/eqonomize.cpp" line="1450"/>
         <source>Invalid value.</source>
         <translation type="unfinished">Érvénytelen érték.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1450"/>
-        <location filename="../src/eqonomize.cpp" line="1690"/>
-        <location filename="../src/eqonomize.cpp" line="1712"/>
+        <location filename="../src/eqonomize.cpp" line="1451"/>
+        <location filename="../src/eqonomize.cpp" line="1691"/>
+        <location filename="../src/eqonomize.cpp" line="1713"/>
         <source>Invalid date.</source>
         <translation>Érvénytelen dátum.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1452"/>
+        <location filename="../src/eqonomize.cpp" line="1453"/>
         <source>No data found.</source>
         <translation type="unfinished">Nem találtam adatot.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1457"/>
+        <location filename="../src/eqonomize.cpp" line="1458"/>
         <source>Information</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1473"/>
+        <location filename="../src/eqonomize.cpp" line="1474"/>
         <source>Unrecognized date format.</source>
         <translation type="unfinished">Ismeretlen dátumformátum.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1478"/>
+        <location filename="../src/eqonomize.cpp" line="1479"/>
         <source>Specify Format</source>
         <translation type="unfinished">Formátum meghatározása</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1483"/>
+        <location filename="../src/eqonomize.cpp" line="1484"/>
         <source>The format of dates and/or numbers in the CSV file is ambiguous. Please select the correct format.</source>
         <translation type="unfinished">A dátumok és/vagy a számok formátuma a CSV fájlban félreérthető. Kérlek, válaszd ki a helyes formátumot.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1488"/>
+        <location filename="../src/eqonomize.cpp" line="1489"/>
         <source>Date format:</source>
         <translation type="unfinished">Dátumformátum:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1531"/>
+        <location filename="../src/eqonomize.cpp" line="1532"/>
         <source>Value format:</source>
         <translation type="unfinished">Értékformátum:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1603"/>
+        <location filename="../src/eqonomize.cpp" line="1604"/>
         <source>Couldn&apos;t open file for writing.</source>
         <translation type="unfinished">Nem írható fájl.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1617"/>
-        <location filename="../src/eqonomize.cpp" line="1625"/>
+        <location filename="../src/eqonomize.cpp" line="1618"/>
+        <location filename="../src/eqonomize.cpp" line="1626"/>
         <source>Quotes: %1</source>
         <translation type="unfinished">Árfolyamai: %1</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1671"/>
+        <location filename="../src/eqonomize.cpp" line="1672"/>
         <source>Error while writing file; file was not saved.</source>
         <translation type="unfinished">Hiba írás közben; a fájl nincs elmentve.</translation>
     </message>
@@ -6000,12 +6000,12 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
 <context>
     <name>EditSecurityDialog</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2298"/>
+        <location filename="../src/eqonomize.cpp" line="2299"/>
         <source>Type:</source>
         <translation>Típus:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2301"/>
+        <location filename="../src/eqonomize.cpp" line="2302"/>
         <source>Mutual Fund</source>
         <translation>Befektetési alap</translation>
     </message>
@@ -6018,62 +6018,62 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="vanished">Részvény</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2302"/>
+        <location filename="../src/eqonomize.cpp" line="2303"/>
         <source>Stock</source>
         <comment>Financial stock</comment>
         <translation type="unfinished">Részvény</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2303"/>
+        <location filename="../src/eqonomize.cpp" line="2304"/>
         <source>Other</source>
         <translation>Egyéb</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2306"/>
+        <location filename="../src/eqonomize.cpp" line="2307"/>
         <source>Name:</source>
         <translation>Név:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2309"/>
+        <location filename="../src/eqonomize.cpp" line="2310"/>
         <source>Account:</source>
         <translation>Számla:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2313"/>
+        <location filename="../src/eqonomize.cpp" line="2314"/>
         <source>Decimals in shares:</source>
         <comment>Financial shares</comment>
         <translation type="unfinished">Törtek a részvényekben:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2319"/>
+        <location filename="../src/eqonomize.cpp" line="2320"/>
         <source>Initial shares:</source>
         <comment>Financial shares</comment>
         <translation type="unfinished">Kezdeti részvények:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2322"/>
+        <location filename="../src/eqonomize.cpp" line="2323"/>
         <source>Decimals in quotes:</source>
         <comment>Financial quote</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2328"/>
+        <location filename="../src/eqonomize.cpp" line="2329"/>
         <source>Initial quote:</source>
         <comment>Financial quote</comment>
         <translation type="unfinished">Kezdő árfolyam:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2341"/>
+        <location filename="../src/eqonomize.cpp" line="2342"/>
         <source>Security is closed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2368"/>
+        <location filename="../src/eqonomize.cpp" line="2369"/>
         <source>Empty name.</source>
         <translation type="unfinished">Üres név.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2381"/>
+        <location filename="../src/eqonomize.cpp" line="2382"/>
         <source>No suitable account available.</source>
         <translation type="unfinished">Nincs megfelelő számla.</translation>
     </message>
@@ -6103,18 +6103,18 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="vanished">Kezdő árfolyam:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2333"/>
+        <location filename="../src/eqonomize.cpp" line="2334"/>
         <source>Date:</source>
         <translation>Dátum:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2338"/>
+        <location filename="../src/eqonomize.cpp" line="2339"/>
         <source>Description:</source>
         <translation>Leírás:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2368"/>
-        <location filename="../src/eqonomize.cpp" line="2381"/>
+        <location filename="../src/eqonomize.cpp" line="2369"/>
+        <location filename="../src/eqonomize.cpp" line="2382"/>
         <source>Error</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6138,7 +6138,7 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="vanished">Áthelyezett részvények:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="936"/>
+        <location filename="../src/eqonomize.cpp" line="937"/>
         <source>All</source>
         <translation>Összes</translation>
     </message>
@@ -6151,31 +6151,31 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="vanished">Kapott részvények:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="900"/>
+        <location filename="../src/eqonomize.cpp" line="901"/>
         <source>Securities Exchange</source>
         <comment>Shares of one security directly exchanged for shares of another; Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">Értékpapír-forgalom</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="907"/>
+        <location filename="../src/eqonomize.cpp" line="908"/>
         <source>From security:</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">Forrás értékpapír:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="931"/>
+        <location filename="../src/eqonomize.cpp" line="932"/>
         <source>Shares moved:</source>
         <comment>Financial shares</comment>
         <translation type="unfinished">Áthelyezett részvények:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="942"/>
+        <location filename="../src/eqonomize.cpp" line="943"/>
         <source>To security:</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">Cél értékpapír:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="947"/>
+        <location filename="../src/eqonomize.cpp" line="948"/>
         <source>Shares received:</source>
         <comment>Financial shares</comment>
         <translation type="unfinished">Kapott részvények:</translation>
@@ -6185,20 +6185,20 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="vanished">Érték:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="951"/>
+        <location filename="../src/eqonomize.cpp" line="952"/>
         <source>Date:</source>
         <translation>Dátum:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1047"/>
-        <location filename="../src/eqonomize.cpp" line="1059"/>
-        <location filename="../src/eqonomize.cpp" line="1063"/>
-        <location filename="../src/eqonomize.cpp" line="1067"/>
+        <location filename="../src/eqonomize.cpp" line="1048"/>
+        <location filename="../src/eqonomize.cpp" line="1060"/>
+        <location filename="../src/eqonomize.cpp" line="1064"/>
+        <location filename="../src/eqonomize.cpp" line="1068"/>
         <source>Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1047"/>
+        <location filename="../src/eqonomize.cpp" line="1048"/>
         <source>No other security available for exchange in the account.</source>
         <comment>Shares of one security directly exchanged for shares of another; Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">Nincs más értékesíthető értékpapír a számlán.</translation>
@@ -6208,13 +6208,13 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="vanished">Nincs más értékesíthető értékpapír a számlán.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1059"/>
+        <location filename="../src/eqonomize.cpp" line="1060"/>
         <source>Selected to and from securities are the same.</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">A kiválasztott cél és forrás értékpapírok ugyanazok.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1067"/>
+        <location filename="../src/eqonomize.cpp" line="1068"/>
         <source>Zero shares not allowed.</source>
         <comment>Financial shares</comment>
         <translation type="unfinished">Nulla részvény nem megengedett.</translation>
@@ -6224,7 +6224,7 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="vanished">A kiválasztott cél és forrás értékpapírok ugyanazok.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1063"/>
+        <location filename="../src/eqonomize.cpp" line="1064"/>
         <source>Invalid date.</source>
         <translation>Érvénytelen dátum.</translation>
     </message>
@@ -6356,26 +6356,26 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
 <context>
     <name>Eqonomize</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2630"/>
+        <location filename="../src/eqonomize.cpp" line="2631"/>
         <source>Accounts &amp;&amp; Categories</source>
         <translation>Számlák és kategóriák</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2632"/>
-        <location filename="../src/eqonomize.cpp" line="2677"/>
-        <location filename="../src/eqonomize.cpp" line="7664"/>
+        <location filename="../src/eqonomize.cpp" line="2633"/>
+        <location filename="../src/eqonomize.cpp" line="2678"/>
+        <location filename="../src/eqonomize.cpp" line="7659"/>
         <source>Expenses</source>
         <translation>Kiadások</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2634"/>
-        <location filename="../src/eqonomize.cpp" line="2675"/>
-        <location filename="../src/eqonomize.cpp" line="7591"/>
+        <location filename="../src/eqonomize.cpp" line="2635"/>
+        <location filename="../src/eqonomize.cpp" line="2676"/>
+        <location filename="../src/eqonomize.cpp" line="7586"/>
         <source>Incomes</source>
         <translation>Bevételek</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2636"/>
+        <location filename="../src/eqonomize.cpp" line="2637"/>
         <source>Transfers</source>
         <translation>Átutalások</translation>
     </message>
@@ -6400,12 +6400,12 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="vanished">Értékpapírok</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2640"/>
+        <location filename="../src/eqonomize.cpp" line="2641"/>
         <source>Schedule</source>
         <translation>Ütemterv</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2653"/>
+        <location filename="../src/eqonomize.cpp" line="2654"/>
         <source>Account / Category</source>
         <translation>Számla / Kategória</translation>
     </message>
@@ -6427,117 +6427,117 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="obsolete">%2 maradt (terv: %1)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8000"/>
+        <location filename="../src/eqonomize.cpp" line="7995"/>
         <source>Accounts</source>
         <translation>Számlák</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2698"/>
-        <location filename="../src/eqonomize.cpp" line="7770"/>
+        <location filename="../src/eqonomize.cpp" line="2699"/>
+        <location filename="../src/eqonomize.cpp" line="7765"/>
         <source>Includes budgeted transactions</source>
         <translation>Költségvetési tranzakciókat tartalmaz</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2679"/>
-        <location filename="../src/eqonomize.cpp" line="2961"/>
-        <location filename="../src/eqonomize.cpp" line="5775"/>
-        <location filename="../src/eqonomize.cpp" line="5791"/>
-        <location filename="../src/eqonomize.cpp" line="7740"/>
-        <location filename="../src/eqonomize.cpp" line="8128"/>
-        <location filename="../src/eqonomize.cpp" line="9868"/>
+        <location filename="../src/eqonomize.cpp" line="2680"/>
+        <location filename="../src/eqonomize.cpp" line="2962"/>
+        <location filename="../src/eqonomize.cpp" line="5770"/>
+        <location filename="../src/eqonomize.cpp" line="5786"/>
+        <location filename="../src/eqonomize.cpp" line="7735"/>
+        <location filename="../src/eqonomize.cpp" line="8123"/>
+        <location filename="../src/eqonomize.cpp" line="9897"/>
         <source>Tags</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2706"/>
+        <location filename="../src/eqonomize.cpp" line="2707"/>
         <source>Period</source>
         <translation>Időszak</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2710"/>
-        <location filename="../src/eqonomize.cpp" line="2882"/>
-        <location filename="../src/eqonomize.cpp" line="2958"/>
+        <location filename="../src/eqonomize.cpp" line="2711"/>
+        <location filename="../src/eqonomize.cpp" line="2883"/>
+        <location filename="../src/eqonomize.cpp" line="2959"/>
         <source>From</source>
         <translation>Eredet</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2721"/>
-        <location filename="../src/eqonomize.cpp" line="2894"/>
-        <location filename="../src/eqonomize.cpp" line="2959"/>
+        <location filename="../src/eqonomize.cpp" line="2722"/>
+        <location filename="../src/eqonomize.cpp" line="2895"/>
+        <location filename="../src/eqonomize.cpp" line="2960"/>
         <source>To</source>
         <translation>Cél</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2738"/>
+        <location filename="../src/eqonomize.cpp" line="2739"/>
         <source>Select Period</source>
         <translation>Válassz időszakot</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2740"/>
-        <location filename="../src/eqonomize.cpp" line="8220"/>
+        <location filename="../src/eqonomize.cpp" line="2741"/>
+        <location filename="../src/eqonomize.cpp" line="8215"/>
         <source>Current Month</source>
         <translation>Aktuális hónap</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2741"/>
-        <location filename="../src/eqonomize.cpp" line="8221"/>
+        <location filename="../src/eqonomize.cpp" line="2742"/>
+        <location filename="../src/eqonomize.cpp" line="8216"/>
         <source>Current Year</source>
         <translation>Aktuális év</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2742"/>
-        <location filename="../src/eqonomize.cpp" line="8222"/>
+        <location filename="../src/eqonomize.cpp" line="2743"/>
+        <location filename="../src/eqonomize.cpp" line="8217"/>
         <source>Current Whole Month</source>
         <translation>Aktuális teljes hónap</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2743"/>
-        <location filename="../src/eqonomize.cpp" line="8223"/>
+        <location filename="../src/eqonomize.cpp" line="2744"/>
+        <location filename="../src/eqonomize.cpp" line="8218"/>
         <source>Current Whole Year</source>
         <translation>Aktuális teljes év</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2744"/>
+        <location filename="../src/eqonomize.cpp" line="2745"/>
         <source>Whole Past Month</source>
         <translation>Teljes múlt hónap</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2745"/>
+        <location filename="../src/eqonomize.cpp" line="2746"/>
         <source>Whole Past Year</source>
         <translation>Teljes múlt év</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2746"/>
+        <location filename="../src/eqonomize.cpp" line="2747"/>
         <source>Previous Month</source>
         <translation>Előző hónap</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2747"/>
+        <location filename="../src/eqonomize.cpp" line="2748"/>
         <source>Previous Year</source>
         <translation>Előző év</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2750"/>
+        <location filename="../src/eqonomize.cpp" line="2751"/>
         <source>Show partial budget</source>
         <translation>Mutasd a részleges költségvetést</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2755"/>
+        <location filename="../src/eqonomize.cpp" line="2756"/>
         <source>Edit Budget</source>
         <translation>Költségvetés szerkesztése</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2759"/>
+        <location filename="../src/eqonomize.cpp" line="2760"/>
         <source>Budget:</source>
         <translation>Költségvetés:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2769"/>
+        <location filename="../src/eqonomize.cpp" line="2770"/>
         <source>Month:</source>
         <translation>Hónap:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2777"/>
+        <location filename="../src/eqonomize.cpp" line="2778"/>
         <source>Result previous month:</source>
         <translation>Előző havi eredmény:</translation>
     </message>
@@ -6546,7 +6546,7 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="vanished">Új értékpapír…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2842"/>
+        <location filename="../src/eqonomize.cpp" line="2843"/>
         <source>New Transaction</source>
         <translation>Új tranzakció</translation>
     </message>
@@ -6555,16 +6555,16 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="vanished">Árfolyam beállítása…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2857"/>
-        <location filename="../src/eqonomize.cpp" line="7473"/>
-        <location filename="../src/eqonomize.cpp" line="7540"/>
-        <location filename="../src/eqonomize.cpp" line="7743"/>
+        <location filename="../src/eqonomize.cpp" line="2858"/>
+        <location filename="../src/eqonomize.cpp" line="7468"/>
+        <location filename="../src/eqonomize.cpp" line="7535"/>
+        <location filename="../src/eqonomize.cpp" line="7738"/>
         <source>Name</source>
         <translation>Név</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2858"/>
-        <location filename="../src/eqonomize.cpp" line="7780"/>
+        <location filename="../src/eqonomize.cpp" line="2859"/>
+        <location filename="../src/eqonomize.cpp" line="7775"/>
         <source>Value</source>
         <translation>Érték</translation>
     </message>
@@ -6577,55 +6577,55 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="vanished">Árfolyam</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2861"/>
+        <location filename="../src/eqonomize.cpp" line="2862"/>
         <source>Cost</source>
         <translation>Költség</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2862"/>
+        <location filename="../src/eqonomize.cpp" line="2863"/>
         <source>Profit</source>
         <translation>Nyereség</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2863"/>
+        <location filename="../src/eqonomize.cpp" line="2864"/>
         <source>Yearly Rate</source>
         <translation>Éves kamatláb</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2864"/>
-        <location filename="../src/eqonomize.cpp" line="2955"/>
+        <location filename="../src/eqonomize.cpp" line="2865"/>
+        <location filename="../src/eqonomize.cpp" line="2956"/>
         <source>Type</source>
         <translation>Típus</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2865"/>
+        <location filename="../src/eqonomize.cpp" line="2866"/>
         <source>Account</source>
         <translation>Számla</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2878"/>
+        <location filename="../src/eqonomize.cpp" line="2879"/>
         <source>Statistics Period</source>
         <translation>Statisztikai időszak</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2937"/>
+        <location filename="../src/eqonomize.cpp" line="2938"/>
         <source>New Schedule</source>
         <translation>Új ütemterv</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2940"/>
+        <location filename="../src/eqonomize.cpp" line="2941"/>
         <source>Edit</source>
         <translation>Szerkesztés</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2944"/>
-        <location filename="../src/eqonomize.cpp" line="5722"/>
-        <location filename="../src/eqonomize.cpp" line="8083"/>
+        <location filename="../src/eqonomize.cpp" line="2945"/>
+        <location filename="../src/eqonomize.cpp" line="5717"/>
+        <location filename="../src/eqonomize.cpp" line="8078"/>
         <source>Remove</source>
         <translation type="unfinished">Törlés</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2954"/>
+        <location filename="../src/eqonomize.cpp" line="2955"/>
         <source>Next Occurrence</source>
         <translation>Következő esemény</translation>
     </message>
@@ -6639,571 +6639,576 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="obsolete">Leírás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2957"/>
+        <location filename="../src/eqonomize.cpp" line="2958"/>
         <source>Amount</source>
         <translation>Mennyiség</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2960"/>
+        <location filename="../src/eqonomize.cpp" line="2961"/>
         <source>Payee/Payer</source>
         <translation type="unfinished">Kedvezményezett/kifizető</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2962"/>
+        <location filename="../src/eqonomize.cpp" line="2963"/>
         <source>Comments</source>
         <translation>Megjegyzések</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3223"/>
+        <location filename="../src/eqonomize.cpp" line="3224"/>
         <source>Set Schedule Confirmation Time</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3226"/>
+        <location filename="../src/eqonomize.cpp" line="3227"/>
         <source>Schedule confirmation time:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3247"/>
+        <location filename="../src/eqonomize.cpp" line="3248"/>
         <source>Set Budget Period</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3250"/>
+        <location filename="../src/eqonomize.cpp" line="3251"/>
         <source>First day in budget month:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3257"/>
-        <location filename="../src/eqonomize.cpp" line="3299"/>
+        <location filename="../src/eqonomize.cpp" line="3258"/>
+        <location filename="../src/eqonomize.cpp" line="3300"/>
         <source>1st</source>
         <translation>1.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3258"/>
-        <location filename="../src/eqonomize.cpp" line="3300"/>
+        <location filename="../src/eqonomize.cpp" line="3259"/>
+        <location filename="../src/eqonomize.cpp" line="3301"/>
         <source>2nd</source>
         <translation>2.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3259"/>
-        <location filename="../src/eqonomize.cpp" line="3301"/>
+        <location filename="../src/eqonomize.cpp" line="3260"/>
+        <location filename="../src/eqonomize.cpp" line="3302"/>
         <source>3rd</source>
         <translation>3.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3260"/>
-        <location filename="../src/eqonomize.cpp" line="3302"/>
+        <location filename="../src/eqonomize.cpp" line="3261"/>
+        <location filename="../src/eqonomize.cpp" line="3303"/>
         <source>4th</source>
         <translation>4.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3261"/>
+        <location filename="../src/eqonomize.cpp" line="3262"/>
         <source>5th</source>
         <translation>5.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3262"/>
+        <location filename="../src/eqonomize.cpp" line="3263"/>
         <source>6th</source>
         <translation>6.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3263"/>
+        <location filename="../src/eqonomize.cpp" line="3264"/>
         <source>7th</source>
         <translation>7.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3264"/>
+        <location filename="../src/eqonomize.cpp" line="3265"/>
         <source>8th</source>
         <translation>8.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3265"/>
+        <location filename="../src/eqonomize.cpp" line="3266"/>
         <source>9th</source>
         <translation>9.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3266"/>
+        <location filename="../src/eqonomize.cpp" line="3267"/>
         <source>10th</source>
         <translation>10.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3267"/>
+        <location filename="../src/eqonomize.cpp" line="3268"/>
         <source>11th</source>
         <translation>11.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3268"/>
+        <location filename="../src/eqonomize.cpp" line="3269"/>
         <source>12th</source>
         <translation>12.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3269"/>
+        <location filename="../src/eqonomize.cpp" line="3270"/>
         <source>13th</source>
         <translation>13.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3270"/>
+        <location filename="../src/eqonomize.cpp" line="3271"/>
         <source>14th</source>
         <translation>14.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3271"/>
+        <location filename="../src/eqonomize.cpp" line="3272"/>
         <source>15th</source>
         <translation>15.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3272"/>
+        <location filename="../src/eqonomize.cpp" line="3273"/>
         <source>16th</source>
         <translation>16.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3273"/>
+        <location filename="../src/eqonomize.cpp" line="3274"/>
         <source>17th</source>
         <translation>17.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3274"/>
+        <location filename="../src/eqonomize.cpp" line="3275"/>
         <source>18th</source>
         <translation>18.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3275"/>
+        <location filename="../src/eqonomize.cpp" line="3276"/>
         <source>19th</source>
         <translation>19.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3276"/>
+        <location filename="../src/eqonomize.cpp" line="3277"/>
         <source>20th</source>
         <translation>20.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3277"/>
+        <location filename="../src/eqonomize.cpp" line="3278"/>
         <source>21st</source>
         <translation>21.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3278"/>
+        <location filename="../src/eqonomize.cpp" line="3279"/>
         <source>22nd</source>
         <translation>22.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3279"/>
+        <location filename="../src/eqonomize.cpp" line="3280"/>
         <source>23rd</source>
         <translation>23.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3280"/>
+        <location filename="../src/eqonomize.cpp" line="3281"/>
         <source>24th</source>
         <translation>24.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3281"/>
+        <location filename="../src/eqonomize.cpp" line="3282"/>
         <source>25th</source>
         <translation>25.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3282"/>
+        <location filename="../src/eqonomize.cpp" line="3283"/>
         <source>26th</source>
         <translation>26.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3283"/>
+        <location filename="../src/eqonomize.cpp" line="3284"/>
         <source>27th</source>
         <translation>27.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3284"/>
+        <location filename="../src/eqonomize.cpp" line="3285"/>
         <source>28th</source>
         <translation>28.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3285"/>
-        <location filename="../src/eqonomize.cpp" line="3303"/>
+        <location filename="../src/eqonomize.cpp" line="3286"/>
+        <location filename="../src/eqonomize.cpp" line="3304"/>
         <source>Last</source>
         <translation>Utolsó</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3286"/>
-        <location filename="../src/eqonomize.cpp" line="3304"/>
+        <location filename="../src/eqonomize.cpp" line="3287"/>
+        <location filename="../src/eqonomize.cpp" line="3305"/>
         <source>2nd Last</source>
         <translation>Utolsó előtti</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3287"/>
-        <location filename="../src/eqonomize.cpp" line="3305"/>
+        <location filename="../src/eqonomize.cpp" line="3288"/>
+        <location filename="../src/eqonomize.cpp" line="3306"/>
         <source>3rd Last</source>
         <translation>Hátulról 3.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3288"/>
+        <location filename="../src/eqonomize.cpp" line="3289"/>
         <source>4th Last</source>
         <translation>Hátulról 4.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3289"/>
+        <location filename="../src/eqonomize.cpp" line="3290"/>
         <source>5th Last</source>
         <translation>Hátulról 5.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3923"/>
+        <location filename="../src/eqonomize.cpp" line="3918"/>
         <source>Reopen Security</source>
         <comment>Mark security as not closed</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3926"/>
-        <location filename="../src/eqonomize.cpp" line="8157"/>
+        <location filename="../src/eqonomize.cpp" line="3921"/>
+        <location filename="../src/eqonomize.cpp" line="8152"/>
         <source>Close Security</source>
         <comment>Mark security as closed</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="4523"/>
+        <location filename="../src/eqonomize.cpp" line="4518"/>
         <source>Timestamp</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="5437"/>
-        <location filename="../src/eqonomize.cpp" line="5444"/>
-        <location filename="../src/eqonomize.cpp" line="5468"/>
-        <location filename="../src/eqonomize.cpp" line="8132"/>
+        <location filename="../src/eqonomize.cpp" line="5432"/>
+        <location filename="../src/eqonomize.cpp" line="5439"/>
+        <location filename="../src/eqonomize.cpp" line="5463"/>
+        <location filename="../src/eqonomize.cpp" line="8127"/>
         <source>Links</source>
         <translation type="unfinished">Linkek</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="5462"/>
-        <location filename="../src/eqonomize.cpp" line="5699"/>
+        <location filename="../src/eqonomize.cpp" line="5457"/>
+        <location filename="../src/eqonomize.cpp" line="5694"/>
         <source>Remove Link</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="5491"/>
+        <location filename="../src/eqonomize.cpp" line="5486"/>
         <source>Link to &quot;%1&quot;</source>
         <extracomment>create link to transaction (link used as verb)</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="5703"/>
+        <location filename="../src/eqonomize.cpp" line="5698"/>
         <source>All</source>
         <translation type="unfinished">Összes</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="5829"/>
-        <location filename="../src/eqonomize.cpp" line="8085"/>
+        <location filename="../src/eqonomize.cpp" line="5824"/>
+        <location filename="../src/eqonomize.cpp" line="8080"/>
         <source>Group Accounts</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6375"/>
+        <location filename="../src/eqonomize.cpp" line="6370"/>
         <source>Import Options</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6378"/>
+        <location filename="../src/eqonomize.cpp" line="6373"/>
         <source>Ignore duplicate transactions</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6380"/>
+        <location filename="../src/eqonomize.cpp" line="6375"/>
         <source>Rename duplicate accounts</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6382"/>
+        <location filename="../src/eqonomize.cpp" line="6377"/>
         <source>Rename duplicate categories</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6384"/>
+        <location filename="../src/eqonomize.cpp" line="6379"/>
         <source>Rename duplicate securities</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6460"/>
+        <location filename="../src/eqonomize.cpp" line="6455"/>
         <source>Synchronization Settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6463"/>
+        <location filename="../src/eqonomize.cpp" line="6458"/>
         <source>Web address:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6467"/>
+        <location filename="../src/eqonomize.cpp" line="6462"/>
         <source>Download command:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6514"/>
+        <location filename="../src/eqonomize.cpp" line="6509"/>
         <source>Couldn&apos;t create temporary file.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8086"/>
+        <location filename="../src/eqonomize.cpp" line="8081"/>
         <source>Group by Type</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8088"/>
+        <location filename="../src/eqonomize.cpp" line="8083"/>
         <source>Group by Bank</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8090"/>
+        <location filename="../src/eqonomize.cpp" line="8085"/>
         <source>Group by Currency</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8110"/>
+        <location filename="../src/eqonomize.cpp" line="8105"/>
         <source>Duplicate Transaction…</source>
         <comment>duplicate as verb</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8121"/>
+        <location filename="../src/eqonomize.cpp" line="8116"/>
         <source>Convert to Transfer…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8134"/>
+        <location filename="../src/eqonomize.cpp" line="8129"/>
         <source>Create Link</source>
         <extracomment>create link to or between transaction(s)</extracomment>
         <translation type="unfinished">Link létrehozása</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8204"/>
+        <location filename="../src/eqonomize.cpp" line="8199"/>
         <source>Initialize account and category as empty</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8209"/>
+        <location filename="../src/eqonomize.cpp" line="8204"/>
         <source>If not activated properties from the most recent transaction will be used.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8243"/>
+        <location filename="../src/eqonomize.cpp" line="8238"/>
         <source>Reset Column Widths</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8327"/>
+        <location filename="../src/eqonomize.cpp" line="8247"/>
+        <source>Theme</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/eqonomize.cpp" line="8344"/>
         <source>New Tag…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8328"/>
+        <location filename="../src/eqonomize.cpp" line="8345"/>
         <source>Rename Tag…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8329"/>
+        <location filename="../src/eqonomize.cpp" line="8346"/>
         <source>Remove Tag</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9294"/>
+        <location filename="../src/eqonomize.cpp" line="9323"/>
         <source>Rename Account Group</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9294"/>
+        <location filename="../src/eqonomize.cpp" line="9323"/>
         <source>Name:</source>
         <translation type="unfinished">Név:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9351"/>
+        <location filename="../src/eqonomize.cpp" line="9380"/>
         <source>Close securities?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9351"/>
+        <location filename="../src/eqonomize.cpp" line="9380"/>
         <source>Reopen securities?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9351"/>
+        <location filename="../src/eqonomize.cpp" line="9380"/>
         <source>Do you wish to close associated securities?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9351"/>
+        <location filename="../src/eqonomize.cpp" line="9380"/>
         <source>Do you wish to reopen associated securities?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9621"/>
+        <location filename="../src/eqonomize.cpp" line="9650"/>
         <source>The entered name is used by another income category.</source>
         <translation type="unfinished">A megadott név másik bevételi kategóriáé.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9887"/>
+        <location filename="../src/eqonomize.cpp" line="9916"/>
         <source>New Tag</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9887"/>
-        <location filename="../src/eqonomize.cpp" line="9965"/>
+        <location filename="../src/eqonomize.cpp" line="9916"/>
+        <location filename="../src/eqonomize.cpp" line="9994"/>
         <source>Tag name:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9927"/>
+        <location filename="../src/eqonomize.cpp" line="9956"/>
         <source>Remove tag?</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/eqonomize.cpp" line="9927"/>
+        <location filename="../src/eqonomize.cpp" line="9956"/>
         <source>Do you wish to remove the tag &quot;%1&quot; from %n transaction(s)?</source>
         <translation type="unfinished">
             <numerusform></numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9965"/>
+        <location filename="../src/eqonomize.cpp" line="9994"/>
         <source>Rename Tag</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6465"/>
-        <location filename="../src/eqonomize.cpp" line="6469"/>
+        <location filename="../src/eqonomize.cpp" line="6460"/>
+        <location filename="../src/eqonomize.cpp" line="6464"/>
         <source>optional</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="5013"/>
+        <location filename="../src/eqonomize.cpp" line="5008"/>
         <source>Right align</source>
         <translation type="unfinished">Jobbra igazítás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6471"/>
+        <location filename="../src/eqonomize.cpp" line="6466"/>
         <source>Upload command:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6473"/>
+        <location filename="../src/eqonomize.cpp" line="6468"/>
         <source>mandatory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6476"/>
+        <location filename="../src/eqonomize.cpp" line="6471"/>
         <source>Automatic synchronization</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6484"/>
+        <location filename="../src/eqonomize.cpp" line="6479"/>
         <source>Upload</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6525"/>
+        <location filename="../src/eqonomize.cpp" line="6520"/>
         <source>Uploading…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6514"/>
-        <location filename="../src/eqonomize.cpp" line="6536"/>
+        <location filename="../src/eqonomize.cpp" line="6509"/>
+        <location filename="../src/eqonomize.cpp" line="6531"/>
         <source>Error uploading file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6536"/>
+        <location filename="../src/eqonomize.cpp" line="6531"/>
         <source>Error uploading %1: %2.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6568"/>
+        <location filename="../src/eqonomize.cpp" line="6563"/>
         <source>Synchronizing…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6579"/>
-        <location filename="../src/eqonomize.cpp" line="6588"/>
+        <location filename="../src/eqonomize.cpp" line="6574"/>
+        <location filename="../src/eqonomize.cpp" line="6583"/>
         <source>Error synchronizing file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6579"/>
-        <location filename="../src/eqonomize.cpp" line="6588"/>
+        <location filename="../src/eqonomize.cpp" line="6574"/>
+        <location filename="../src/eqonomize.cpp" line="6583"/>
         <source>Error synchronizing %1: %2.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6580"/>
+        <location filename="../src/eqonomize.cpp" line="6575"/>
         <source>Synchronization error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6609"/>
+        <location filename="../src/eqonomize.cpp" line="6604"/>
         <source>Synchronize file?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6609"/>
+        <location filename="../src/eqonomize.cpp" line="6604"/>
         <source>The file has been modified by a different user or program. Do you wish to merge changes?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6808"/>
+        <location filename="../src/eqonomize.cpp" line="6803"/>
         <source>New version available</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6808"/>
+        <location filename="../src/eqonomize.cpp" line="6803"/>
         <source>A new version of %1 is available.&lt;br&gt;&lt;br&gt;You can get version %2 at %3.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6525"/>
-        <location filename="../src/eqonomize.cpp" line="6568"/>
-        <location filename="../src/eqonomize.cpp" line="6866"/>
+        <location filename="../src/eqonomize.cpp" line="6520"/>
+        <location filename="../src/eqonomize.cpp" line="6563"/>
+        <location filename="../src/eqonomize.cpp" line="6861"/>
         <source>Abort</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3321"/>
+        <location filename="../src/eqonomize.cpp" line="3322"/>
         <source>First month in budget year:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6475"/>
+        <location filename="../src/eqonomize.cpp" line="6470"/>
         <source>%f = local file (temporary), %u = url</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6884"/>
-        <location filename="../src/eqonomize.cpp" line="6941"/>
+        <location filename="../src/eqonomize.cpp" line="6879"/>
+        <location filename="../src/eqonomize.cpp" line="6936"/>
         <source>Failed to download exchange rates from %1: %2.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6890"/>
-        <location filename="../src/eqonomize.cpp" line="6942"/>
+        <location filename="../src/eqonomize.cpp" line="6885"/>
+        <location filename="../src/eqonomize.cpp" line="6937"/>
         <source>Error reading data from %1: %2.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7009"/>
+        <location filename="../src/eqonomize.cpp" line="7004"/>
         <source>Unrecognized Currency</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7014"/>
+        <location filename="../src/eqonomize.cpp" line="7009"/>
         <source>No exchange rate is available for the default currency (%1). If you wish to use multiple currencies you should set the exchange rate manually.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7038"/>
+        <location filename="../src/eqonomize.cpp" line="7033"/>
         <source>Set Main Currency</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7043"/>
+        <location filename="../src/eqonomize.cpp" line="7038"/>
         <source>Currency:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7063"/>
+        <location filename="../src/eqonomize.cpp" line="7058"/>
         <source>Replace all occurrences of the former main currency</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7212,120 +7217,121 @@ Erősítsd meg, hogy ezek valóban teljesültek (vagy teljesülnek a mai napon).
         <translation type="obsolete">Folyószámla</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8041"/>
+        <location filename="../src/eqonomize.cpp" line="8036"/>
         <source>S&amp;ynchronize</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8048"/>
+        <location filename="../src/eqonomize.cpp" line="8043"/>
         <source>Import %1 File…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8079"/>
+        <location filename="../src/eqonomize.cpp" line="8074"/>
         <source>Reconcile Account…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8080"/>
+        <location filename="../src/eqonomize.cpp" line="8075"/>
         <source>Adjust balance…</source>
         <comment>Referring to account balance</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8082"/>
-        <location filename="../src/eqonomize.cpp" line="9844"/>
-        <location filename="../src/eqonomize.cpp" line="11538"/>
+        <location filename="../src/eqonomize.cpp" line="8077"/>
+        <location filename="../src/eqonomize.cpp" line="9873"/>
+        <location filename="../src/eqonomize.cpp" line="11567"/>
         <source>Close Account</source>
         <comment>Mark account as closed</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8152"/>
+        <location filename="../src/eqonomize.cpp" line="8147"/>
         <source>New Expense Paid with Loan…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8195"/>
+        <location filename="../src/eqonomize.cpp" line="8190"/>
         <source>Show payee and quantity</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8200"/>
+        <location filename="../src/eqonomize.cpp" line="8195"/>
         <source>Show quantity and payer/payee properties for incomes and expenses.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8213"/>
+        <location filename="../src/eqonomize.cpp" line="8208"/>
         <source>Set Schedule Confirmation Time…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8248"/>
+        <location filename="../src/eqonomize.cpp" line="8243"/>
         <source>Select Font…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8264"/>
+        <location filename="../src/eqonomize.cpp" line="8281"/>
         <source>Language</source>
         <translation type="unfinished">Nyelv</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8268"/>
+        <location filename="../src/eqonomize.cpp" line="8252"/>
+        <location filename="../src/eqonomize.cpp" line="8285"/>
         <source>Default</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8417"/>
+        <location filename="../src/eqonomize.cpp" line="8434"/>
         <source>Restart required</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9230"/>
+        <location filename="../src/eqonomize.cpp" line="9259"/>
         <source>Only use this when unable to find the cause of the incorrect recorded account balance.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9841"/>
-        <location filename="../src/eqonomize.cpp" line="11534"/>
+        <location filename="../src/eqonomize.cpp" line="9870"/>
+        <location filename="../src/eqonomize.cpp" line="11563"/>
         <source>Reopen Account</source>
         <comment>Mark account as not closed</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8150"/>
+        <location filename="../src/eqonomize.cpp" line="8145"/>
         <source>New Debt Payment…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8151"/>
+        <location filename="../src/eqonomize.cpp" line="8146"/>
         <source>New Unpaid Interest…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8189"/>
+        <location filename="../src/eqonomize.cpp" line="8184"/>
         <source>Use Exchange Rate for Transaction Date</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8194"/>
+        <location filename="../src/eqonomize.cpp" line="8189"/>
         <source>Use the exchange rate nearest the transaction date, instead of the latest available rate, when converting the value of transactions.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8510"/>
+        <location filename="../src/eqonomize.cpp" line="8539"/>
         <source>%1 exited unexpectedly before the file was saved and data was lost.
 Do you want to load the last auto-saved version of the file?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6731"/>
-        <location filename="../src/eqonomize.cpp" line="8788"/>
+        <location filename="../src/eqonomize.cpp" line="6726"/>
+        <location filename="../src/eqonomize.cpp" line="8817"/>
         <source>Eqonomize! Accounting File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9209"/>
+        <location filename="../src/eqonomize.cpp" line="9238"/>
         <source>Adjust Account Balance</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7338,17 +7344,17 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="vanished">Értékpapír szerkesztése</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3716"/>
+        <location filename="../src/eqonomize.cpp" line="3711"/>
         <source>Total value:</source>
         <translation>Összes érték:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3716"/>
+        <location filename="../src/eqonomize.cpp" line="3711"/>
         <source>Cost:</source>
         <translation>Költség:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3716"/>
+        <location filename="../src/eqonomize.cpp" line="3711"/>
         <source>Profit:</source>
         <translation>Nyereség:</translation>
     </message>
@@ -7361,39 +7367,39 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="vanished">Valóban törölni akarod a &quot;%1&quot; értékpapírt és minden kapcsolódó tranzakciót?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3878"/>
-        <location filename="../src/eqonomize.cpp" line="3880"/>
-        <location filename="../src/eqonomize.cpp" line="5976"/>
-        <location filename="../src/eqonomize.cpp" line="6006"/>
-        <location filename="../src/eqonomize.cpp" line="6099"/>
-        <location filename="../src/eqonomize.cpp" line="6130"/>
-        <location filename="../src/eqonomize.cpp" line="6409"/>
-        <location filename="../src/eqonomize.cpp" line="6618"/>
-        <location filename="../src/eqonomize.cpp" line="6884"/>
-        <location filename="../src/eqonomize.cpp" line="6890"/>
-        <location filename="../src/eqonomize.cpp" line="6941"/>
-        <location filename="../src/eqonomize.cpp" line="6942"/>
-        <location filename="../src/eqonomize.cpp" line="6951"/>
-        <location filename="../src/eqonomize.cpp" line="7032"/>
+        <location filename="../src/eqonomize.cpp" line="3873"/>
+        <location filename="../src/eqonomize.cpp" line="3875"/>
+        <location filename="../src/eqonomize.cpp" line="5971"/>
+        <location filename="../src/eqonomize.cpp" line="6001"/>
+        <location filename="../src/eqonomize.cpp" line="6094"/>
+        <location filename="../src/eqonomize.cpp" line="6125"/>
+        <location filename="../src/eqonomize.cpp" line="6404"/>
+        <location filename="../src/eqonomize.cpp" line="6613"/>
+        <location filename="../src/eqonomize.cpp" line="6879"/>
+        <location filename="../src/eqonomize.cpp" line="6885"/>
+        <location filename="../src/eqonomize.cpp" line="6936"/>
+        <location filename="../src/eqonomize.cpp" line="6937"/>
+        <location filename="../src/eqonomize.cpp" line="6946"/>
+        <location filename="../src/eqonomize.cpp" line="7027"/>
+        <location filename="../src/eqonomize.cpp" line="7811"/>
         <location filename="../src/eqonomize.cpp" line="7816"/>
         <location filename="../src/eqonomize.cpp" line="7821"/>
         <location filename="../src/eqonomize.cpp" line="7826"/>
         <location filename="../src/eqonomize.cpp" line="7831"/>
-        <location filename="../src/eqonomize.cpp" line="7836"/>
+        <location filename="../src/eqonomize.cpp" line="7843"/>
         <location filename="../src/eqonomize.cpp" line="7848"/>
         <location filename="../src/eqonomize.cpp" line="7853"/>
         <location filename="../src/eqonomize.cpp" line="7858"/>
         <location filename="../src/eqonomize.cpp" line="7863"/>
-        <location filename="../src/eqonomize.cpp" line="7868"/>
+        <location filename="../src/eqonomize.cpp" line="7900"/>
         <location filename="../src/eqonomize.cpp" line="7905"/>
         <location filename="../src/eqonomize.cpp" line="7910"/>
         <location filename="../src/eqonomize.cpp" line="7915"/>
         <location filename="../src/eqonomize.cpp" line="7920"/>
-        <location filename="../src/eqonomize.cpp" line="7925"/>
-        <location filename="../src/eqonomize.cpp" line="7952"/>
-        <location filename="../src/eqonomize.cpp" line="7959"/>
-        <location filename="../src/eqonomize.cpp" line="8521"/>
-        <location filename="../src/eqonomize.cpp" line="9621"/>
+        <location filename="../src/eqonomize.cpp" line="7947"/>
+        <location filename="../src/eqonomize.cpp" line="7954"/>
+        <location filename="../src/eqonomize.cpp" line="8550"/>
+        <location filename="../src/eqonomize.cpp" line="9650"/>
         <source>Error</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7410,21 +7416,21 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="vanished">Részvényenkénti ár:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3864"/>
+        <location filename="../src/eqonomize.cpp" line="3859"/>
         <source>Date:</source>
         <translation>Dátum:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3878"/>
-        <location filename="../src/eqonomize.cpp" line="5976"/>
-        <location filename="../src/eqonomize.cpp" line="6006"/>
-        <location filename="../src/eqonomize.cpp" line="6099"/>
-        <location filename="../src/eqonomize.cpp" line="6130"/>
+        <location filename="../src/eqonomize.cpp" line="3873"/>
+        <location filename="../src/eqonomize.cpp" line="5971"/>
+        <location filename="../src/eqonomize.cpp" line="6001"/>
+        <location filename="../src/eqonomize.cpp" line="6094"/>
+        <location filename="../src/eqonomize.cpp" line="6125"/>
         <source>Invalid date.</source>
         <translation>Érvénytelen dátum.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3880"/>
+        <location filename="../src/eqonomize.cpp" line="3875"/>
         <source>Future dates are not allowed.</source>
         <translation>Jövőbeli dátumok nem megengedettek.</translation>
     </message>
@@ -7433,8 +7439,8 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="vanished">Értékpapír tranzakciók</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="4019"/>
-        <location filename="../src/eqonomize.cpp" line="4114"/>
+        <location filename="../src/eqonomize.cpp" line="4014"/>
+        <location filename="../src/eqonomize.cpp" line="4109"/>
         <source>Bond</source>
         <translation>Kötvény</translation>
     </message>
@@ -7443,32 +7449,32 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="vanished">Részvény</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="4021"/>
-        <location filename="../src/eqonomize.cpp" line="4116"/>
+        <location filename="../src/eqonomize.cpp" line="4016"/>
+        <location filename="../src/eqonomize.cpp" line="4111"/>
         <source>Mutual Fund</source>
         <translation>Befektetési alap</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="4022"/>
-        <location filename="../src/eqonomize.cpp" line="4117"/>
+        <location filename="../src/eqonomize.cpp" line="4017"/>
+        <location filename="../src/eqonomize.cpp" line="4112"/>
+        <location filename="../src/eqonomize.cpp" line="6255"/>
         <location filename="../src/eqonomize.cpp" line="6260"/>
-        <location filename="../src/eqonomize.cpp" line="6265"/>
         <source>Other</source>
         <translation>Egyéb</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="5813"/>
+        <location filename="../src/eqonomize.cpp" line="5808"/>
         <source>Add Loan</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="5817"/>
+        <location filename="../src/eqonomize.cpp" line="5812"/>
         <source>Add Category</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3357"/>
-        <location filename="../src/eqonomize.cpp" line="5862"/>
+        <location filename="../src/eqonomize.cpp" line="3358"/>
+        <location filename="../src/eqonomize.cpp" line="5857"/>
         <source>Ledger</source>
         <translation>Főkönyv</translation>
     </message>
@@ -7481,7 +7487,7 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="vanished">A kezdődátum későbbi, mint a záródátum.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6256"/>
+        <location filename="../src/eqonomize.cpp" line="6251"/>
         <source>Cash</source>
         <translation>Készpénz</translation>
     </message>
@@ -7490,122 +7496,122 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="vanished">Számlaellenőrzés</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6258"/>
+        <location filename="../src/eqonomize.cpp" line="6253"/>
         <source>Savings Account</source>
         <translation>Takarékbetét-számla</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6259"/>
+        <location filename="../src/eqonomize.cpp" line="6254"/>
         <source>Salary</source>
         <translation>Fizetés</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6261"/>
+        <location filename="../src/eqonomize.cpp" line="6256"/>
         <source>Bills</source>
         <translation>Számlák</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6262"/>
+        <location filename="../src/eqonomize.cpp" line="6257"/>
         <source>Clothing</source>
         <translation>Ruházat</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6263"/>
+        <location filename="../src/eqonomize.cpp" line="6258"/>
         <source>Groceries</source>
         <translation>Élelmiszer</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6264"/>
+        <location filename="../src/eqonomize.cpp" line="6259"/>
         <source>Leisure</source>
         <translation>Szabadidő</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6405"/>
-        <location filename="../src/eqonomize.cpp" line="6614"/>
-        <location filename="../src/eqonomize.cpp" line="8515"/>
+        <location filename="../src/eqonomize.cpp" line="6400"/>
+        <location filename="../src/eqonomize.cpp" line="6609"/>
+        <location filename="../src/eqonomize.cpp" line="8544"/>
         <source>Couldn&apos;t open file</source>
         <translation>Nem lehetett megnyitni a fájlt</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6405"/>
-        <location filename="../src/eqonomize.cpp" line="6614"/>
-        <location filename="../src/eqonomize.cpp" line="8515"/>
+        <location filename="../src/eqonomize.cpp" line="6400"/>
+        <location filename="../src/eqonomize.cpp" line="6609"/>
+        <location filename="../src/eqonomize.cpp" line="8544"/>
         <source>Error loading %1: %2.</source>
         <translation>Hiba %1 betöltése közben: %2.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6593"/>
-        <location filename="../src/eqonomize.cpp" line="6630"/>
-        <location filename="../src/eqonomize.cpp" line="6676"/>
+        <location filename="../src/eqonomize.cpp" line="6588"/>
+        <location filename="../src/eqonomize.cpp" line="6625"/>
+        <location filename="../src/eqonomize.cpp" line="6671"/>
         <source>Couldn&apos;t save file</source>
         <translation>Nem lehetett menteni a fájlt</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6593"/>
-        <location filename="../src/eqonomize.cpp" line="6630"/>
-        <location filename="../src/eqonomize.cpp" line="6676"/>
+        <location filename="../src/eqonomize.cpp" line="6588"/>
+        <location filename="../src/eqonomize.cpp" line="6625"/>
+        <location filename="../src/eqonomize.cpp" line="6671"/>
         <source>Error saving %1: %2.</source>
         <translation>Hiba %1 mentése közben: %2.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6866"/>
+        <location filename="../src/eqonomize.cpp" line="6861"/>
         <source>Updating exchange rates…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6951"/>
-        <location filename="../src/eqonomize.cpp" line="7032"/>
+        <location filename="../src/eqonomize.cpp" line="6946"/>
+        <location filename="../src/eqonomize.cpp" line="7027"/>
         <source>Error saving currencies: %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7047"/>
-        <location filename="../src/eqonomize.cpp" line="7102"/>
+        <location filename="../src/eqonomize.cpp" line="7042"/>
+        <location filename="../src/eqonomize.cpp" line="7097"/>
         <source>New currency…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7283"/>
-        <location filename="../src/eqonomize.cpp" line="7289"/>
+        <location filename="../src/eqonomize.cpp" line="7278"/>
+        <location filename="../src/eqonomize.cpp" line="7284"/>
         <source>Transaction Schedule</source>
         <translation>Tranzakciós ütemterv</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2657"/>
-        <location filename="../src/eqonomize.cpp" line="7415"/>
-        <location filename="../src/eqonomize.cpp" line="7515"/>
-        <location filename="../src/eqonomize.cpp" line="7579"/>
-        <location filename="../src/eqonomize.cpp" line="7651"/>
-        <location filename="../src/eqonomize.cpp" line="7724"/>
+        <location filename="../src/eqonomize.cpp" line="2658"/>
+        <location filename="../src/eqonomize.cpp" line="7410"/>
+        <location filename="../src/eqonomize.cpp" line="7510"/>
+        <location filename="../src/eqonomize.cpp" line="7574"/>
+        <location filename="../src/eqonomize.cpp" line="7646"/>
+        <location filename="../src/eqonomize.cpp" line="7719"/>
         <source>Total</source>
         <translation>Összesen</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7462"/>
+        <location filename="../src/eqonomize.cpp" line="7457"/>
         <source>Accounts &amp;amp; Categories</source>
         <comment>html format</comment>
         <translation>Számlák &amp;amp; Kategóriák</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7467"/>
+        <location filename="../src/eqonomize.cpp" line="7462"/>
         <source>Accounts &amp;amp; Categories (%1&amp;ndash;%2)</source>
         <comment>html format</comment>
         <translation>Számlák &amp;amp; Kategóriák (%1&amp;ndash;%2)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7468"/>
+        <location filename="../src/eqonomize.cpp" line="7463"/>
         <source>Accounts &amp;amp; Categories (to %1)</source>
         <comment>html format</comment>
         <translation>Számlák &amp;amp; Kategóriák (%1-hoz/hez)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2656"/>
-        <location filename="../src/eqonomize.cpp" line="7475"/>
-        <location filename="../src/eqonomize.cpp" line="7542"/>
-        <location filename="../src/eqonomize.cpp" line="7600"/>
-        <location filename="../src/eqonomize.cpp" line="7673"/>
-        <location filename="../src/eqonomize.cpp" line="7745"/>
-        <location filename="../src/eqonomize.cpp" line="7780"/>
+        <location filename="../src/eqonomize.cpp" line="2657"/>
+        <location filename="../src/eqonomize.cpp" line="7470"/>
+        <location filename="../src/eqonomize.cpp" line="7537"/>
+        <location filename="../src/eqonomize.cpp" line="7595"/>
+        <location filename="../src/eqonomize.cpp" line="7668"/>
+        <location filename="../src/eqonomize.cpp" line="7740"/>
+        <location filename="../src/eqonomize.cpp" line="7775"/>
         <source>Change</source>
         <extracomment>Noun, how much the account balance has changed</extracomment>
         <translation>Változás</translation>
@@ -7623,66 +7629,66 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="vanished">Hitelkártya</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2673"/>
-        <location filename="../src/eqonomize.cpp" line="7537"/>
+        <location filename="../src/eqonomize.cpp" line="2674"/>
+        <location filename="../src/eqonomize.cpp" line="7532"/>
         <source>Liabilities</source>
         <translation>Tartozások</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2845"/>
-        <location filename="../src/eqonomize.cpp" line="8169"/>
+        <location filename="../src/eqonomize.cpp" line="2846"/>
+        <location filename="../src/eqonomize.cpp" line="8164"/>
         <source>Set Quote…</source>
         <comment>Financial quote</comment>
         <translation type="unfinished">Árfolyam beállítása…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2860"/>
+        <location filename="../src/eqonomize.cpp" line="2861"/>
         <source>Quote</source>
         <comment>Financial quote</comment>
         <translation type="unfinished">Árfolyam</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3854"/>
+        <location filename="../src/eqonomize.cpp" line="3849"/>
         <source>Set Quote (%1)</source>
         <comment>Financial quote</comment>
         <translation type="unfinished">Árfolyam beállítása (%1)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="4020"/>
-        <location filename="../src/eqonomize.cpp" line="4115"/>
+        <location filename="../src/eqonomize.cpp" line="4015"/>
+        <location filename="../src/eqonomize.cpp" line="4110"/>
         <source>Stock</source>
         <comment>Financial stock</comment>
         <translation type="unfinished">Részvény</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7478"/>
-        <location filename="../src/eqonomize.cpp" line="7544"/>
-        <location filename="../src/eqonomize.cpp" line="7747"/>
+        <location filename="../src/eqonomize.cpp" line="7473"/>
+        <location filename="../src/eqonomize.cpp" line="7539"/>
+        <location filename="../src/eqonomize.cpp" line="7742"/>
         <source>Balance</source>
         <comment>Noun. Balance of an account</comment>
         <translation type="unfinished">Egyenleg</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7594"/>
-        <location filename="../src/eqonomize.cpp" line="7667"/>
+        <location filename="../src/eqonomize.cpp" line="7589"/>
+        <location filename="../src/eqonomize.cpp" line="7662"/>
         <source>Category</source>
         <translation>Kategória</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7596"/>
-        <location filename="../src/eqonomize.cpp" line="7669"/>
+        <location filename="../src/eqonomize.cpp" line="7591"/>
+        <location filename="../src/eqonomize.cpp" line="7664"/>
         <source>Budget</source>
         <translation>Költségvetés</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2654"/>
-        <location filename="../src/eqonomize.cpp" line="7597"/>
-        <location filename="../src/eqonomize.cpp" line="7670"/>
+        <location filename="../src/eqonomize.cpp" line="2655"/>
+        <location filename="../src/eqonomize.cpp" line="7592"/>
+        <location filename="../src/eqonomize.cpp" line="7665"/>
         <source>Remaining Budget</source>
         <translation>Hátralevő költségvetés</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7601"/>
+        <location filename="../src/eqonomize.cpp" line="7596"/>
         <source>Total Incomes</source>
         <translation>Összes bevétel</translation>
     </message>
@@ -7691,34 +7697,34 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="vanished">Költségek</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7674"/>
+        <location filename="../src/eqonomize.cpp" line="7669"/>
         <source>Total Expenses</source>
         <translation>Összes kiadás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7780"/>
+        <location filename="../src/eqonomize.cpp" line="7775"/>
         <source>Account/Category</source>
         <extracomment>Noun, how much the account balance has changed</extracomment>
         <translation>Számla/Kategória</translation>
     </message>
     <message>
+        <location filename="../src/eqonomize.cpp" line="7811"/>
+        <location filename="../src/eqonomize.cpp" line="7843"/>
+        <location filename="../src/eqonomize.cpp" line="7900"/>
+        <source>Empty expenses list.</source>
+        <translation>Üres kiadási lista.</translation>
+    </message>
+    <message>
         <location filename="../src/eqonomize.cpp" line="7816"/>
         <location filename="../src/eqonomize.cpp" line="7848"/>
         <location filename="../src/eqonomize.cpp" line="7905"/>
-        <source>Empty expenses list.</source>
-        <translation>Üres kiadási lista.</translation>
+        <source>Empty incomes list.</source>
+        <translation>Üres bevételi lista.</translation>
     </message>
     <message>
         <location filename="../src/eqonomize.cpp" line="7821"/>
         <location filename="../src/eqonomize.cpp" line="7853"/>
         <location filename="../src/eqonomize.cpp" line="7910"/>
-        <source>Empty incomes list.</source>
-        <translation>Üres bevételi lista.</translation>
-    </message>
-    <message>
-        <location filename="../src/eqonomize.cpp" line="7826"/>
-        <location filename="../src/eqonomize.cpp" line="7858"/>
-        <location filename="../src/eqonomize.cpp" line="7915"/>
         <source>Empty transfers list.</source>
         <translation>Üres átutalási lista.</translation>
     </message>
@@ -7727,34 +7733,34 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="vanished">Üres értékpapírlista.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7836"/>
-        <location filename="../src/eqonomize.cpp" line="7868"/>
-        <location filename="../src/eqonomize.cpp" line="7925"/>
+        <location filename="../src/eqonomize.cpp" line="7831"/>
+        <location filename="../src/eqonomize.cpp" line="7863"/>
+        <location filename="../src/eqonomize.cpp" line="7920"/>
         <source>Empty schedule list.</source>
         <translation>Üres ütemterv lista.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7952"/>
+        <location filename="../src/eqonomize.cpp" line="7947"/>
         <source>Couldn&apos;t open file for writing.</source>
         <translation>Nem írható fájl.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7959"/>
+        <location filename="../src/eqonomize.cpp" line="7954"/>
         <source>Error while writing file; file was not saved.</source>
         <translation>Hiba írás közben; a fájl nincs elmentve.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7985"/>
+        <location filename="../src/eqonomize.cpp" line="7980"/>
         <source>&amp;File</source>
         <translation>&amp;Fájl</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7986"/>
+        <location filename="../src/eqonomize.cpp" line="7981"/>
         <source>&amp;Accounts</source>
         <translation>&amp;Számlák</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7988"/>
+        <location filename="../src/eqonomize.cpp" line="7983"/>
         <source>&amp;Transactions</source>
         <translation>&amp;Tranzakciók</translation>
     </message>
@@ -7763,160 +7769,160 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="vanished">&amp;Értékpapírok</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7992"/>
+        <location filename="../src/eqonomize.cpp" line="7987"/>
         <source>Stat&amp;istics</source>
         <translation>Stat&amp;isztikák</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7993"/>
+        <location filename="../src/eqonomize.cpp" line="7988"/>
         <source>S&amp;ettings</source>
         <translation type="unfinished">&amp;Beállítások</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7994"/>
+        <location filename="../src/eqonomize.cpp" line="7989"/>
         <source>&amp;Help</source>
         <translation type="unfinished">S&amp;úgó</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7996"/>
+        <location filename="../src/eqonomize.cpp" line="7991"/>
         <source>File</source>
         <translation>Fájl</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8004"/>
+        <location filename="../src/eqonomize.cpp" line="7999"/>
         <source>Transactions</source>
         <translation>Tranzakciók</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8008"/>
+        <location filename="../src/eqonomize.cpp" line="8003"/>
         <source>Statistics</source>
         <translation>Statisztikák</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8021"/>
+        <location filename="../src/eqonomize.cpp" line="8016"/>
         <source>&amp;New</source>
         <translation type="unfinished">&amp;Új</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8023"/>
+        <location filename="../src/eqonomize.cpp" line="8018"/>
         <source>&amp;Open…</source>
         <translation type="unfinished">&amp;Megnyitás…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8025"/>
+        <location filename="../src/eqonomize.cpp" line="8020"/>
         <source>Open Recent</source>
         <translation type="unfinished">Legutóbbi megnyitása</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8035"/>
+        <location filename="../src/eqonomize.cpp" line="8030"/>
         <source>Clear List</source>
         <translation type="unfinished">A lista törlése</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8037"/>
+        <location filename="../src/eqonomize.cpp" line="8032"/>
         <source>&amp;Save</source>
         <translation type="unfinished">M&amp;entés</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8039"/>
+        <location filename="../src/eqonomize.cpp" line="8034"/>
         <source>Save As…</source>
         <translation type="unfinished">Mentés másként…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8040"/>
+        <location filename="../src/eqonomize.cpp" line="8035"/>
         <source>&amp;Revert</source>
         <translation type="unfinished">&amp;Újratöltés</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8043"/>
+        <location filename="../src/eqonomize.cpp" line="8038"/>
         <source>&amp;Print…</source>
         <translation type="unfinished">&amp;Nyomtatás…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8044"/>
+        <location filename="../src/eqonomize.cpp" line="8039"/>
         <source>Print Preview…</source>
         <translation type="unfinished">Nyomtatási előnézet…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8047"/>
+        <location filename="../src/eqonomize.cpp" line="8042"/>
         <source>Import</source>
         <translation type="unfinished">Importálás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8049"/>
+        <location filename="../src/eqonomize.cpp" line="8044"/>
         <source>Import CSV File…</source>
         <translation type="unfinished">CSV fájl importálása…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8050"/>
+        <location filename="../src/eqonomize.cpp" line="8045"/>
         <source>Import QIF File…</source>
         <translation type="unfinished">QIF fájl importálása…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8051"/>
+        <location filename="../src/eqonomize.cpp" line="8046"/>
         <source>Export View…</source>
         <translation type="unfinished">Exportálási nézet…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8053"/>
+        <location filename="../src/eqonomize.cpp" line="8048"/>
         <source>Export As QIF File…</source>
         <translation type="unfinished">Exportálás QIF fájlként…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8056"/>
+        <location filename="../src/eqonomize.cpp" line="8051"/>
         <source>Update Exchange Rates</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8055"/>
+        <location filename="../src/eqonomize.cpp" line="8050"/>
         <source>Currency Converter</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8061"/>
+        <location filename="../src/eqonomize.cpp" line="8056"/>
         <source>&amp;Quit</source>
         <translation type="unfinished">&amp;Kilépés</translation>
     </message>
     <message>
+        <location filename="../src/eqonomize.cpp" line="8058"/>
         <location filename="../src/eqonomize.cpp" line="8063"/>
-        <location filename="../src/eqonomize.cpp" line="8068"/>
         <source>Add Account…</source>
         <translation type="unfinished">Számla hozzáadása…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8064"/>
+        <location filename="../src/eqonomize.cpp" line="8059"/>
         <source>New Account…</source>
         <translation type="unfinished">Új számla…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8065"/>
+        <location filename="../src/eqonomize.cpp" line="8060"/>
         <source>New Loan…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8066"/>
+        <location filename="../src/eqonomize.cpp" line="8061"/>
         <source>New Income Category…</source>
         <translation type="unfinished">Új bevételi kategória…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8067"/>
+        <location filename="../src/eqonomize.cpp" line="8062"/>
         <source>New Expense Category…</source>
         <translation type="unfinished">Új kiadási kategória…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="5815"/>
-        <location filename="../src/eqonomize.cpp" line="8069"/>
+        <location filename="../src/eqonomize.cpp" line="5810"/>
+        <location filename="../src/eqonomize.cpp" line="8064"/>
         <source>Add Account</source>
         <translation type="unfinished">Számla hozzáadása</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2671"/>
-        <location filename="../src/eqonomize.cpp" line="7470"/>
+        <location filename="../src/eqonomize.cpp" line="2672"/>
+        <location filename="../src/eqonomize.cpp" line="7465"/>
         <source>Assets</source>
         <translation type="unfinished">Vagyon</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2956"/>
+        <location filename="../src/eqonomize.cpp" line="2957"/>
         <source>Description</source>
         <comment>Transaction description property (transaction title/generic article name)</comment>
         <translation type="unfinished">Leírás</translation>
@@ -7927,12 +7933,12 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="obsolete">Értékpapír tranzakciók</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7990"/>
+        <location filename="../src/eqonomize.cpp" line="7985"/>
         <source>&amp;Loans</source>
         <translation type="unfinished">&amp;Hitel</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8078"/>
+        <location filename="../src/eqonomize.cpp" line="8073"/>
         <source>Edit…</source>
         <translation>Szerkesztés…</translation>
     </message>
@@ -7941,129 +7947,129 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="vanished">Egyenleg…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8093"/>
+        <location filename="../src/eqonomize.cpp" line="8088"/>
         <source>Show Transactions</source>
         <translation>Tranzakciók megmutatása</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8094"/>
+        <location filename="../src/eqonomize.cpp" line="8089"/>
         <source>Show Ledger</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8097"/>
+        <location filename="../src/eqonomize.cpp" line="8092"/>
         <source>New Expense…</source>
         <translation>Új kiadás…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8099"/>
+        <location filename="../src/eqonomize.cpp" line="8094"/>
         <source>New Income…</source>
         <translation>Új bevétel…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8101"/>
+        <location filename="../src/eqonomize.cpp" line="8096"/>
         <source>New Transfer…</source>
         <translation>Új átutalás…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8103"/>
+        <location filename="../src/eqonomize.cpp" line="8098"/>
         <source>New Split Transaction…</source>
         <translation>Új osztott tranzakció…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8105"/>
+        <location filename="../src/eqonomize.cpp" line="8100"/>
         <source>New Expense with Multiple Payments…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8106"/>
+        <location filename="../src/eqonomize.cpp" line="8101"/>
         <source>Refund…</source>
         <translation>Visszatérítés…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8107"/>
+        <location filename="../src/eqonomize.cpp" line="8102"/>
         <source>Repayment…</source>
         <translation>Visszafizetés…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8108"/>
+        <location filename="../src/eqonomize.cpp" line="8103"/>
         <source>New Refund/Repayment…</source>
         <translation>Új visszatérítés/visszafizetés…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8112"/>
+        <location filename="../src/eqonomize.cpp" line="8107"/>
         <source>Edit Transaction(s) (Occurrence)…</source>
         <translation>Tranzakció(k) szerkesztése (Eseti)…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8113"/>
+        <location filename="../src/eqonomize.cpp" line="8108"/>
         <source>Edit Occurrence…</source>
         <translation>Esemény szerkesztése…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8114"/>
+        <location filename="../src/eqonomize.cpp" line="8109"/>
         <source>Edit Schedule (Recurrence)…</source>
         <translation>Ütemterv szerkesztése (ismétlődő)…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8115"/>
+        <location filename="../src/eqonomize.cpp" line="8110"/>
         <source>Edit Schedule…</source>
         <translation>Ütemterv szerkesztése…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8116"/>
+        <location filename="../src/eqonomize.cpp" line="8111"/>
         <source>Edit Split Transaction…</source>
         <translation>Osztott tranzakció szerkesztése…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8118"/>
+        <location filename="../src/eqonomize.cpp" line="8113"/>
         <source>Join Transactions…</source>
         <extracomment>join transactions together</extracomment>
         <translation>Tranzakciók egyesítése…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8120"/>
+        <location filename="../src/eqonomize.cpp" line="8115"/>
         <source>Split Up Transaction</source>
         <extracomment>split up joined transactions</extracomment>
         <translation>Tranzakciók felosztása</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8141"/>
+        <location filename="../src/eqonomize.cpp" line="8136"/>
         <source>Edit Timestamp…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8139"/>
+        <location filename="../src/eqonomize.cpp" line="8134"/>
         <source>Select Associated File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8140"/>
+        <location filename="../src/eqonomize.cpp" line="8135"/>
         <source>Open Associated File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8143"/>
+        <location filename="../src/eqonomize.cpp" line="8138"/>
         <source>Remove Transaction(s) (Occurrence)</source>
         <translation>Tranzakció(k) visszavonása (Eseti)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8144"/>
+        <location filename="../src/eqonomize.cpp" line="8139"/>
         <source>Remove Occurrence</source>
         <translation>Visszavont esemény</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8145"/>
+        <location filename="../src/eqonomize.cpp" line="8140"/>
         <source>Delete Schedule (Recurrence)</source>
         <translation>Ütemterv törlése (ismétlődő)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8146"/>
+        <location filename="../src/eqonomize.cpp" line="8141"/>
         <source>Delete Schedule</source>
         <translation>Törölt ütemterv</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8147"/>
+        <location filename="../src/eqonomize.cpp" line="8142"/>
         <source>Remove Split Transaction</source>
         <translation>Osztott tranzakció visszavonása</translation>
     </message>
@@ -8088,17 +8094,17 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="vanished">Részvények mozgatása…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8164"/>
+        <location filename="../src/eqonomize.cpp" line="8159"/>
         <source>Dividend…</source>
         <translation>Osztalék…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8165"/>
+        <location filename="../src/eqonomize.cpp" line="8160"/>
         <source>Reinvested Dividend…</source>
         <translation>Osztalék újrabefektetése…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8167"/>
+        <location filename="../src/eqonomize.cpp" line="8162"/>
         <source>Transactions…</source>
         <translation>Tranzakciók…</translation>
     </message>
@@ -8107,22 +8113,22 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="vanished">Árfolyamok szerkesztése…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8172"/>
+        <location filename="../src/eqonomize.cpp" line="8167"/>
         <source>Development Over Time Report…</source>
         <translation>Időbeli fejlődés jelentés…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8174"/>
+        <location filename="../src/eqonomize.cpp" line="8169"/>
         <source>Categories Comparison Report…</source>
         <translation>Kategória-összehasonlító jelentés…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8177"/>
+        <location filename="../src/eqonomize.cpp" line="8172"/>
         <source>Development Over Time Chart…</source>
         <translation>Időbeli fejlődés grafikon…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8179"/>
+        <location filename="../src/eqonomize.cpp" line="8174"/>
         <source>Categories Comparison Chart…</source>
         <translation>Kategória-összehasonlító grafikon…</translation>
     </message>
@@ -8131,130 +8137,131 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="vanished">Kiegészítő tranzakció tulajdonságok használata</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8182"/>
+        <location filename="../src/eqonomize.cpp" line="8177"/>
         <source>Set Main Currency…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8184"/>
+        <location filename="../src/eqonomize.cpp" line="8179"/>
         <source>Show symbol for main currency</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8215"/>
+        <location filename="../src/eqonomize.cpp" line="8210"/>
         <source>Set Budget Period…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8217"/>
+        <location filename="../src/eqonomize.cpp" line="8212"/>
         <source>Initial Period</source>
         <translation>Kezdő periódus</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8224"/>
+        <location filename="../src/eqonomize.cpp" line="8219"/>
         <source>Remember Last Dates</source>
         <translation>Utolsó dátumok megjegyzése</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8229"/>
+        <location filename="../src/eqonomize.cpp" line="8224"/>
         <source>Backup Frequency</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8232"/>
+        <location filename="../src/eqonomize.cpp" line="8227"/>
         <source>Daily</source>
         <translation type="unfinished">Naponta</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8233"/>
+        <location filename="../src/eqonomize.cpp" line="8228"/>
         <source>Weekly</source>
         <translation type="unfinished">Hetente</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8234"/>
+        <location filename="../src/eqonomize.cpp" line="8229"/>
         <source>Fortnightly</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8235"/>
+        <location filename="../src/eqonomize.cpp" line="8230"/>
         <source>Monthly</source>
         <translation type="unfinished">Havonta</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8236"/>
+        <location filename="../src/eqonomize.cpp" line="8231"/>
         <source>Never</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8239"/>
+        <location filename="../src/eqonomize.cpp" line="8234"/>
         <source>Cloud Synchronization (experimental)…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8251"/>
+        <location filename="../src/eqonomize.cpp" line="8265"/>
+        <location filename="../src/eqonomize.cpp" line="8267"/>
         <source>Dark Mode</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8318"/>
-        <location filename="../src/eqonomize.cpp" line="8451"/>
+        <location filename="../src/eqonomize.cpp" line="8335"/>
+        <location filename="../src/eqonomize.cpp" line="8480"/>
         <source>Help</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8321"/>
+        <location filename="../src/eqonomize.cpp" line="8338"/>
         <source>Report Bug</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8323"/>
-        <location filename="../src/eqonomize.cpp" line="8489"/>
+        <location filename="../src/eqonomize.cpp" line="8340"/>
+        <location filename="../src/eqonomize.cpp" line="8518"/>
         <source>About %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8325"/>
+        <location filename="../src/eqonomize.cpp" line="8342"/>
         <source>About Qt</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8417"/>
+        <location filename="../src/eqonomize.cpp" line="8434"/>
         <source>Please restart the application for the language change to take effect.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8489"/>
+        <location filename="../src/eqonomize.cpp" line="8518"/>
         <source>A personal accounting program</source>
         <translation>Személyi könyvelőprogram</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8489"/>
+        <location filename="../src/eqonomize.cpp" line="8518"/>
         <source>License: GNU General Public License Version 3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8510"/>
+        <location filename="../src/eqonomize.cpp" line="8539"/>
         <source>Crash Recovery</source>
         <translation>Helyreállítás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2533"/>
-        <location filename="../src/eqonomize.cpp" line="6243"/>
-        <location filename="../src/eqonomize.cpp" line="8757"/>
+        <location filename="../src/eqonomize.cpp" line="2534"/>
+        <location filename="../src/eqonomize.cpp" line="6238"/>
+        <location filename="../src/eqonomize.cpp" line="8786"/>
         <source>Untitled</source>
         <translation>Névtelen</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2638"/>
-        <location filename="../src/eqonomize.cpp" line="7369"/>
-        <location filename="../src/eqonomize.cpp" line="7375"/>
+        <location filename="../src/eqonomize.cpp" line="2639"/>
+        <location filename="../src/eqonomize.cpp" line="7364"/>
+        <location filename="../src/eqonomize.cpp" line="7370"/>
         <source>Securities</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">Értékpapírok</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2840"/>
-        <location filename="../src/eqonomize.cpp" line="8155"/>
+        <location filename="../src/eqonomize.cpp" line="2841"/>
+        <location filename="../src/eqonomize.cpp" line="8150"/>
         <source>New Security…</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">Új értékpapír…</translation>
@@ -8265,7 +8272,7 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="obsolete">Árfolyam beállítása…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2859"/>
+        <location filename="../src/eqonomize.cpp" line="2860"/>
         <source>Shares</source>
         <comment>Financial shares</comment>
         <translation type="unfinished">Részvények</translation>
@@ -8276,25 +8283,25 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="obsolete">Árfolyam</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3645"/>
+        <location filename="../src/eqonomize.cpp" line="3640"/>
         <source>New Security</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">Új értékpapír</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3681"/>
+        <location filename="../src/eqonomize.cpp" line="3676"/>
         <source>Edit Security</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">Értékpapír szerkesztése</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3723"/>
+        <location filename="../src/eqonomize.cpp" line="3718"/>
         <source>Delete security?</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3723"/>
+        <location filename="../src/eqonomize.cpp" line="3718"/>
         <source>Are you sure you want to delete the security &quot;%1&quot; and all associated transactions?</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">Valóban törölni akarod a &quot;%1&quot; értékpapírt és minden kapcsolódó tranzakciót?</translation>
@@ -8310,20 +8317,20 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="obsolete">Árfolyam beállítása (%1)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3859"/>
+        <location filename="../src/eqonomize.cpp" line="3854"/>
         <source>Price per share:</source>
         <comment>Financial shares</comment>
         <translation type="unfinished">Részvényenkénti ár:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="3366"/>
-        <location filename="../src/eqonomize.cpp" line="3907"/>
+        <location filename="../src/eqonomize.cpp" line="3367"/>
+        <location filename="../src/eqonomize.cpp" line="3902"/>
         <source>Security Transactions</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">Értékpapír tranzakciók</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="6257"/>
+        <location filename="../src/eqonomize.cpp" line="6252"/>
         <source>Checking Account</source>
         <comment>Transactional account</comment>
         <translation type="unfinished">Folyószámla</translation>
@@ -8334,15 +8341,15 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="obsolete">Egyenleg</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7831"/>
-        <location filename="../src/eqonomize.cpp" line="7863"/>
-        <location filename="../src/eqonomize.cpp" line="7920"/>
+        <location filename="../src/eqonomize.cpp" line="7826"/>
+        <location filename="../src/eqonomize.cpp" line="7858"/>
+        <location filename="../src/eqonomize.cpp" line="7915"/>
         <source>Empty securities list.</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">Üres értékpapírlista.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="7991"/>
+        <location filename="../src/eqonomize.cpp" line="7986"/>
         <source>&amp;Securities</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">&amp;Értékpapírok</translation>
@@ -8353,25 +8360,25 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="obsolete">Egyenleg…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8156"/>
+        <location filename="../src/eqonomize.cpp" line="8151"/>
         <source>Edit Security…</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">Értékpapír szerkesztése…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8158"/>
+        <location filename="../src/eqonomize.cpp" line="8153"/>
         <source>Remove Security</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">Értékpapír visszavonása</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8160"/>
+        <location filename="../src/eqonomize.cpp" line="8155"/>
         <source>Shares Bought…</source>
         <comment>Financial shares</comment>
         <translation type="unfinished">Részvények vásárlása…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8161"/>
+        <location filename="../src/eqonomize.cpp" line="8156"/>
         <source>Shares Sold…</source>
         <comment>Financial shares</comment>
         <translation type="unfinished">Részvények eladása…</translation>
@@ -8382,37 +8389,37 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="obsolete">Árfolyamok szerkesztése…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8851"/>
+        <location filename="../src/eqonomize.cpp" line="8880"/>
         <source>The current file has been modified. Do you want to save it?</source>
         <translation>Az aktuális fájl módosult. Akarod menteni?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8851"/>
+        <location filename="../src/eqonomize.cpp" line="8880"/>
         <source>Save file?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8894"/>
+        <location filename="../src/eqonomize.cpp" line="8923"/>
         <source>Confirm Schedule</source>
         <translation>Ütemterv megerősítése</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9019"/>
+        <location filename="../src/eqonomize.cpp" line="9048"/>
         <source>New Account</source>
         <translation>Új számla</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9046"/>
+        <location filename="../src/eqonomize.cpp" line="9075"/>
         <source>New Loan</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9083"/>
+        <location filename="../src/eqonomize.cpp" line="9112"/>
         <source>New Income Category</source>
         <translation>Új bevételi kategória</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9101"/>
+        <location filename="../src/eqonomize.cpp" line="9130"/>
         <source>New Expense Category</source>
         <translation>Új kiadási kategória</translation>
     </message>
@@ -8421,123 +8428,123 @@ Do you want to load the last auto-saved version of the file?</source>
         <translation type="vanished">Mérlegszámla</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9216"/>
+        <location filename="../src/eqonomize.cpp" line="9245"/>
         <source>Book value:</source>
         <translation>Könyvérték:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9220"/>
+        <location filename="../src/eqonomize.cpp" line="9249"/>
         <source>of which %1 is balance adjustment</source>
         <comment>Referring to account balance</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9223"/>
+        <location filename="../src/eqonomize.cpp" line="9252"/>
         <source>Real value:</source>
         <translation>Valódi érték:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9398"/>
+        <location filename="../src/eqonomize.cpp" line="9427"/>
         <source>Edit Account</source>
         <translation>Számla szerkesztése</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9501"/>
+        <location filename="../src/eqonomize.cpp" line="9530"/>
         <source>Edit Income Category</source>
         <translation>Bevétel kategória szerkesztése</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9540"/>
+        <location filename="../src/eqonomize.cpp" line="9569"/>
         <source>Edit Expense Category</source>
         <translation>Kiadás kategória szerkesztése</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9621"/>
+        <location filename="../src/eqonomize.cpp" line="9650"/>
         <source>The entered name is used by another expense category.</source>
         <translation type="unfinished">A megadott név másik kiadási kategóriáé.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9657"/>
+        <location filename="../src/eqonomize.cpp" line="9686"/>
         <source>Remove subcategories?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9657"/>
+        <location filename="../src/eqonomize.cpp" line="9686"/>
         <source>Do you wish to remove the category including all subcategories?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9706"/>
+        <location filename="../src/eqonomize.cpp" line="9735"/>
         <source>Move transactions?</source>
         <translation>Tranzakciók mozgatása?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9714"/>
+        <location filename="../src/eqonomize.cpp" line="9743"/>
         <source>Move to:</source>
         <translation>Mozgatás ide:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9716"/>
+        <location filename="../src/eqonomize.cpp" line="9745"/>
         <source>Remove irreversibly from all accounts
 (do not do this if account has been closed!)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9723"/>
+        <location filename="../src/eqonomize.cpp" line="9752"/>
         <source>The category contains some expenses.
 What do you want to do with them?</source>
         <translation>A kategória kiadásokat tartalmaz.
 Mit akarsz velük tenni?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9734"/>
+        <location filename="../src/eqonomize.cpp" line="9763"/>
         <source>The category contains some incomes.
 What do you want to do with them?</source>
         <translation>A kategória bevételeket tartalmaz.
 Mit akarsz velük tenni?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9745"/>
+        <location filename="../src/eqonomize.cpp" line="9774"/>
         <source>The account contains some transactions.
 What do you want to do with them?</source>
         <translation>A számla tranzakciókat tartalmaz.
 Mit akarsz velük tenni?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9775"/>
-        <location filename="../src/eqonomize.cpp" line="9776"/>
+        <location filename="../src/eqonomize.cpp" line="9804"/>
+        <location filename="../src/eqonomize.cpp" line="9805"/>
         <source>Remove Category?</source>
         <translation>Kategória eltávolítása?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9775"/>
+        <location filename="../src/eqonomize.cpp" line="9804"/>
         <source>The category contains some expenses that will be removed. Do you still want to remove the category?</source>
         <translation>A kategória kiadásokat tartalmaz, amik törlődni fognak.
 Biztosan el akarod távolítani a kategóriát?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9776"/>
+        <location filename="../src/eqonomize.cpp" line="9805"/>
         <source>The category contains some incomes that will be removed. Do you still want to remove the category?</source>
         <translation>A kategória bevételeket tartalmaz, amik törlődni fognak.
 Biztosan el akarod távolítani a kategóriát?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9777"/>
+        <location filename="../src/eqonomize.cpp" line="9806"/>
         <source>Remove Account?</source>
         <translation>Számla eltávolítása?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="9777"/>
+        <location filename="../src/eqonomize.cpp" line="9806"/>
         <source>The account contains some transactions that will be removed. Do you still want to remove the account?</source>
         <translation>A számla tranzakciókat tartalmaz, amik törlődni fognak.
 Biztosan el akarod távolítani a számlát?</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8668"/>
-        <location filename="../src/eqonomize.cpp" line="11030"/>
-        <location filename="../src/eqonomize.cpp" line="11055"/>
-        <location filename="../src/eqonomize.cpp" line="11389"/>
-        <location filename="../src/eqonomize.cpp" line="11390"/>
+        <location filename="../src/eqonomize.cpp" line="8697"/>
+        <location filename="../src/eqonomize.cpp" line="11059"/>
+        <location filename="../src/eqonomize.cpp" line="11084"/>
+        <location filename="../src/eqonomize.cpp" line="11418"/>
+        <location filename="../src/eqonomize.cpp" line="11419"/>
         <source>%2 of %1</source>
         <comment>%1: budget; %2: remaining budget</comment>
         <translation>%2 maradt (terv: %1)</translation>
@@ -8548,19 +8555,19 @@ Biztosan el akarod távolítani a számlát?</translation>
         <translation type="obsolete">Egyenleg…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8162"/>
+        <location filename="../src/eqonomize.cpp" line="8157"/>
         <source>Shares Exchanged…</source>
         <comment>Shares of one security directly exchanged for shares of another; Financial shares</comment>
         <translation type="unfinished">Részvények mozgatása…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8163"/>
+        <location filename="../src/eqonomize.cpp" line="8158"/>
         <source>Shares of one security directly exchanged for shares of another</source>
         <comment>Financial shares</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="8170"/>
+        <location filename="../src/eqonomize.cpp" line="8165"/>
         <source>Edit Quotes…</source>
         <comment>Financial quote</comment>
         <translation type="unfinished">Árfolyamok szerkesztése…</translation>
@@ -8571,14 +8578,14 @@ Biztosan el akarod távolítani a számlát?</translation>
         <translation type="obsolete">Mérlegszámla</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11495"/>
-        <location filename="../src/eqonomize.cpp" line="11519"/>
+        <location filename="../src/eqonomize.cpp" line="11524"/>
+        <location filename="../src/eqonomize.cpp" line="11548"/>
         <source>%1 (with no budget)</source>
         <translation>%1 (költségvetés nélkül)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11496"/>
-        <location filename="../src/eqonomize.cpp" line="11520"/>
+        <location filename="../src/eqonomize.cpp" line="11525"/>
+        <location filename="../src/eqonomize.cpp" line="11549"/>
         <source>%1 (with budget %2)</source>
         <translation>%1 (%2 költségvetéssel)</translation>
     </message>
@@ -8602,67 +8609,67 @@ Biztosan el akarod távolítani a számlát?</translation>
 <context>
     <name>EqonomizeTranslator</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11881"/>
+        <location filename="../src/eqonomize.cpp" line="11910"/>
         <source>OK</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11883"/>
+        <location filename="../src/eqonomize.cpp" line="11912"/>
         <source>Cancel</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11885"/>
+        <location filename="../src/eqonomize.cpp" line="11914"/>
         <source>Close</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11887"/>
+        <location filename="../src/eqonomize.cpp" line="11916"/>
         <source>&amp;Yes</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11889"/>
+        <location filename="../src/eqonomize.cpp" line="11918"/>
         <source>&amp;No</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11891"/>
+        <location filename="../src/eqonomize.cpp" line="11920"/>
         <source>&amp;Open</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11893"/>
+        <location filename="../src/eqonomize.cpp" line="11922"/>
         <source>&amp;Save</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11895"/>
+        <location filename="../src/eqonomize.cpp" line="11924"/>
         <source>&amp;Select All</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11897"/>
+        <location filename="../src/eqonomize.cpp" line="11926"/>
         <source>Look in:</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11899"/>
+        <location filename="../src/eqonomize.cpp" line="11928"/>
         <source>File &amp;name:</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="11901"/>
+        <location filename="../src/eqonomize.cpp" line="11930"/>
         <source>Files of type:</source>
         <extracomment>Only used when Qt translation is missing</extracomment>
         <translation></translation>
@@ -11151,7 +11158,7 @@ Date: %3</source>
 <context>
     <name>OverTimeChartDialog</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1769"/>
+        <location filename="../src/eqonomize.cpp" line="1770"/>
         <source>Chart</source>
         <translation>Grafikon</translation>
     </message>
@@ -11519,7 +11526,7 @@ Date: %3</source>
 <context>
     <name>OverTimeReportDialog</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="1739"/>
+        <location filename="../src/eqonomize.cpp" line="1740"/>
         <source>Report</source>
         <translation>Jelentés</translation>
     </message>
@@ -11527,32 +11534,32 @@ Date: %3</source>
 <context>
     <name>QApplication</name>
     <message>
-        <location filename="../src/main.cpp" line="110"/>
+        <location filename="../src/main.cpp" line="122"/>
         <source>Start with expenses list displayed</source>
         <translation>Indítás a kiadások listájával</translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="112"/>
+        <location filename="../src/main.cpp" line="124"/>
         <source>Start with incomes list displayed</source>
         <translation>Indítás a bevételek listájával</translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="114"/>
+        <location filename="../src/main.cpp" line="126"/>
         <source>Start with transfers list displayed</source>
         <translation>Indítás az átutalások listájával</translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="116"/>
+        <location filename="../src/main.cpp" line="128"/>
         <source>Synchronize file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="118"/>
+        <location filename="../src/main.cpp" line="130"/>
         <source>Document to open</source>
         <translation>Megnyitandó dokumentum</translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="137"/>
+        <location filename="../src/main.cpp" line="149"/>
         <source>%1 is already running.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11560,41 +11567,41 @@ Date: %3</source>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="499"/>
+        <location filename="../src/eqonomize.cpp" line="500"/>
         <source>Transfer</source>
         <translation>Átutalás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="501"/>
+        <location filename="../src/eqonomize.cpp" line="502"/>
         <source>Dividend</source>
         <translation>Osztalék</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="502"/>
-        <location filename="../src/eqonomize.cpp" line="542"/>
-        <location filename="../src/eqonomize.cpp" line="548"/>
-        <location filename="../src/eqonomize.cpp" line="643"/>
-        <location filename="../src/eqonomize.cpp" line="647"/>
-        <source>Income</source>
-        <translation>Bevétel</translation>
-    </message>
-    <message>
-        <location filename="../src/eqonomize.cpp" line="506"/>
+        <location filename="../src/eqonomize.cpp" line="503"/>
         <location filename="../src/eqonomize.cpp" line="543"/>
         <location filename="../src/eqonomize.cpp" line="549"/>
         <location filename="../src/eqonomize.cpp" line="644"/>
         <location filename="../src/eqonomize.cpp" line="648"/>
+        <source>Income</source>
+        <translation>Bevétel</translation>
+    </message>
+    <message>
+        <location filename="../src/eqonomize.cpp" line="507"/>
+        <location filename="../src/eqonomize.cpp" line="544"/>
+        <location filename="../src/eqonomize.cpp" line="550"/>
+        <location filename="../src/eqonomize.cpp" line="645"/>
+        <location filename="../src/eqonomize.cpp" line="649"/>
         <source>Expense</source>
         <translation>Kiadás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="509"/>
+        <location filename="../src/eqonomize.cpp" line="510"/>
         <source>Securities Purchase</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">Értékpapír vétel</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="510"/>
+        <location filename="../src/eqonomize.cpp" line="511"/>
         <source>Securities Sale</source>
         <comment>Financial security (e.g. stock, mutual fund)</comment>
         <translation type="unfinished">Értékpapír eladás</translation>
@@ -11608,13 +11615,13 @@ Date: %3</source>
         <translation type="vanished">Értékpapír eladás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="515"/>
+        <location filename="../src/eqonomize.cpp" line="516"/>
         <source>Debt Payment</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="544"/>
-        <location filename="../src/eqonomize.cpp" line="645"/>
+        <location filename="../src/eqonomize.cpp" line="545"/>
+        <location filename="../src/eqonomize.cpp" line="646"/>
         <source>Split Transaction</source>
         <translation>Osztott tranzakció</translation>
     </message>
@@ -12000,39 +12007,39 @@ Date: %3</source>
 <context>
     <name>RefundDialog</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="746"/>
-        <location filename="../src/eqonomize.cpp" line="778"/>
+        <location filename="../src/eqonomize.cpp" line="747"/>
+        <location filename="../src/eqonomize.cpp" line="779"/>
         <source>Repayment</source>
         <translation>Visszafizetés</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="747"/>
-        <location filename="../src/eqonomize.cpp" line="779"/>
+        <location filename="../src/eqonomize.cpp" line="748"/>
+        <location filename="../src/eqonomize.cpp" line="780"/>
         <source>Refund</source>
         <translation>Visszatérítés</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="730"/>
+        <location filename="../src/eqonomize.cpp" line="731"/>
         <source>Date:</source>
         <translation>Dátum:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="749"/>
+        <location filename="../src/eqonomize.cpp" line="750"/>
         <source>Cost:</source>
         <translation>Költség:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="750"/>
+        <location filename="../src/eqonomize.cpp" line="751"/>
         <source>Income:</source>
         <translation>Bevétel:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="756"/>
+        <location filename="../src/eqonomize.cpp" line="757"/>
         <source>Quantity returned:</source>
         <translation type="unfinished">Visszaadott mennyiség:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="761"/>
+        <location filename="../src/eqonomize.cpp" line="762"/>
         <source>Account:</source>
         <translation>Számla:</translation>
     </message>
@@ -12041,45 +12048,45 @@ Date: %3</source>
         <translation type="vanished">Mennyiség:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="769"/>
+        <location filename="../src/eqonomize.cpp" line="770"/>
         <source>Payee:</source>
         <translation type="unfinished">Kedvezményezett:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="769"/>
+        <location filename="../src/eqonomize.cpp" line="770"/>
         <source>Payer:</source>
         <translation type="unfinished">Kifizető:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="776"/>
+        <location filename="../src/eqonomize.cpp" line="777"/>
         <source>Comments:</source>
         <translation>Megjegyzések:</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="797"/>
+        <location filename="../src/eqonomize.cpp" line="798"/>
         <source>Link</source>
         <extracomment>Link the transactions together</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="802"/>
+        <location filename="../src/eqonomize.cpp" line="803"/>
         <source>Join</source>
         <extracomment>Join the transactions together</extracomment>
         <translation type="unfinished">Belépés</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="887"/>
-        <location filename="../src/eqonomize.cpp" line="891"/>
+        <location filename="../src/eqonomize.cpp" line="888"/>
+        <location filename="../src/eqonomize.cpp" line="892"/>
         <source>Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="887"/>
+        <location filename="../src/eqonomize.cpp" line="888"/>
         <source>Zero value not allowed.</source>
         <translation type="unfinished">Nulla érték nem megengedett.</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="891"/>
+        <location filename="../src/eqonomize.cpp" line="892"/>
         <source>Invalid date.</source>
         <translation>Érvénytelen dátum.</translation>
     </message>
@@ -12113,65 +12120,65 @@ Date: %3</source>
 <context>
     <name>SecurityTransactionsDialog</name>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2029"/>
+        <location filename="../src/eqonomize.cpp" line="2030"/>
         <source>Transactions for %1</source>
         <translation>%1 tranzakciói</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2037"/>
+        <location filename="../src/eqonomize.cpp" line="2038"/>
         <source>Date</source>
         <translation>Dátum</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2038"/>
+        <location filename="../src/eqonomize.cpp" line="2039"/>
         <source>Type</source>
         <translation>Típus</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2039"/>
+        <location filename="../src/eqonomize.cpp" line="2040"/>
         <source>Value</source>
         <translation>Érték</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2040"/>
+        <location filename="../src/eqonomize.cpp" line="2041"/>
         <source>Shares</source>
         <comment>Financial shares</comment>
         <translation type="unfinished">Részvények</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2041"/>
+        <location filename="../src/eqonomize.cpp" line="2042"/>
         <source>Comments</source>
         <translation type="unfinished">Megjegyzések</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2188"/>
+        <location filename="../src/eqonomize.cpp" line="2189"/>
         <source>Shares Bought</source>
         <comment>Financial shares</comment>
         <translation type="unfinished">Részvényvásárlás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2234"/>
+        <location filename="../src/eqonomize.cpp" line="2235"/>
         <source>Shares Bought (Recurring)</source>
         <comment>Financial shares</comment>
         <translation type="unfinished">Részvényvásárlás (ismétlődő)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2249"/>
+        <location filename="../src/eqonomize.cpp" line="2250"/>
         <source>Dividend (Recurring)</source>
         <translation type="unfinished">Osztalék (ismétlődő)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2251"/>
+        <location filename="../src/eqonomize.cpp" line="2252"/>
         <source>Dividend (Scheduled)</source>
         <translation type="unfinished">Osztalék (tervezett)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2263"/>
+        <location filename="../src/eqonomize.cpp" line="2264"/>
         <source>Reinvested Dividend (Recurring)</source>
         <translation type="unfinished">Újra befektetett osztalék (ismétlődő)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2265"/>
+        <location filename="../src/eqonomize.cpp" line="2266"/>
         <source>Reinvested Dividend (Scheduled)</source>
         <translation type="unfinished">Újra befektetett osztalék (tervezett)</translation>
     </message>
@@ -12181,19 +12188,19 @@ Date: %3</source>
         <translation type="obsolete">Részvényvásárlás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2189"/>
+        <location filename="../src/eqonomize.cpp" line="2190"/>
         <source>Shares Sold</source>
         <comment>Financial shares</comment>
         <translation type="unfinished">Részvényeladás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2219"/>
+        <location filename="../src/eqonomize.cpp" line="2220"/>
         <source>Shares Sold (Exchanged)</source>
         <comment>Shares of one security directly exchanged for shares of another; Financial shares</comment>
         <translation type="unfinished">Részvényeladás (megkötött)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2219"/>
+        <location filename="../src/eqonomize.cpp" line="2220"/>
         <source>Shares Bought (Exchanged)</source>
         <comment>Shares of one security directly exchanged for shares of another; Financial shares</comment>
         <translation type="unfinished">Részvényvásárlás (megkötött)</translation>
@@ -12204,19 +12211,19 @@ Date: %3</source>
         <translation type="obsolete">Részvényvásárlás (ismétlődő)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2235"/>
+        <location filename="../src/eqonomize.cpp" line="2236"/>
         <source>Shares Sold (Recurring)</source>
         <comment>Financial shares</comment>
         <translation type="unfinished">Részvényeladás (ismétlődő)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2237"/>
+        <location filename="../src/eqonomize.cpp" line="2238"/>
         <source>Shares Bought (Scheduled)</source>
         <comment>Financial shares</comment>
         <translation type="unfinished">Részvényvásárlás (tervezett)</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2238"/>
+        <location filename="../src/eqonomize.cpp" line="2239"/>
         <source>Shares Sold (Scheduled)</source>
         <comment>Financial shares</comment>
         <translation type="unfinished">Részvényeladás (tervezett)</translation>
@@ -12226,12 +12233,12 @@ Date: %3</source>
         <translation type="vanished">Részvények</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2051"/>
+        <location filename="../src/eqonomize.cpp" line="2052"/>
         <source>Edit…</source>
         <translation>Szerkesztés…</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2053"/>
+        <location filename="../src/eqonomize.cpp" line="2054"/>
         <source>Delete</source>
         <translation type="unfinished">Törlés</translation>
     </message>
@@ -12244,12 +12251,12 @@ Date: %3</source>
         <translation type="vanished">Részvényeladás</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2194"/>
+        <location filename="../src/eqonomize.cpp" line="2195"/>
         <source>Dividend</source>
         <translation>Osztalék</translation>
     </message>
     <message>
-        <location filename="../src/eqonomize.cpp" line="2202"/>
+        <location filename="../src/eqonomize.cpp" line="2203"/>
         <source>Reinvested Dividend</source>
         <translation>Újra befektetett osztalék</translation>
     </message>

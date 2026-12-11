@@ -41,16 +41,17 @@
    <description>
     <p>Changes:</p>
     <ul>
-     <li>Fix initial balance not converted to default currency in accounts pie/bar chart</li>
-     <li>Fix month and day names with language other than default</li>
-     <li>Do not add tags to completion for description/text filter if tags selection is shown separately</li>
-     <li>Change label "Description" to "Text", and add tooltip, in filter widget</li>
-     <li>Add tag selection to edit and filter tabs below transfer list</li>
      <li>Add period selection menu (with last choice remembered) to categories comparison report and chart</li>
-     <li>Add custmizable text colors for expenses, incomes, and transfers in configuration file</li>
      <li>Add option to initialize category and account fields as empty</li>
+     <li>Add tag selection to edit and filter tabs below transfer list</li>
+     <li>Add application theme selection menu</li>
+     <li>Add custmizable text colors for expenses, incomes, and transfers in configuration file</li>
+     <li>Change label "Description" to "Text", and add tooltip, in filter widget</li>
+     <li>Do not add tags to completion for description/text filter if tags selection is shown separately</li>
+     <li>Fix initial balance not converted to default currency in accounts pie/bar chart</li>
      <li>Fix segfault if the budget for a future month is set for a subcategory with no budget set for any previous month</li>
      <li>Fix renaming and removal (from all transactions) of tag for transaction part of scheduled split transaction</li>
+     <li>Fix month and day names with language other than default</li>
     </ul>
    </description>
   </release>

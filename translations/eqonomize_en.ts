@@ -3541,6 +3541,10 @@ What do you want to do with them?</source>
         <source>If not activated properties from the most recent transaction will be used.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>EqonomizeCalendarWidget</name>

@@ -48,6 +48,7 @@
 	<file alias="actions/scalable/view-refresh.svg">data/standard/view-refresh.svg</file>
 	<file alias="apps/scalable/preferences-desktop-font.svg">data/standard/preferences-desktop-font.svg</file>
 	<file alias="apps/scalable/preferences-desktop-locale.svg">data/standard/preferences-desktop-locale.svg</file>
+	<file alias="apps/scalable/preferences-desktop-theme.svg">data/standard/preferences-desktop-theme.svg</file>
 	<file alias="status/scalable/mail-attachment.svg">data/standard/mail-attachment.svg</file>
 	<file alias="apps/16x16/eqonomize.png">data/16/eqonomize.png</file>
 	<file alias="actions/16x16/eqz-account.png">data/16/eqz-account.png</file>
@@ -102,6 +103,7 @@
 	<file alias="actions/16x16/view-refresh.png">data/standard/16/view-refresh.png</file>
 	<file alias="apps/16x16/preferences-desktop-font.png">data/standard/16/preferences-desktop-font.png</file>
 	<file alias="apps/16x16/preferences-desktop-locale.png">data/standard/16/preferences-desktop-locale.png</file>
+	<file alias="apps/16x16/preferences-desktop-theme.png">data/standard/16/preferences-desktop-theme.png</file>
 	<file alias="status/16x16/mail-attachment.png">data/standard/16/mail-attachment.png</file>
 	<file alias="apps/32x32/eqonomize.png">data/32/eqonomize.png</file>
 	<file alias="actions/32x32/eqz-account.png">data/32/eqz-account.png</file>
@@ -156,6 +158,7 @@
 	<file alias="actions/32x32/view-refresh.png">data/standard/32/view-refresh.png</file>
 	<file alias="apps/32x32/preferences-desktop-font.png">data/standard/32/preferences-desktop-font.png</file>
 	<file alias="apps/32x32/preferences-desktop-locale.png">data/standard/32/preferences-desktop-locale.png</file>
+	<file alias="apps/32x32/preferences-desktop-theme.png">data/standard/32/preferences-desktop-theme.png</file>
 	<file alias="status/32x32/mail-attachment.png">data/standard/32/mail-attachment.png</file>
 	<file alias="actions/48x48/eqz-account.png">data/48/eqz-account.png</file>
 	<file alias="actions/48x48/eqz-balance.png">data/48/eqz-balance.png</file>
@@ -209,6 +212,7 @@
 	<file alias="actions/48x48/view-refresh.png">data/standard/48/view-refresh.png</file>
 	<file alias="apps/48x48/preferences-desktop-font.png">data/standard/48/preferences-desktop-font.png</file>
 	<file alias="apps/48x48/preferences-desktop-locale.png">data/standard/48/preferences-desktop-locale.png</file>
+	<file alias="apps/48x48/preferences-desktop-theme.png">data/standard/48/preferences-desktop-theme.png</file>
 	<file alias="status/48x48/mail-attachment.png">data/standard/48/mail-attachment.png</file>
 	<file alias="apps/64x64/eqonomize.png">data/64/eqonomize.png</file>
 	<file alias="actions/64x64/eqz-account.png">data/64/eqz-account.png</file>
@@ -263,6 +267,7 @@
 	<file alias="actions/64x64/view-refresh.png">data/standard/64/view-refresh.png</file>
 	<file alias="apps/64x64/preferences-desktop-font.png">data/standard/64/preferences-desktop-font.png</file>
 	<file alias="apps/64x64/preferences-desktop-locale.png">data/standard/64/preferences-desktop-locale.png</file>
+	<file alias="apps/64x64/preferences-desktop-theme.png">data/standard/64/preferences-desktop-theme.png</file>
 	<file alias="status/64x64/mail-attachment.png">data/standard/64/mail-attachment.png</file>
 	<file alias="apps/22x22/eqonomize.png">data/22/eqonomize.png</file>
 	<file alias="actions/22x22/eqz-account.png">data/22/eqz-account.png</file>
@@ -317,6 +322,7 @@
 	<file alias="actions/22x22/view-refresh.png">data/standard/22/view-refresh.png</file>
 	<file alias="apps/22x22/preferences-desktop-font.png">data/standard/22/preferences-desktop-font.png</file>
 	<file alias="apps/22x22/preferences-desktop-locale.png">data/standard/22/preferences-desktop-locale.png</file>
+	<file alias="apps/22x22/preferences-desktop-theme.png">data/standard/22/preferences-desktop-theme.png</file>
 	<file alias="status/22x22/mail-attachment.png">data/standard/22/mail-attachment.png</file>
 </qresource>
 </RCC>
