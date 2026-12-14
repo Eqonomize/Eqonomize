@@ -69,15 +69,15 @@ int main(int argc, char **argv) {
 #	else
 	default_style = app.style()->name();
 #	endif
+#endif
 	QString sstyle = settings.value("style", QString()).toString();
 	if(!sstyle.isEmpty()) {
 		app.setStyle(sstyle);
 	}
-#	if defined _WIN32 && (QT_VERSION >= QT_VERSION_CHECK(6, 5, 0))
+#if defined _WIN32 && (QT_VERSION >= QT_VERSION_CHECK(6, 5, 0))
 	else {
 		app.setStyle("Fusion");
 	}
-#	endif
 #endif
 	app.setStyleSheet("QComboBox {combobox-popup: 0}");
 

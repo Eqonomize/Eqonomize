@@ -1092,14 +1092,18 @@ EditQuotationsDialog::EditQuotationsDialog(Security *sec, QWidget *parent) : QDi
 	quotationsView->setColumnCount(2);
 	quotationsView->setAlternatingRowColors(true);
 #if defined _WIN32 && (QT_VERSION >= QT_VERSION_CHECK(6, 5, 0))
-	QPalette p = palette();
-	QColor c = p.color(QPalette::Active, QPalette::Base);
-	if(c.lightness() > 0x7f) c = c.darker(105);
-	else c = c.lighter(125);
-	p.setColor(QPalette::Active, QPalette::AlternateBase, c);
-	p.setColor(QPalette::Inactive, QPalette::AlternateBase, c);
-	p.setColor(QPalette::Disabled, QPalette::AlternateBase, c);
-	setPalette(p);
+	QSettings settings;
+	QString sstyle = settings.value("GeneralOptions/style", QString()).toString();
+	if(sstyle.isEmpty() || sstyle == "Fusion") {
+		QPalette p = palette();
+		QColor c = p.color(QPalette::Active, QPalette::Base);
+		if(c.lightness() > 0x7f) c = c.darker(105);
+		else c = c.lighter(125);
+		p.setColor(QPalette::Active, QPalette::AlternateBase, c);
+		p.setColor(QPalette::Inactive, QPalette::AlternateBase, c);
+		p.setColor(QPalette::Disabled, QPalette::AlternateBase, c);
+		setPalette(p);
+	}
 #endif
 	QStringList headers;
 	headers << tr("Date");
@@ -2068,6 +2072,8 @@ SecurityTransactionsDialog::SecurityTransactionsDialog(Security *sec, Eqonomize 
 	connect(transactionsView->header(), SIGNAL(customContextMenuRequested(const QPoint&)), this, SLOT(popupHeaderMenu(const QPoint&)));
 
 	QSettings settings;
+	transactionsView->header()->restoreState(settings.value("SecurityTransactionsList/listState", QByteArray()).toByteArray());
+	transactionsView->header()->setSectionsMovable(true);
 	if(settings.value("SecurityTransactionsList/geometry").isValid()) {
 		restoreGeometry(settings.value("SecurityTransactionsList/geometry").toByteArray());
 	} else {
@@ -2076,8 +2082,6 @@ SecurityTransactionsDialog::SecurityTransactionsDialog(Security *sec, Eqonomize 
 			resize(dialog_size);
 		}
 	}
-	transactionsView->header()->restoreState(settings.value("SecurityTransactionsList/listState", QByteArray()).toByteArray());
-	transactionsView->header()->setSectionsMovable(true);
 
 	if(security) updateTransactions();
 
@@ -3408,12 +3412,25 @@ void Eqonomize::changeEvent(QEvent *e) {
 #endif
 
 void Eqonomize::setDarkMode(bool b) {
-	updatePalette(b);
-	updateColors();
 	QSettings settings;
 	settings.beginGroup("GeneralOptions");
+#ifdef _WIN32
+	QString sstyle = settings.value("style", QString()).toString();
+#	if (QT_VERSION >= QT_VERSION_CHECK(6, 5, 0))
+	if((sstyle == "windows11" || sstyle == "windowsvista") && QGuiApplication::styleHints()->colorScheme() != Qt::ColorScheme::Dark && b) {
+#	else
+	if((sstyle == "windows11" || sstyle == "windowsvista") && b) {
+#	endif
+		sstyle = "";
+		settings.setValue("style", sstyle);
+		ActionDefaultStyle->setChecked(true);
+		qApp->setStyle("Fusion");
+	}
+#endif
 	settings.setValue("darkMode", b);
 	settings.endGroup();
+	updatePalette(b);
+	updateColors();
 }
 
 void Eqonomize::updatePalette(bool dark_mode, bool initial) {
@@ -3463,25 +3480,24 @@ void Eqonomize::updatePalette(bool dark_mode, bool initial) {
 		p.setColor(QPalette::Disabled, QPalette::BrightText, QColor(39, 174, 96));
 		QApplication::setPalette(p);
 #if defined _WIN32 && (QT_VERSION < QT_VERSION_CHECK(6, 5, 0))
-		QApplication::setStyle(QStyleFactory::create("Fusion"));
+		QSettings settings;
+		if(settings.value("GeneralOptions/style", QString()).toString().isEmpty()) QApplication::setStyle(QStyleFactory::create("Fusion"));
+		else QApplication::setStyle(QApplication::style());
 #else
 		QApplication::setStyle(QApplication::style());
 #endif
 		qApp->setStyleSheet("QComboBox {combobox-popup: 0}");
 	} else {
 #ifdef _WIN32
-		QStyle *s = NULL;
 #if	(QT_VERSION < QT_VERSION_CHECK(6, 5, 0))
 		if(initial) return;
-		QApplication::setStyle(QStyleFactory::create("windowsvista"));
-#endif
-		if(!s) s = QApplication::style();
-		p = s->standardPalette();
+		QSettings settings;
+		if(settings.value("GeneralOptions/style", QString()).toString().isEmpty()) QApplication::setStyle(QStyleFactory::create("windowsvista"));
+#	endif
 #else
 		if(initial) return;
-		p = QApplication::style()->standardPalette();
 #endif
-		QApplication::setPalette(p);
+		QApplication::setPalette(QApplication::style()->standardPalette());
 		QApplication::setStyle(QApplication::style());
 		qApp->setStyleSheet("QComboBox {combobox-popup: 0}");
 	}
@@ -8266,13 +8282,13 @@ void Eqonomize::setupActions() {
 	NEW_ACTION_2(ActionSelectFont, tr("Select Font…"), 0, this, SLOT(selectFont()), "select_font", settingsMenu);
 	ActionSelectFont->setIcon(LOAD_ICON_APP("preferences-desktop-font"));
 
-#if	(QT_VERSION >= QT_VERSION_CHECK(6, 1, 0))
 	QMenu *styleMenu = settingsMenu->addMenu(LOAD_ICON_APP("preferences-desktop-theme"), tr("Theme"));
 	ActionSelectStyle = new QActionGroup(this);
 	ActionSelectStyle->setObjectName("select_style");
 	QString sstyle = settings.value("GeneralOptions/style", QString()).toString();
 	QAction *action_style;
 	NEW_RADIO_ACTION(action_style, tr("Default"), ActionSelectStyle);
+	ActionDefaultStyle = action_style;
 	action_style->setData(QString());
 	if(sstyle.isEmpty()) action_style->setChecked(true);
 	connect(action_style, SIGNAL(triggered()), this, SLOT(styleSelected()));
@@ -8286,9 +8302,6 @@ void Eqonomize::setupActions() {
 	styleMenu->addActions(ActionSelectStyle->actions());
 	styleMenu->addSeparator();
 	NEW_TOGGLE_ACTION(ActionDarkMode, tr("Dark Mode"), 0, this, SLOT(setDarkMode(bool)), "dark_mode", styleMenu);
-#else
-	NEW_TOGGLE_ACTION(ActionDarkMode, tr("Dark Mode"), 0, this, SLOT(setDarkMode(bool)), "dark_mode", settingsMenu);
-#endif
 
 #if !defined _WIN32 || (QT_VERSION < QT_VERSION_CHECK(6, 5, 0))
 	ActionDarkMode->setChecked(settings.value("GeneralOptions/darkMode", false).toBool());
@@ -8464,9 +8477,28 @@ void Eqonomize::styleSelected() {
 	settings.beginGroup("GeneralOptions");
 	settings.setValue("style", sstyle);
 	if(sstyle.isEmpty()) sstyle = default_style;
-	qApp->setStyle(sstyle);
-	updatePalette(settings.value("darkMode", false).toBool());
+#ifdef _WIN32
+	if(sstyle.isEmpty()) {
+#	if (QT_VERSION >= QT_VERSION_CHECK(6, 5, 0))
+		sstyle = "Fusion";
+#	else
+		if(settings.value("darkMode").toBool()) sstyle = "Fusion";
+		else sstyle = "windowsvista";
+#	endif
+	}
+#	if (QT_VERSION >= QT_VERSION_CHECK(6, 5, 0))
+	if((sstyle == "windows11" || sstyle == "windowsvista") && QGuiApplication::styleHints()->colorScheme() != Qt::ColorScheme::Dark && settings.value("darkMode", false).toBool()) {
+#	else
+	if((sstyle == "windows11" || sstyle == "windowsvista") && settings.value("darkMode", false).toBool()) {
+#	endif
+		settings.setValue("darkMode", false);
+		ActionDarkMode->setChecked(false);
+		QApplication::setPalette(QApplication::style()->standardPalette());
+	}
+#endif
+	qApp->setStyle(QStyleFactory::create(sstyle));
 	updateColors();
+	QMessageBox::information(this, tr("Restart required"), tr("Please restart the application to complete the theme change."));
 }
 
 void Eqonomize::showFilter() {
@@ -11867,20 +11899,9 @@ EqonomizeTreeWidget::EqonomizeTreeWidget(QWidget *parent) : QTreeWidget(parent) 
 	setExpandsOnDoubleClick(false);
 	setItemDelegate(new EqonomizeItemDelegate(this));
 #if defined _WIN32 && (QT_VERSION >= QT_VERSION_CHECK(6, 5, 0))
-	QPalette p = palette();
-	QColor c = p.color(QPalette::Active, QPalette::Base);
-	if(c.lightness() > 0x7f) c = c.darker(105);
-	else c = c.lighter(125);
-	p.setColor(QPalette::Active, QPalette::AlternateBase, c);
-	p.setColor(QPalette::Inactive, QPalette::AlternateBase, c);
-	p.setColor(QPalette::Disabled, QPalette::AlternateBase, c);
-	setPalette(p);
-#endif
-}
-EqonomizeTreeWidget::EqonomizeTreeWidget() : QTreeWidget() {}
-#if defined _WIN32 && (QT_VERSION >= QT_VERSION_CHECK(6, 5, 0))
-void EqonomizeTreeWidget::changeEvent(QEvent *e) {
-	if(e->type() == QEvent::PaletteChange || e->type() == QEvent::ApplicationPaletteChange) {
+	QSettings settings;
+	QString sstyle = settings.value("GeneralOptions/style", QString()).toString();
+	if(sstyle.isEmpty() || sstyle == "Fusion") {
 		QPalette p = palette();
 		QColor c = p.color(QPalette::Active, QPalette::Base);
 		if(c.lightness() > 0x7f) c = c.darker(105);
@@ -11889,6 +11910,27 @@ void EqonomizeTreeWidget::changeEvent(QEvent *e) {
 		p.setColor(QPalette::Inactive, QPalette::AlternateBase, c);
 		p.setColor(QPalette::Disabled, QPalette::AlternateBase, c);
 		setPalette(p);
+	}
+#endif
+}
+EqonomizeTreeWidget::EqonomizeTreeWidget() : QTreeWidget() {}
+#if defined _WIN32 && (QT_VERSION >= QT_VERSION_CHECK(6, 5, 0))
+void EqonomizeTreeWidget::changeEvent(QEvent *e) {
+	if((e->type() == QEvent::PaletteChange || e->type() == QEvent::ApplicationPaletteChange) || e->type() == QEvent::StyleChange) {
+		QSettings settings;
+		QString sstyle = settings.value("GeneralOptions/style", QString()).toString();
+		if(sstyle.isEmpty() || sstyle == "Fusion") {
+			QPalette p = QApplication::palette("EqonomizeTreeWidget");
+			QColor c = p.color(QPalette::Active, QPalette::Base);
+			if(c.lightness() > 0x7f) c = c.darker(105);
+			else c = c.lighter(125);
+			p.setColor(QPalette::Active, QPalette::AlternateBase, c);
+			p.setColor(QPalette::Inactive, QPalette::AlternateBase, c);
+			p.setColor(QPalette::Disabled, QPalette::AlternateBase, c);
+			setPalette(p);
+		} else {
+			setPalette(QApplication::palette("EqonomizeTreeWidget"));
+		}
 	}
 }
 #endif

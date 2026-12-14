@@ -3545,6 +3545,10 @@ What do you want to do with them?</source>
         <source>Theme</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Please restart the application to complete the theme change.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>EqonomizeCalendarWidget</name>

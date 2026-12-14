@@ -262,7 +262,7 @@ void TransactionListWidget::updateColumnWidths() {
 			break;
 		}
 	}
-	setColumnDateWidth(transactionsView, 0);
+	setColumnTextWidth(transactionsView, 0, QLocale().toString(QDate::currentDate(), QLocale::ShortFormat) + "X*");
 	setColumnStrlenWidth(transactionsView, 1, 25);
 	setColumnMoneyWidth(transactionsView, 2, budget);
 	setColumnStrlenWidth(transactionsView, from_col, 20);
