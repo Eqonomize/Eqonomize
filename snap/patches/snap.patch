@@ -1,10 +1,10 @@
 diff --git a/src/eqonomize.cpp b/src/eqonomize.cpp
-index 7f20420..98df813 100644
+index b9015e1..b1a6d76 100644
 --- a/src/eqonomize.cpp
 +++ b/src/eqonomize.cpp
-@@ -2533,9 +2533,9 @@ Eqonomize::Eqonomize() : QMainWindow() {
- 	QSettings settings;
- 	settings.beginGroup("GeneralOptions");
+@@ -2578,9 +2578,9 @@ Eqonomize::Eqonomize() : QMainWindow() {
+ #endif
+ 	}
  
 -	if(!settings.value("darkMode").isNull()) {
 +	//if(!settings.value("darkMode").isNull()) {
@@ -14,11 +14,11 @@ index 7f20420..98df813 100644
  
  	b_extra = settings.value("useExtraProperties", true).toBool();
  	budget->show_default_currency = settings.value("showDefaultCurrency", true).toBool();
-@@ -3424,7 +3424,6 @@ void Eqonomize::updatePalette(bool dark_mode, bool initial) {
- 		if(!s) s = QApplication::style();
- 		p = s->standardPalette();
+@@ -3495,7 +3495,6 @@ void Eqonomize::updatePalette(bool dark_mode, bool initial) {
+ 		if(settings.value("GeneralOptions/style", QString()).toString().isEmpty()) QApplication::setStyle(QStyleFactory::create("windowsvista"));
+ #	endif
  #else
 -		if(initial) return;
- 		p = QApplication::style()->standardPalette();
  #endif
- 	}
+ 		QApplication::setPalette(QApplication::style()->standardPalette());
+ 		QApplication::setStyle(QApplication::style());
