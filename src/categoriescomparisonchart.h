@@ -68,12 +68,13 @@ class CategoriesComparisonChart : public QWidget {
 
 		Budget *budget;
 		bool b_extra;
+		bool block_display_update;
 		QDate from_date, to_date;
 		CategoryAccount *current_account;
 
 		QCheckBox *fromButton;
 		QDateEdit *fromEdit, *toEdit;
-		QAction *ActionP_m, *ActionP_y, *ActionP_cbm, *ActionP_cby, *ActionP_pbm, *ActionP_pby;
+		QAction *ActionP_m, *ActionP_y, *ActionP_cbm, *ActionP_cby, *ActionP_pbm, *ActionP_pby, *ActionP_faw, *ActionP_save;
 		QPushButton *nextYearButton, *prevYearButton, *nextMonthButton, *prevMonthButton;
 		QPushButton *saveButton, *printButton;
 		QRadioButton *percentButton, *valueButton;
@@ -101,6 +102,7 @@ class CategoriesComparisonChart : public QWidget {
 	public slots:
 
 		void resetOptions();
+		void savePeriodDates();
 		void updateTransactions();
 		void updateAccounts();
 		void updateDisplay();

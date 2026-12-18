@@ -94,6 +94,8 @@ extern void calculate_minmax_lines(double &maxvalue, double &minvalue, int &y_li
 
 CategoriesComparisonChart::CategoriesComparisonChart(Budget *budg, QWidget *parent, bool extra_parameters) : QWidget(parent), budget(budg), b_extra(extra_parameters) {
 
+	block_display_update = true;
+
 	QVBoxLayout *layout = new QVBoxLayout(this);
 	layout->setContentsMargins(0, 0, 0, 0);
 
@@ -179,6 +181,10 @@ CategoriesComparisonChart::CategoriesComparisonChart(Budget *budg, QWidget *pare
 	ActionP_y = periodMenu->addAction(tr("Whole Past Year"));
 	ActionP_pbm = periodMenu->addAction(tr("Previous Month"));
 	ActionP_pby = periodMenu->addAction(tr("Previous Year"));
+	ActionP_faw = periodMenu->addAction(tr("From Accounts View"));
+	periodMenu->addSeparator();
+	ActionP_save = periodMenu->addAction(tr("Remember Dates"));
+	ActionP_save->setCheckable(true);
 	periodButton->setMenu(periodMenu);
 	choicesLayout->addWidget(periodButton);
 	choicesLayout->addStretch(1);
@@ -223,6 +229,8 @@ CategoriesComparisonChart::CategoriesComparisonChart(Budget *budg, QWidget *pare
 
 	layout->addWidget(settingsWidget);
 
+	block_display_update = false;
+
 	resetOptions();
 
 #ifdef QT_CHARTS_LIB
@@ -242,7 +250,6 @@ CategoriesComparisonChart::CategoriesComparisonChart(Budget *budg, QWidget *pare
 	connect(fromEdit, SIGNAL(dateChanged(const QDate&)), this, SLOT(fromChanged(const QDate&)));
 	connect(toEdit, SIGNAL(dateChanged(const QDate&)), this, SLOT(toChanged(const QDate&)));
 	connect(periodMenu, SIGNAL(triggered(QAction*)), this, SLOT(periodSelected(QAction*)));
-	connect(periodMenu, SIGNAL(triggered(QAction*)), this, SLOT(updateDisplay()));
 	connect(saveButton, SIGNAL(clicked()), this, SLOT(save()));
 	connect(printButton, SIGNAL(clicked()), this, SLOT(print()));
 #if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
@@ -257,6 +264,7 @@ CategoriesComparisonChart::~CategoriesComparisonChart() {
 }
 
 void CategoriesComparisonChart::resetOptions() {
+	block_display_update = true;
 	QSettings settings;
 	settings.beginGroup("CategoriesComparisonChart");
 #ifdef QT_CHARTS_LIB
@@ -276,23 +284,55 @@ void CategoriesComparisonChart::resetOptions() {
 	valueButton->blockSignals(false);
 	percentButton->blockSignals(false);
 	int period = settings.value("initialPeriod", -1).toInt();
-	bool from_enabled = settings.value("fromEnabled", true).toBool();
-	if(!from_enabled) periodSelected(period % 2 == 0 ? ActionP_m : ActionP_y);
-	else if(period == 0 || (period == 4 && budget->isLastBudgetDay(QDate::currentDate()))) periodSelected(ActionP_cbm);
-	else if(period == 1 || (period == 5 && QDate::currentDate() == budget->lastBudgetDayOfYear(QDate::currentDate()))) periodSelected(ActionP_cby);
-	else if(period == 2) periodSelected(ActionP_m);
-	else if(period == 4) periodSelected(ActionP_pbm);
-	else if(period == 5) periodSelected(ActionP_pby);
-	else periodSelected(ActionP_y);
-	fromButton->setChecked(from_enabled);
-	fromEdit->setEnabled(from_enabled);
-	settings.setValue("initialPeriod", period);
-	settings.setValue("fromEnabled", from_enabled);
+	ActionP_save->setChecked(period == 7);
+	if(period == 7 && QDate::fromString(settings.value("initialToDate").toString(), Qt::ISODate).isValid()) {
+		from_date = QDate::fromString(settings.value("initialFromDate").toString(), Qt::ISODate);
+		to_date = QDate::fromString(settings.value("initialToDate").toString(), Qt::ISODate);
+		if(from_date > to_date) {
+			from_date = QDate();
+		}
+		fromButton->setChecked(from_date.isValid() && settings.value("initialFromDateEnabled").toBool());
+		if(!from_date.isValid()) from_date = budget->firstBudgetDayOfYear(to_date);
+		fromEdit->setEnabled(fromButton->isChecked());
+		fromEdit->blockSignals(true);
+		toEdit->blockSignals(true);
+		fromEdit->setDate(from_date);
+		toEdit->setDate(to_date);
+		fromEdit->blockSignals(false);
+		toEdit->blockSignals(false);
+	} else if(period == 6) {
+		settings.endGroup();
+		from_date = QDate::fromString(settings.value("GeneralOptions/currentFromDate").toString(), Qt::ISODate);
+		to_date = QDate::fromString(settings.value("GeneralOptions/currentToDate").toString(), Qt::ISODate);
+		fromButton->setChecked(settings.value("GeneralOptions/currentFromDate").toBool());
+		settings.beginGroup("CategoriesComparisonChart");
+		fromEdit->setEnabled(fromButton->isChecked());
+		fromEdit->blockSignals(true);
+		toEdit->blockSignals(true);
+		fromEdit->setDate(from_date);
+		toEdit->setDate(to_date);
+		fromEdit->blockSignals(false);
+		toEdit->blockSignals(false);
+	} else {
+		bool from_enabled = settings.value("fromEnabled", true).toBool();
+		if(!from_enabled) periodSelected(period % 2 == 0 ? ActionP_m : ActionP_y);
+		else if(period == 0 || (period == 4 && budget->isLastBudgetDay(QDate::currentDate()))) periodSelected(ActionP_cbm);
+		else if(period == 1 || (period == 5 && QDate::currentDate() == budget->lastBudgetDayOfYear(QDate::currentDate()))) periodSelected(ActionP_cby);
+		else if(period == 2) periodSelected(ActionP_m);
+		else if(period == 4) periodSelected(ActionP_pbm);
+		else if(period == 5) periodSelected(ActionP_pby);
+		else periodSelected(ActionP_y);
+		fromButton->setChecked(from_enabled);
+		fromEdit->setEnabled(from_enabled);
+		settings.setValue("initialPeriod", period);
+		settings.setValue("fromEnabled", from_enabled);
+	}
 	settings.endGroup();
 	accountCombo->blockSignals(true);
 	accountCombo->deselectAll();
 	accountCombo->blockSignals(false);
 	sourceCombo->setCurrentIndex(0);
+	block_display_update = false;
 	sourceChanged(0);
 }
 
@@ -312,7 +352,7 @@ void CategoriesComparisonChart::categoryTypeChanged(int index) {
 }
 void CategoriesComparisonChart::sourceChanged(int index) {
 	fromButton->setEnabled(index != 4);
-	fromEdit->setEnabled(index != 4);
+	fromEdit->setEnabled(index != 4 && fromButton->isChecked());
 	accountCombo->setEnabled(index != 4);
 	categoryTypeCombo->setEnabled(index > 4);
 	if(index > 4) {
@@ -345,6 +385,16 @@ void CategoriesComparisonChart::saveConfig() {
 	settings.setValue("geometry", ((QDialog*) parent())->saveGeometry());
 	settings.endGroup();
 }
+void CategoriesComparisonChart::savePeriodDates() {
+	QSettings settings;
+	settings.beginGroup("CategoriesComparisonChart");
+	if(settings.value("initialPeriod", -1).toInt() == 7) {
+		settings.setValue("initialFromDate", from_date.toString(Qt::ISODate));
+		settings.setValue("initialFromDateEnabled", fromButton->isChecked());
+		settings.setValue("initialToDate", to_date.toString(Qt::ISODate));
+	}
+	settings.endGroup();
+}
 void CategoriesComparisonChart::toChanged(const QDate &date) {
 	bool error = false;
 	if(!date.isValid()) {
@@ -374,6 +424,7 @@ void CategoriesComparisonChart::toChanged(const QDate &date) {
 		return;
 	}
 	to_date = date;
+	savePeriodDates();
 	updateDisplay();
 }
 void CategoriesComparisonChart::fromChanged(const QDate &date) {
@@ -403,6 +454,7 @@ void CategoriesComparisonChart::fromChanged(const QDate &date) {
 		return;
 	}
 	from_date = date;
+	savePeriodDates();
 	if(fromButton->isChecked()) updateDisplay();
 }
 void CategoriesComparisonChart::prevMonth() {
@@ -413,6 +465,7 @@ void CategoriesComparisonChart::prevMonth() {
 	toEdit->setDate(to_date);
 	fromEdit->blockSignals(false);
 	toEdit->blockSignals(false);
+	savePeriodDates();
 	updateDisplay();
 }
 void CategoriesComparisonChart::nextMonth() {
@@ -423,6 +476,7 @@ void CategoriesComparisonChart::nextMonth() {
 	toEdit->setDate(to_date);
 	fromEdit->blockSignals(false);
 	toEdit->blockSignals(false);
+	savePeriodDates();
 	updateDisplay();
 }
 void CategoriesComparisonChart::prevYear() {
@@ -433,6 +487,7 @@ void CategoriesComparisonChart::prevYear() {
 	toEdit->setDate(to_date);
 	fromEdit->blockSignals(false);
 	toEdit->blockSignals(false);
+	savePeriodDates();
 	updateDisplay();
 }
 void CategoriesComparisonChart::nextYear() {
@@ -443,6 +498,7 @@ void CategoriesComparisonChart::nextYear() {
 	toEdit->setDate(to_date);
 	fromEdit->blockSignals(false);
 	toEdit->blockSignals(false);
+	savePeriodDates();
 	updateDisplay();
 }
 void CategoriesComparisonChart::periodSelected(QAction *a) {
@@ -457,32 +513,55 @@ void CategoriesComparisonChart::periodSelected(QAction *a) {
 	QDate curdate = QDate::currentDate();
 	QSettings settings;
 	settings.beginGroup("CategoriesComparisonChart");
+	bool enable_from = true;
 	if(a == ActionP_cbm) {
 		from_date = budget->firstBudgetDay(curdate);
 		to_date = curdate;
-		settings.setValue("initialPeriod", 0);
+		if(!ActionP_save->isChecked()) settings.setValue("initialPeriod", 0);
 	} else if(a == ActionP_cby) {
 		from_date = budget->firstBudgetDayOfYear(curdate);
 		to_date = curdate;
-		settings.setValue("initialPeriod", 1);
+		if(!ActionP_save->isChecked()) settings.setValue("initialPeriod", 1);
 	} else if(a == ActionP_m) {
 		to_date = curdate;
 		from_date = to_date.addMonths(-1).addDays(1);
-		settings.setValue("initialPeriod", 2);
+		if(!ActionP_save->isChecked()) settings.setValue("initialPeriod", 2);
 	} else if(a == ActionP_y) {
 		to_date = curdate;
 		from_date = to_date.addYears(-1).addDays(1);
-		settings.setValue("initialPeriod", 3);
+		if(!ActionP_save->isChecked()) settings.setValue("initialPeriod", 3);
 	} else if(a == ActionP_pbm) {
 		from_date = budget->firstBudgetDay(curdate);
 		budget->addBudgetMonthsSetFirst(from_date, -1);
 		to_date = budget->lastBudgetDay(from_date);
-		settings.setValue("initialPeriod", 4);
+		if(!ActionP_save->isChecked()) settings.setValue("initialPeriod", 4);
 	} else if(a == ActionP_pby) {
 		from_date = budget->firstBudgetDayOfYear(curdate);
 		budget->addBudgetMonthsSetFirst(from_date, -12);
 		to_date = budget->lastBudgetDayOfYear(from_date);
-		settings.setValue("initialPeriod", 5);
+		if(!ActionP_save->isChecked()) settings.setValue("initialPeriod", 5);
+	} else if(a == ActionP_faw) {
+		settings.endGroup();
+		from_date = QDate::fromString(settings.value("GeneralOptions/currentFromDate").toString(), Qt::ISODate);
+		to_date = QDate::fromString(settings.value("GeneralOptions/currentToDate").toString(), Qt::ISODate);
+		enable_from = settings.value("GeneralOptions/currentFromDate").toBool();
+		settings.beginGroup("CategoriesComparisonChart");
+		if(!ActionP_save->isChecked()) settings.setValue("initialPeriod", 6);
+	} else if(a == ActionP_save) {
+		if(ActionP_save->isChecked()) {
+			settings.setValue("initialFromDate", from_date.toString(Qt::ISODate));
+			settings.setValue("initialFromDateEnabled", fromButton->isChecked());
+			settings.setValue("initialToDate", to_date.toString(Qt::ISODate));
+			settings.setValue("initialPeriod", 7);
+		} else {
+			settings.remove("initialFromDate");
+			settings.remove("initialFromDateEnabled");
+			settings.remove("initialToDate");
+			settings.remove("initialPeriod");
+			settings.remove("fromEnabled");
+		}
+		settings.endGroup();
+		return;
 	}
 	settings.endGroup();
 	if(first_date.isNull()) {
@@ -490,21 +569,23 @@ void CategoriesComparisonChart::periodSelected(QAction *a) {
 	} else if(from_date < first_date) {
 		from_date = first_date;
 	}
-	fromEdit->setEnabled(true);
-	fromButton->setChecked(true);
+	fromEdit->setEnabled(enable_from);
+	fromButton->setChecked(enable_from);
 	fromEdit->blockSignals(true);
 	toEdit->blockSignals(true);
 	fromEdit->setDate(from_date);
 	toEdit->setDate(to_date);
 	fromEdit->blockSignals(false);
 	toEdit->blockSignals(false);
+	updateDisplay();
 }
 void CategoriesComparisonChart::fromToggled(bool b) {
 	fromEdit->setEnabled(b);
-	QSettings settings;
-	settings.beginGroup("CategoriesComparisonChart");
-	settings.setValue("fromEnabled", b);
-	settings.endGroup();
+	if(!ActionP_save->isChecked()) {
+		QSettings settings;
+		settings.setValue("CategoriesComparisonChart/fromEnabled", b);
+	}
+	savePeriodDates();
 }
 void CategoriesComparisonChart::onFilterSelected(QString filter) {
 	QMimeDatabase db;
@@ -717,7 +798,7 @@ QBrush getPieBrush(int index, int total) {
 
 void CategoriesComparisonChart::updateDisplay() {
 
-	if(!isVisible()) return;
+	if(!isVisible() || block_display_update) return;
 
 	QMap<Account*, double> values;
 	QMap<Account*, double> counts;

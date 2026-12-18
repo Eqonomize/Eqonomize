@@ -61,7 +61,7 @@ class CategoriesComparisonReport : public QWidget {
 		QTextEdit *htmlview;
 		QCheckBox *fromButton;
 		QDateEdit *fromEdit, *toEdit;
-		QAction *ActionP_m, *ActionP_y, *ActionP_cbm, *ActionP_cby, *ActionP_pbm, *ActionP_pby;
+		QAction *ActionP_m, *ActionP_y, *ActionP_cbm, *ActionP_cby, *ActionP_pbm, *ActionP_pby, *ActionP_faw, *ActionP_save;
 		QPushButton *nextYearButton, *prevYearButton, *nextMonthButton, *prevMonthButton;
 		QPushButton *saveButton, *printButton;
 		QCheckBox *valueButton, *dailyButton, *monthlyButton, *yearlyButton, *countButton, *perButton;
@@ -75,6 +75,7 @@ class CategoriesComparisonReport : public QWidget {
 	public slots:
 
 		void resetOptions();
+		void savePeriodDates();
 		void updateTransactions();
 		void updateAccounts();
 		void updateTags();

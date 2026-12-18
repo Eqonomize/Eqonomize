@@ -8744,6 +8744,9 @@ void Eqonomize::saveOptions() {
 		settings.setValue("initialFromDateEnabled", accountsPeriodFromButton->isChecked());
 		settings.setValue("initialToDate", to_date.toString(Qt::ISODate));
 	}
+	settings.remove("currentFromDate");
+	settings.remove("currentFromDateEnabled");
+	settings.remove("currentToDate");
 	settings.endGroup();
 
 	emit timeToSaveConfig();
@@ -11892,6 +11895,10 @@ void Eqonomize::filterAccounts() {
 	budgetMonthEdit->setDate(budget->budgetDateToMonth(to_date));
 	budgetMonthEdit->blockSignals(false);
 	updateBudgetEdit();
+	QSettings settings;
+	settings.setValue("GeneralOptions/currentFromDate", from_date.toString(Qt::ISODate));
+	settings.setValue("GeneralOptions/currentFromDateEnabled", accountsPeriodFromButton->isChecked());
+	settings.setValue("GeneralOptions/currentToDate", to_date.toString(Qt::ISODate));
 }
 
 EqonomizeTreeWidget::EqonomizeTreeWidget(QWidget *parent) : QTreeWidget(parent) {
