@@ -459,6 +459,9 @@
 	<currency code="XCD" symbol="$" name="East Caribbean dollar" source="currency-api">
 		<rate value="2.93166291" date="2026-12-07"/>
 	</currency>
+	<currency code="XNO" symbol="XNO" name="Nano" source="currency-api">
+		<rate value="4.99821978" date="2026-12-27"/>
+	</currency>
 	<currency code="XOF" symbol="CFA" name="West African CFA franc" source="currency-api">
 		<rate value="655.95700001" date="2026-12-07"/>
 	</currency>
